@@ -1,0 +1,20 @@
+{
+  "date": "2026-09-29",
+  "count": 1,
+  "items": [
+    {
+      "id": "3c09aaa8dc",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-09-29",
+      "time_raw": "09-29",
+      "title": "🇰🇪 肯尼亚 | CBK 发布《非存款信贷提供者条例 2026》（9/29 宪报刊登，即日生效），取代此前《数字信贷提供者条例》",
+      "summary": "CBK 发布《非存款信贷提供者条例 2026》（9/29 宪报刊登，即日生效），取代此前《数字信贷提供者条例》。新条例将监管范围从\"数字贷方\"扩展至所有非存款信贷业务，明确涵盖 BNPL、PayGo（含锁机/远程停用）、P2P 借贷和资产分期。条例定义 PayGo 为\"客户分期付款获取资产所有权、提供方可在违约后停用或收回资产\"的模式——首次在法规层面确认锁机/远程停用的合法性框架。最低资本要求：许可证≥2,000 万先令；申请须提交数据保护合规证书。CBK 60 天内审批。（来源：[Chat Scope](https://chatscopeai.com/news/kenya-requires",
+      "url": "https://chatscopeai.com/news/kenya-requires-licences-for-non-deposit-lenders-under-new-cbk/",
+      "source": "Chat Scope",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-02",
+  "input": 17,
+  "dropped_duplicate": 0,
+  "dropped_exclusion": 0,
+  "downgraded_no_numbers": 5,
+  "accepted": 17,
+  "by_section": {
+    "03": 3,
+    "06": 4,
+    "08": 10
+  },
+  "items": [
+    {
+      "id": "64a0ebf050",
+      "section_id": "03",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "Redmi Pad 3 gets certified on its way to launch",
+      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/12/redmi-pad-3-certified/-184x111/gsmarena_000.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>The Redmi Pad 2 debuted in June of last year, and now it seems like its successor is very close to becoming official. The Redmi Pad 3 has now been certified for sale in India by BIS, following prior certifications by SDPPI, TDRA, NBTC, and TÜV.\n\n\n\nAll of these certifications have revealed the fact that the tablet will be offered in two versions, one with just Wi-Fi and the other with 4G too. The tablet will have support for 18W wired charging, as well as an IP52 rating for dust and splash resistance. It's expected to be offered in three RAM/storage configurations: 4/128GB, 6/128GB, and...</p>",
+      "url": "https://www.gsmarena.com/redmi_pad_3_gets_certified_on_its_way_to_launch-news-75724.php",
+      "source": "GSMArena News",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "xiaomi": [
+          "Redmi",
+          "Redmi",
+          "Redmi",
+          "Redmi"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "7f3515d48b",
+      "section_id": "06",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "Honor Power3 will take the battery capacity game to the next level",
+      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/12/honor-power3-specs-leak/-184x111/gsmarena_000.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>Honor's first Power launched in April 2025 with an 8,000 mAh battery, followed by the Power2 this January with a 10,080 mAh battery. Next up, the Honor Power3, naturally - and it's now rumored to be coming with an insane battery capacity of 13,000 mAh to 14,000 mAh.\n\nThe upcoming device also sports a 7-inch flat OLED screen with \"1.5K\" resolution. It's going to be powered by a Dimensity 8 series SoC, but it's not clear which one. Honor is allegedly testing two different options at the moment, so if this is true then the company hasn't even decided yet.\n\n\nHonor Power2\n\nThe Power3 will...</p>",
+      "url": "https://www.gsmarena.com/honor_power3_will_take_the_battery_capacity_game_to_the_next_level-news-75721.php",
+      "source": "GSMArena News",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "honor": [
+          "HONOR",
+          "Honor",
+          "HONOR",
+          "HONOR",
+          "HONOR",
+          "HONOR",
+          "HONOR"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "6d69d6c44d",
+      "section_id": "08",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "Samsung Galaxy Tab S9 FE and Tab S9 FE+ receive One UI 9 update",
+      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-tab-s9-fe-series-one-ui-9-update/-184x111/gsmarena_001.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>Samsung has released the Android 17-based stable One UI 9 update for the Galaxy Tab S9 FE and Galaxy Tab S9 FE+.\n\nThe One UI 9 stable update for these tablets was first released in South Korea, followed by a rollout in Europe.\n\n\n\nIn addition to releasing One UI 9 for the Galaxy Tab S9 FE and FE+, Samsung has expanded the One UI 9 rollout for the Galaxy Tab S9 series to Europe and Turkey, after first releasing it in South Korea.\n\nIf you own any of these tablets and haven't received the One UI 9 stable update yet, you can check for it manually by heading to your tablet's Settings >...</p>",
+      "url": "https://www.gsmarena.com/samsung_galaxy_tab_s9_fe_tab_s9_fe_plus_one_ui_9_update-news-75712.php",
+      "source": "GSMArena News",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Galaxy",
+          "One UI",
+          "Galaxy",
+          "One UI",
+          "Galaxy",
+          "Galaxy",
+          "Samsung",
+          "Galaxy",
+          "One UI",
+          "Samsung",
+          "Galaxy",
+          "One UI"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "2dbe9fce93",
+      "section_id": "03",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "A new Redmi Note 17 may be on the way",
+      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/12/redmi-note-17-aura-rumor/-184x111/gsmarena_000.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>The Redmi Note 17 family is already quite large, but it may be getting a new member soon. According to a new leak from a tipster on X, the brand is currently preparing the Redmi Note 17 Aura.\n\nThis device will allegedly sit in between the Redmi Note 17 and Redmi Note 17 Pro in its portfolio. The Redmi Note 17 Aura is expected to launch in India, and is rumored to cost around INR 35,000 ($378).\n\n\nIndian Redmi Note 17\n\nUnfortunately, no specs have been revealed for it yet, but if it does slot in between the Redmi Note 17 and Redmi Note 17 Pro in the brand's roster, then expect it to be...</p>",
+      "url": "https://www.gsmarena.com/a_new_redmi_note_17_may_be_on_the_way-news-75720.php",
+      "source": "GSMArena News",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "xiaomi": [
+          "Redmi",
+          "Redmi",
+          "Redmi",
+          "Redmi"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "0e89c8eab2",
+      "section_id": "06",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "iQOO 16s' key specs and price segment revealed, will launch in India alongside the iQOO 16",
+      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/12/iqoo-16s-key-specs-price-segment/-184x111/gsmarena_001.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>The iQOO 16s will be unveiled in Malaysia on December 8 alongside the iQOO 16, which is currently exclusive to China. iQOO's Malaysian branch already revealed the iQOO 16s' design and colors, and we now know a few more details, including some key specs and its price segment. iQOO India CEO Nipun Marya shared these details in an interview with Indian YouTuber Ranjit on his channel Geekyranjit.\n\nMarya said the iQOO 16s carries the iQOO 15R's DNA and will deliver a \"flagship-level experience.\" It will be powered by Qualcomm's Snapdragon 8 Series SoC and pack a battery with a capacity of more...</p>",
+      "url": "https://www.gsmarena.com/iqoo_16s_key_specs_price_segment-news-75717.php",
+      "source": "GSMArena News",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "vivo": [
+          "iQOO",
+          "iQOO",
+          "iQOO",
+          "iQOO",
+          "iQOO",
+          "iQOO",
+          "iQOO"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "bd07b9e308",
+      "section_id": "08",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "Leak reveals the camera specs of the vivo X500s",
+      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/12/vivo-x500s-camera-specs-leak/-184x111/gsmarena_000.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>The first details about the vivo X500s began surfacing online in October, with a more recent leak suggesting that the phone will be powered by the Dimensity 9600 Pro chipset. Now, a new rumor has shed light on its camera specifications.\n\nWell-known tipster Digital Chat Station shared the details on Weibo. According to the leak, the vivo X500s engineering prototype features a 50MP Sony LYT828 primary sensor with a 1/1.28-inch size.\n\n\nvivo X300s\n\nThe camera setup is also said to include a 50MP Samsung JN1 ultrawide sensor with a 1/2.76-inch size and a 64MP Sony LYT610 periscope telephoto...</p>",
+      "url": "https://www.gsmarena.com/leak_reveals_the_camera_specs_of_the_vivo_x500s-news-75715.php",
+      "source": "GSMArena News",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Samsung",
+          "Samsung"
+        ],
+        "vivo": [
+          "vivo",
+          "vivo",
+          "vivo",
+          "vivo",
+          "vivo",
+          "vivo"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "d8ff73d1cd",
+      "section_id": "03",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "Xiaomi 18 Pro is coming to India, but not this year",
+      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-pro-india-launch-timeframe/-184x111/gsmarena_001.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>The Xiaomi 18 Pro and Xiaomi 18 Pro Max began their international rollout last month, following their unveiling in China in September. The Xiaomi 18 Pro was rumored to launch in India this month, but Xiaomi has now confirmed it won't.\n\nXiaomi's Indian branch posted a short clip on X, saying the Xiaomi 18 Pro is coming in 2027. The brand didn't mention the exact date, but we expect it to debut in India in January 2027.\n\nYou've been waiting. #Xiaomi18Pro coming 2027. https://t.co/0x9JDGa7Ce— Xiaomi India (@XiaomiIndia) December 1, 2026\n\n\nXiaomi hasn't said anything about the Xiaomi 18...</p>",
+      "url": "https://www.gsmarena.com/xiaomi_18_pro_india_launch_2027-news-75713.php",
+      "source": "GSMArena News",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "xiaomi": [
+          "Xiaomi",
+          "Xiaomi",
+          "Xiaomi"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "943cd760b6",
+      "section_id": "08",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "Samsung Galaxy S27 and S27+ color options leak",
+      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/11/samsung-galaxy-s27-s27-plus-colors-leak/-184x111/gsmarena_000.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>Back in early October, a tipster claimed the Galaxy S27 Ultra would come in Black, Blue, Light Pink, and White, plus a special Violet shade. Today, customs trade records have outed the color options for the Galaxy S27 and the Galaxy S27+ too.\n\nAccording to the trade data, the S27 will come in at least four colors: Black, Blue, Light Pink, and White. These appeared alongside the model number SM-S952U, which is the US variant of the handset. They should also apply to the S27+, since the base and Plus models usually share the same colors.\n\n\nSamsung Galaxy S26\n\nThere's currently no...</p>",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s27_and_s27_color_options_leak-news-75710.php",
+      "source": "GSMArena News",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Galaxy",
+          "Galaxy S",
+          "Galaxy",
+          "Galaxy",
+          "Galaxy",
+          "Samsung",
+          "Galaxy",
+          "Samsung",
+          "Galaxy"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "577118f577",
+      "section_id": "06",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "Google confirms the upcoming OnePlus Pad Go 2r and Pad Go 2r Lite Edition",
+      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/11/oneplus-pad-go-2r-google-play-console/-184x111/gsmarena_000.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>The OnePlus Pad Go 2 launched in December of last year, and just a couple of days ago we heard that the OnePlus Pad Go 2r is apparently launching in India on December 9. Today a tipster on X has spotted it in the Google Play supported devices list, and interestingly there's a second model in there too: the OnePlus Pad Go 2r Lite Edition.\n\nAccording to Google's database, the regular Pad Go 2r has the model numbers OPD2607 and OPD2608, while the Lite Edition is listed as OPD2621. The two SKUs for the standard model are probably just Wi-Fi and cellular variants.\n\n\n\nThese same three model...</p>",
+      "url": "https://www.gsmarena.com/google_confirms_the_upcoming_oneplus_pad_go_2r_and_pad_go_2r_lite_edition-news-75707.php",
+      "source": "GSMArena News",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "oppo": [
+          "OnePlus",
+          "OnePlus",
+          "OnePlus",
+          "OnePlus",
+          "OnePlus",
+          "OnePlus"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "dbfb7201df",
+      "section_id": "06",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "vivo X500 E listed online, complete specs and design revealed",
+      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/11/vivo-x500-e-russia-listing/-184x111/gsmarena_000.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>Recently, third-party cases for the rumored vivo X500 E appeared on Amazon Italy, suggesting that the phone could be a rebranded vivo V80. That has now been confirmed, as the X500 E has been listed on vivo’s official Russian website with the same design and specs as the V80.\n\nThe vivo X500 E is listed with a Snapdragon 7 Gen 4 chipset and a 6.59-inch AMOLED display with a 144Hz refresh rate. It comes with 8GB of LPDDR4X RAM and up to 512GB of UFS 3.1 storage.\n\n\n\nOn the back, the phone features a triple camera setup comprising a 50MP main camera, a 50MP telephoto camera with 3x optical...</p>",
+      "url": "https://www.gsmarena.com/vivo_x500_e_listed_online_complete_specs_and_design_revealed-news-75708.php",
+      "source": "GSMArena News",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "vivo": [
+          "vivo",
+          "vivo",
+          "vivo",
+          "vivo",
+          "vivo",
+          "vivo"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "f97702438a",
+      "section_id": "08",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "Samsung Launches Odyssey G6: The World’s First 1,100Hz Gaming Monitor",
+      "summary": "",
+      "url": "https://news.samsung.com/global/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor",
+      "source": "Samsung Global Newsroom",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Samsung",
+          "Samsung"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "a70e12b77f",
+      "section_id": "08",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "Samsung Announces December Release for Intelligent Eyewear, Bringing a Smarter Way To See the World",
+      "summary": "",
+      "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world",
+      "source": "Samsung Global Newsroom",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Samsung",
+          "Samsung"
+        ]
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "56f72e48c1",
+      "section_id": "08",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "Samsung Launches SmartPlan in Singapore With Flexible Payments and Extended Product Care",
+      "summary": "",
+      "url": "https://news.samsung.com/global/samsung-launches-smartplan-in-singapore-with-flexible-payments-and-extended-product-care",
+      "source": "Samsung Global Newsroom",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Samsung",
+          "Samsung"
+        ]
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "4d4e2ecdc7",
+      "section_id": "08",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "[Hands-On] Comfort, Convenience, and More: A Day With Galaxy Buds On",
+      "summary": "",
+      "url": "https://news.samsung.com/global/hands-on-comfort-convenience-and-more-a-day-with-galaxy-buds-on",
+      "source": "Samsung Global Newsroom",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "samsung": [
+          "Galaxy",
+          "Galaxy",
+          "Galaxy",
+          "Galaxy",
+          "Galaxy",
+          "Galaxy"
+        ]
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "db5cd95116",
+      "section_id": "08",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "“Discover New Ways to Live Smarter”: Samsung Electronics Launches Samsung Week 2026 in 63 Countries",
+      "summary": "",
+      "url": "https://news.samsung.com/global/discover-new-ways-to-live-smarter-samsung-electronics-launches-samsung-week-2026-in-63-countries",
+      "source": "Samsung Global Newsroom",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Samsung",
+          "Samsung"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "45778dae1a",
+      "section_id": "08",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "Samsung Introduces ‘SmartThings Now’ in New Platform Update That Brings More Intuitive User Experiences",
+      "summary": "",
+      "url": "https://news.samsung.com/global/samsung-introduces-smartthings-now-in-new-platform-update-that-brings-more-intuitive-user-experiences",
+      "source": "Samsung Global Newsroom",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Samsung",
+          "Samsung"
+        ]
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "929b60e2e9",
+      "section_id": "08",
+      "date": "2026-12-02",
+      "time_raw": "12-02",
+      "title": "Samsung Art Store Debuts First-Ever Cinematic Collection for Samsung TVs",
+      "summary": "",
+      "url": "https://news.samsung.com/global/samsung-art-store-debuts-first-ever-cinematic-collection-for-samsung-tvs",
+      "source": "Samsung Global Newsroom",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Samsung",
+          "Samsung"
+        ]
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    }
+  ]
+}

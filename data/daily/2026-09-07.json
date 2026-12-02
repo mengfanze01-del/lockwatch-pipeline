@@ -1,0 +1,96 @@
+{
+  "date": "2026-09-07",
+  "count": 6,
+  "items": [
+    {
+      "id": "84f9dc2c95",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-09-07",
+      "time_raw": "09-07",
+      "title": "传音（Transsion）H股上市获中国证监会备案，非洲\"硬件+金融+资本\"闭环加速",
+      "summary": "：9月10日中国证监会国际合作司就传音控股（688036.SH）境外发行上市出具备案通知，拟发行不超过1.32亿股境外上市普通股并在港交所主板上市。同期非洲科技金融掀起上市潮（PalmPay拟融资约2亿美元、OPay拟赴美上市目标估值40亿美元、Airtel Money拟伦敦上市），锁机分期主战场的玩家资本化提速（来源：[gmteight](https://gmteight.com/flash/detail/1514929)、[E. Osiakwan](https://www.ericosiakwan.com/2026/09/07/wave-of-african-ipos-ahead-of-g",
+      "url": "https://gmteight.com/flash/detail/1514929",
+      "source": "gmteight",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "567893cd11",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-09-07",
+      "time_raw": "09-07",
+      "title": "vivo孟加拉\"0%利息\"分期被曝近10%隐性收费，第三方锁机透明度与隐私争议升级",
+      "summary": "：媒体调查发现vivo孟加拉9个月分期方案在\"0%利息\"宣传下，消费者实际多支付约9.4%；vivo称第三方融资机构负责分期条款与\"设备控制机制\"，但未在宣传中明示服务商身份与收费依据，引发对远程锁机的法律基础、数据隐私与知情的质疑（来源：[Daily Tribunal 24](https://www.dailytribunal24.com/vivos-0-interest-installment-plan-draws-questions-over-extra-charges)）。",
+      "url": "https://www.dailytribunal24.com/vivos-0-interest-installment-plan-draws-questions-over-extra-charges",
+      "source": "Daily Tribunal 24",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "81512ff43b",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-09-07",
+      "time_raw": "09-07",
+      "title": "孟加拉国监管松绑：话费代扣额度提升150%并首次允许\"话费购机\"",
+      "summary": "：孟加拉电信监管委员会（BTRC）经央行批准，将Direct Operator Billing（DOB）月度限额从Tk 2,000提升至Tk 5,000、年度限额从Tk 20,000提升至Tk 50,000（+150%），并首次允许通过话费余额购买智能手机等设备。Grameenphone为首家获批运营商，试点期6个月——为无卡、无账户人群打开分期购机新入口（来源：[SAMENA Daily](https://www.samenacouncil.org/samena_daily_news?news=112307)）。",
+      "url": "https://www.samenacouncil.org/samena_daily_news?news=112307",
+      "source": "SAMENA Daily",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "027b2f3d78",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-09-07",
+      "time_raw": "09-07",
+      "title": "🇧🇩 孟加拉国 | BTRC经央行批准将DOB月度限额提至Tk 5,000、年度提至Tk 50,000（+150%），首次允许话费余额购机",
+      "summary": "BTRC经央行批准将DOB月度限额提至Tk 5,000、年度提至Tk 50,000（+150%），首次允许话费余额购机；Grameenphone为首家获批运营商，有效期6个月（来源：[SAMENA](https://www.samenacouncil.org/samena_daily_news?news=112307)） | 监管红利：为无卡/无银行账户人群打开分期购机入口，运营商或成新的分期分发渠道；需关注6个月试点后的续期与风险处置",
+      "url": "https://www.samenacouncil.org/samena_daily_news?news=112307",
+      "source": "SAMENA",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "c07387ff9f",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-09-07",
+      "time_raw": "09-07",
+      "title": "🇮🇳 印度 | RBI发布《KYC修订指引（草案）2026》：对疑似\"钱骡账户/网络欺诈\"的临时借记冻结设60天上限，客户20天回应期，未决可移交执法",
+      "summary": "RBI发布《KYC修订指引（草案）2026》：对疑似\"钱骡账户/网络欺诈\"的临时借记冻结设60天上限，客户20天回应期，未决可移交执法；拟自2027年4月1日生效（来源：[Outlook Money](https://www.outlookmoney.com/banking/rbi-proposes-60-day-cap-on-temporary-debit-holds-for-suspected-mule-accounts)） | 间接影响：强化对账户端风控与催收时效的合规约束，锁机分期若涉及代扣/冻结需关注边界",
+      "url": "https://www.outlookmoney.com/banking/rbi-proposes-60-day-cap-on-temporary-debit-holds-for-suspected-mule-accounts",
+      "source": "Outlook Money",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "f187b564e2",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-09-07",
+      "time_raw": "09-07",
+      "title": "🇳🇬 尼日利亚 | Hustler Fund模式深化：官方称已触达约2800万肯尼亚人、投放近KSh 94B，并生成\"数字信贷记录\"作为替代性信用凭证（来源：[Business T…",
+      "summary": "Hustler Fund模式深化：官方称已触达约2800万肯尼亚人、投放近KSh 94B，并生成\"数字信贷记录\"作为替代性信用凭证（来源：[Business Today Kenya](https://businesstoday.co.ke/hustler-fund-reaches-28-million-kenyans-disburses-ksh94-billion/)） | 利好合规：数字信贷记录可降低锁机分期风控成本，推动普惠信贷数据化",
+      "url": "https://businesstoday.co.ke/hustler-fund-reaches-28-million-kenyans-disburses-ksh94-billion/",
+      "source": "Business Today Kenya",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-12",
+  "count": 1,
+  "items": [
+    {
+      "id": "c01334d5b1",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-11-12",
+      "time_raw": "11-12",
+      "title": "CRA 锁机能力披露要求将分两阶段生效",
+      "summary": "欧盟委员会官员在技术研讨会披露,CRA 对锁机能力的披露要求将分两阶段生效:第一阶段面向硬件厂商,覆盖固件层锁机能力和权限矩阵;第二阶段 2028 年起把服务商与云端能力纳入范围,意味着锁机相关 SDK 与云服务也将进入强制披露视野。",
+      "url": "https://commission.europa.eu/news/cra-lock-disclosure-phases-2026-11-12",
+      "source": "欧盟委员会",
+      "tags": [
+        "CRA",
+        "披露"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

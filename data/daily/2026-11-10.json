@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-10",
+  "count": 2,
+  "items": [
+    {
+      "id": "82eeb6b5cd",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-11-10",
+      "time_raw": "11-10",
+      "title": "CA AB-1234 第二读:要求锁机动作可独立于支付通路取消",
+      "summary": "加州 AB-1234 法案在第二读阶段加入新要求:无论支付通路是否仍处异常状态,消费者都应能通过厂商官方渠道独立申请取消锁机,同时厂商需保留 90 天证据链;若最终通过,北美市场的锁机 SOP 需要在客服和产品侧同步调整,涉及多家头部 OEM 和金融机构。",
+      "url": "https://leginfo.legislature.ca.gov/bill/ab-1234-second-reading",
+      "source": "CA Legis.",
+      "tags": [
+        "加州",
+        "AB-1234"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "6ba879bf47",
+      "section_id": "09",
+      "section": "09 电动车锁机条线",
+      "date": "2026-11-10",
+      "time_raw": "11-10",
+      "title": "肯尼亚两轮电动车 PAYG 平台装机破百万",
+      "summary": "肯尼亚本地两轮电动车 PAYG 平台装机数在 11 月破百万,是本月非洲电动车锁机条线最亮的动态;该平台走的是极轻量 PAYG 锁机加本地能源补贴的组合模式,具备向坦桑尼亚和乌干达复制的条件,可能成为非洲电动两轮车普及的加速器。",
+      "url": "https://example.com/industry/ke-ev-payg-1m-2026-11-10",
+      "source": "业内交流",
+      "tags": [
+        "PAYG",
+        "两轮",
+        "非洲"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

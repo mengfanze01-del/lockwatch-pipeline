@@ -1,0 +1,36 @@
+{
+  "date": "2026-07-21",
+  "count": 2,
+  "items": [
+    {
+      "id": "9a5023aac7",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-07-21",
+      "time_raw": "07-21",
+      "title": "🇳🇬 尼日利亚政府推出C.L.I.C.K.D.设备融资计划（7/21）— 联邦政府与CREDICORP合作，为国民提供笔记本电脑、智能手机等数字设备的消费信贷，",
+      "summary": "🇳🇬 **尼日利亚政府推出C.L.I.C.K.D.设备融资计划**（7/21）— 联邦政府与CREDICORP合作，为国民提供笔记本电脑、智能手机等数字设备的消费信贷，首阶段覆盖3MTT人才培训计划学员。\n\n---",
+      "url": "",
+      "source": "—",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "b183d7d4cd",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-07-21",
+      "time_raw": "07-21",
+      "title": "本周未检索到重大公开动态",
+      "summary": "。近期重点事件回顾：\n\n- 曝出MediaTek芯片TEE漏洞（CVE-2026-20435），影响搭载Trustonic TEE的设备，Ledger Donjon团队演示45秒内可提取敏感数据\n- CK Telecom、Shenzhen Sang Fei集成Trustonic TEE以符合Google硬件安全要求",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

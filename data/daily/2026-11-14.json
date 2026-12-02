@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-14",
+  "count": 5,
+  "items": [
+    {
+      "id": "09a206e52d",
+      "section_id": "02",
+      "section": "02 今日泰国锁机",
+      "date": "2026-11-14",
+      "time_raw": "11-14 09:05",
+      "title": "Bangkok Post 调查:泰国分期锁机手机二手市场升温,灰产以刷机规避锁机",
+      "summary": "Bangkok Post 周报调查指出,随着泰国分期锁机手机装机量上升,曼谷和清迈的二手市场出现专门代解锁的服务,收费 1500-2500 泰铢,话术主要通过 LINE 和 Facebook Marketplace 引流;部分商家以刷机绕过锁机,损害 OEM 保修链路。报道还点名提醒消费者注意伪造的厂商售后账号,与本期社媒巡检发现的 Telegram 冒名话术趋势一致。",
+      "url": "https://www.bangkokpost.com/business/2026-11-14-second-hand-lock-bypass",
+      "source": "Bangkok Post",
+      "tags": [
+        "二手",
+        "灰产",
+        "LINE"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "91406c43a4",
+      "section_id": "03",
+      "section": "03 小米锁机",
+      "date": "2026-11-14",
+      "time_raw": "11-14",
+      "title": "合规团队启动欧盟 CRA 锁机能力评估专项",
+      "summary": "合规团队已启动欧盟 CRA(Cyber Resilience Act)锁机能力评估专项,范围涵盖设备侧固件披露、云端服务披露以及与分期合约条款的交叉影响;计划在 2026Q4 内出具设备与云端双侧的差距分析报告,并形成面向欧盟经销渠道的分阶段合规路线图。",
+      "url": "https://example.com/mi-internal/compliance/2026-11-14-cra-assessment",
+      "source": "合规周报",
+      "tags": [
+        "CRA",
+        "欧盟"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "516109fb4a",
+      "section_id": "03",
+      "section": "03 小米锁机",
+      "date": "2026-11-14",
+      "time_raw": "11-14",
+      "title": "小米分期机型\"官方刷机\"诈骗模式(微信侧)",
+      "summary": "微信侧出现以小米客服名义冒名要求用户支付\"官方刷机解锁\"服务费的诈骗模式,话术设计包括假客服工号、假企业微信样式和 PS 后的工单截图;目前投诉渠道已有零星案例上报,需要品牌保护与客服双侧联动预警。原属 07 社媒巡检,按主体对象分入小米锁机模块。",
+      "url": "https://example.com/channel-redacted/wechat-xiaomi-impersonation-2026-11-14",
+      "source": "渠道脱敏",
+      "tags": [
+        "小米",
+        "冒名",
+        "微信",
+        "社媒"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "9cd3c6ea98",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-14",
+      "time_raw": "11-14",
+      "title": "印尼、菲律宾锁机合约样本进入行业参考模板库",
+      "summary": "编辑部与行业法律合作方整理了印尼、菲律宾两地共计 11 份已落地的锁机合约样本,并整合进跨境分期合规参考模板库;样本涵盖告知义务、触发条件、争议处理、数据跨境四个维度,可直接用于新兴市场的合约起草与本地化翻译。",
+      "url": "https://example.com/editorial/sea-contracts-2026-11-14",
+      "source": "编辑部",
+      "tags": [
+        "合约模板"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "e75ef6bd04",
+      "section_id": "09",
+      "section": "09 电动车锁机条线",
+      "date": "2026-11-14",
+      "time_raw": "11-14",
+      "title": "德国某汽车金融机构更新锁机触发矩阵",
+      "summary": "德国某汽车金融机构更新锁机触发矩阵,在硬锁之外新增软限速和软限程两档中间状态,允许在逾期早期采用更温和的提示与限制而非直接停用;该做法与 FCA 草案方向一致,是欧洲汽车金融机构主动对齐监管意图的典型案例。",
+      "url": "https://example.com/industry/de-auto-finance-lock-matrix-2026-11-14",
+      "source": "业内交流",
+      "tags": [
+        "软限制",
+        "欧洲"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

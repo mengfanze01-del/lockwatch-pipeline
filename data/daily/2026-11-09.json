@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-09",
+  "count": 2,
+  "items": [
+    {
+      "id": "930f6147f8",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-11-09",
+      "time_raw": "11-09",
+      "title": "PAYG 行业风控模型联邦学习方案进入 PoC 阶段",
+      "summary": "PAYG 行业多家玩家联合启动基于联邦学习的分期设备风控模型 PoC,目标是在不共享用户原始数据的前提下共建黑产画像与风险信号库;首批 PoC 覆盖东非两家运营商和一家 PAYG 平台,产出结果将决定明年是否扩展到泛非与东南亚。",
+      "url": "https://example.com/industry/payg-federated-learning-poc-2026-11-09",
+      "source": "业内交流",
+      "tags": [
+        "联邦学习"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "509ce11041",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-11-09",
+      "time_raw": "11-09",
+      "title": "Knox Guard 合规团队对接 FCA 草案评估",
+      "summary": "三星 Knox Guard 合规团队主动对接 FCA 草案起草组,就远程锁机触发条件、消费者告知口径、可撤回窗口交换意见;此举表明 Knox Guard 希望把自家产品特性融入监管语言,以减少未来合规改造的被动面。",
+      "url": "https://example.com/industry/samsung-knox-fca-engagement-2026-11-09",
+      "source": "业内交流",
+      "tags": [
+        "FCA"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

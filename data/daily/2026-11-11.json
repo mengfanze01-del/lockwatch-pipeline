@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-11",
+  "count": 2,
+  "items": [
+    {
+      "id": "f99a9d24e0",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-11-11",
+      "time_raw": "11-11",
+      "title": "Samsung Knox Guard 4.2 增加\"告警静默期\"",
+      "summary": "Knox Guard 4.2 新增告警静默期控制项,运营商可按批次设置告警节奏,避免高频推送引发大规模客诉;该版本同时扩充了合规审计日志字段,为后续对接 FCA 与 CRA 合规审计留出接口,是三星在应对合规政策压力上的前置动作。",
+      "url": "https://www.samsungknox.com/en/blog/knox-guard-4-2-release",
+      "source": "Samsung",
+      "tags": [
+        "Knox",
+        "固件"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "2bc0f25fb5",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-11-11",
+      "time_raw": "11-11",
+      "title": "Knox Guard 4.2 新增告警静默期,避免高频推送",
+      "summary": "Knox Guard 4.2 固件在非洲运营商侧试运行两周,上线告警静默期后,客诉相关电话量下降 18%,副作用是部分预警响应时间延长;三星后续计划把该参数做成运营商自助配置项,让告警密度与风控强度可按渠道调整。",
+      "url": "https://www.samsungknox.com/en/blog/knox-guard-4-2-silence-window",
+      "source": "Samsung",
+      "tags": [
+        "Knox4.2"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

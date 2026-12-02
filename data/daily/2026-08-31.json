@@ -1,0 +1,184 @@
+{
+  "date": "2026-08-31",
+  "count": 12,
+  "items": [
+    {
+      "id": "f452c4d746",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-08-31",
+      "time_raw": "08-31",
+      "title": "Sun King正式入局肯尼亚手机分期市场",
+      "summary": "：离网太阳能巨头Sun King推出EZ 3智能手机，采用PayGo模式（日付\\$0.43×365天），与M-KOPA、Watu形成三足鼎立，东非手机分期竞争加剧",
+      "url": "",
+      "source": "—",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "b0a23f9ce0",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-08-31",
+      "time_raw": "08-31",
+      "title": "传音与尼日利亚MTN MoMo达成战略合作",
+      "summary": "：围绕AI助手Ella+支付链路深化合作，从话费充值延展至数字生活服务入口，构建非洲支付生态",
+      "url": "",
+      "source": "—",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "e85de82a0a",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-08-31",
+      "time_raw": "08-31",
+      "title": "还款方式多样化 | Sun King支持锁屏还款+APP+SIM Toolkit+USSD四通道，覆盖智能机/功能机用户",
+      "summary": "Sun King支持锁屏还款+APP+SIM Toolkit+USSD四通道，覆盖智能机/功能机用户",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "62ed534997",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-08-31",
+      "time_raw": "08-31",
+      "title": "尼日利亚 | 征信系统逐步纳入BNPL还款记录 | 有利于守信用户建立信用档案，多头借贷风险可视性提高",
+      "summary": "征信系统逐步纳入BNPL还款记录 | 有利于守信用户建立信用档案，多头借贷风险可视性提高",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "9d371588fa",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-08-31",
+      "time_raw": "08-31",
+      "title": "多国监管收紧BNPL/数字信贷",
+      "summary": "：加纳央行发布数字信贷牌照规则（GHS200万最低资本金），马来西亚BNM拟将BNPL纳入银行级监管，印尼OJK出台PADK 2/2026强化PayLater监管\n\n---",
+      "url": "",
+      "source": "—",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "2f0e230826",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-08-31",
+      "time_raw": "08-31",
+      "title": "马来西亚 | BNM拟将BNPL纳入银行级监管，嵌入金融教育 | 合规成本上升，但有利于行业长期健康发展",
+      "summary": "BNM拟将BNPL纳入银行级监管，嵌入金融教育 | 合规成本上升，但有利于行业长期健康发展",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "bedc721a0b",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-08-31",
+      "time_raw": "08-31",
+      "title": "PayJoy CEO接受专访阐述\"生产力金融\"理念",
+      "summary": "：Doug Ricket在BOMAR ENT.访谈中强调设备融资对新兴市场微型企业家的生产力提升价值，PayJoy已累计服务超1800万客户",
+      "url": "",
+      "source": "—",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "c24b746f36",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-08-31",
+      "time_raw": "08-31",
+      "title": "Apple Upgrade租赁计划引发行业关注",
+      "summary": "：苹果与Klarna合作的设备租赁模式内含\"Partner Finance Lock\"远程锁机机制，虽面向发达市场但对锁机分期模式的合法性叙事具有重要参考意义",
+      "url": "",
+      "source": "—",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "f258805acb",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-08-31",
+      "time_raw": "08-31",
+      "title": "锁机机制合法性叙事升级",
+      "summary": "Apple Upgrade内置\"Partner Finance Lock\"通过Find My远程限制设备，为\"设备锁定促进还款\"模式提供了发达市场的主流背书",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "16f5c22bc8",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-08-31",
+      "time_raw": "08-31",
+      "title": "锁机安全挑战 | 肯尼亚已出现刷机破解分期手机、篡改IMEI的犯罪案例（KES 300万涉案金额），对锁机技术方案的安全性提出更高要求",
+      "summary": "肯尼亚已出现刷机破解分期手机、篡改IMEI的犯罪案例（KES 300万涉案金额），对锁机技术方案的安全性提出更高要求",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "6de94e1e48",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-08-31",
+      "time_raw": "08-31",
+      "title": "AI赋能运营 | Trustonic在招聘中明确提及\"GenAI工具\"测试与应用，锁机技术服务商正在引入AI提升运营效率",
+      "summary": "Trustonic在招聘中明确提及\"GenAI工具\"测试与应用，锁机技术服务商正在引入AI提升运营效率",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "ef26e21fd9",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-08-31",
+      "time_raw": "08-31",
+      "title": "原文关键段 | \"Sun King's EZ 3 remains unlocked while customers keep up with payments... The l…",
+      "summary": "\"Sun King's EZ 3 remains unlocked while customers keep up with payments... The lock gives the lender control of the phone if the customer stops paying. **Attempts to bypass similar controls have already emerged in Kenya, including cases involving flashing financed phones and altering IMEI numbers.**",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "date": "2026-10-07",
+  "count": 4,
+  "items": [
+    {
+      "id": "a03369c1a7",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-10-07",
+      "time_raw": "10-07",
+      "title": "🇳🇬 尼日利亚 | 智能手机\"反向降级\"——消费者从智能手机退回功能机（\"palasa\"），GSMA 数据 63% 尼日利亚人因买不起智能机而离线",
+      "summary": "智能手机\"反向降级\"——消费者从智能手机退回功能机（\"palasa\"），GSMA 数据 63% 尼日利亚人因买不起智能机而离线。ContiSX 推出 NGN 55 万区块链原生手机（\\~\\$400），面向机构客户。（10/7） | 低端智能机\"消失\"使得分期标的单价被迫上移，锁机分期的单笔敞口扩大，但也意味着每台设备搭载的金融服务价值更高。",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "1e82cb4bcd",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-10-07",
+      "time_raw": "10-07",
+      "title": "传音控股 H 股招股说明书 10 月 7 日刊发，香港公开发售正式启动，预计 10 月 15 日挂牌",
+      "summary": "招股书披露：基础发行 86,648,300 股 H 股（香港公开发售占 10%、国际发售占 90%），最高发售价每股 38.80 港元，募资金额超 4.2 亿美元；基石投资者认购 12.5 亿港元。香港公开发售 10 月 7 日 9:00 开始、10 月 12 日截止，10 月 14 日（含）前公布发行价。\"非洲手机之王\"即将实现 A+H 双重上市。（来源：[传音控股公告·巨潮资讯](http://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261008/fe617b9391694534b7adce15d0e47857.PDF)、[C",
+      "url": "http://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261008/fe617b9391694534b7adce15d0e47857.PDF",
+      "source": "传音控股公告·巨潮资讯",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "7f02c39fa3",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-10-07",
+      "time_raw": "10-07",
+      "title": "传音控股 H 股招股正式启动，10 月 7 日刊发招股说明书，拟募资最高 33.6 亿港元（约 4.28 亿美元），预计 10 月 15 日挂牌",
+      "summary": "基石投资者 11 家，包括 GIC、比亚迪、联发科、E Fund、Millennium Capital、朗科（Longsys）等，按中位发行价 37.05 港元计认购约 12.46 亿港元，占发售股份约 38.8%。发行价上限 38.80 港元/股，全球发售 8,664.83 万股（含超额配售权后最多 9,964.55 万股）。募资将用于 AI 技术研发、营销与品牌建设、移动互联网服务与物联网产品。\"非洲手机之王\"回归国际资本市场进入倒计时。（来源：[Morningstar/Dow Jones](https://www.morningstar.com/news/dow-jones/202610",
+      "url": "https://www.morningstar.com/news/dow-jones/202610076/chinese-phone-maker-plans-to-raise-over-420-million-in-hong-kong-listing",
+      "source": "Morningstar/Dow Jones",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "92dd6a626b",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-10-07",
+      "time_raw": "10-07",
+      "title": "印度节日季首周电商销售额突破 ₹24,000 亿卢比，智能手机领跑；三星\"Samsung Week\"力推 Galaxy Forever 分期升级计划",
+      "summary": "Amazon Great Indian Festival / Flipkart Big Billion Days 前两日合计电商销售额达 ₹24,000 crore（约 ₹2.4 万亿），Flipkart 录得 630 万并发用户峰值。三星于 10/7 启动\"Samsung Week\"——旗舰最高 34% 折扣 + 银行返现最高 ₹10,000 + **Galaxy Forever 计划首次扩展至平板品类**（通过 Samsung Finance+ 以 24 期 EMI 购买、11-13 个月 40% 保证回购 / 14-24 个月 25% 保证回购），同时 Galaxy Tab S12 系列",
+      "url": "https://www.businessworld.in/article/ecommerce-platforms-clock-rs-24-000-cr-sales-in-first-two-festive-days-report-627965",
+      "source": "BW Businessworld",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    }
+  ]
+}

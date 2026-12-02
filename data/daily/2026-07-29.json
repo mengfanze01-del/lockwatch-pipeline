@@ -1,0 +1,50 @@
+{
+  "date": "2026-07-29",
+  "count": 3,
+  "items": [
+    {
+      "id": "6040c95c2d",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-07-29",
+      "time_raw": "07-29",
+      "title": "Axis Finance推出Drishti数字信贷平台",
+      "summary": "（7/29）：Axis Bank全资NBFC子公司Axis Finance推出内部信贷决策平台Drishti，集成业务规则引擎+高级分析+统计评分卡+实时决策+STP（直通处理），首阶段覆盖个人贷款/商业贷款/抵押贷款/Disha Home Loans。",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "a2049a1c2d",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-07-29",
+      "time_raw": "07-29",
+      "title": "委内瑞拉 | 7/29 | Cashea完成\\$100M融资 | 监管允许\"非银行信贷\"在恶性通胀市场发展",
+      "summary": "7/29 | Cashea完成\\$100M融资 | 监管允许\"非银行信贷\"在恶性通胀市场发展",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "bae89badfb",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-07-29",
+      "time_raw": "07-29",
+      "title": "💰 \\*\\*委内瑞拉Cashea完成$100M双轮融资（7/29-30披露）— 累计$40M A轮(3月)+\\$60M B轮(6月)，服务超1000万消费者（约",
+      "summary": "💰 \\*\\*委内瑞拉Cashea完成$100M双轮融资**（7/29-30披露）— 累计$40M A轮(3月)+\\$60M B轮(6月)，服务超1000万消费者（约占委内瑞拉成年人口50%），4万+商家入驻，NPL<2%。验证\"BNPL+锁机分期\"在恶性通胀市场的可行性。",
+      "url": "",
+      "source": "—",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-06",
+  "count": 2,
+  "items": [
+    {
+      "id": "5b5912750a",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-11-06",
+      "time_raw": "11-06",
+      "title": "OJK 已将锁机能力纳入分期产品准入评估清单",
+      "summary": "印度尼西亚 OJK 已把锁机能力作为分期产品准入评估清单的必填项,包括触发条件、告知机制、客诉处置 SOP 与第三方 SDK 的合规性四个维度;缺项将直接影响新品上市,对计划在印尼扩张的 OEM 和渠道商而言是明确的准入门槛。",
+      "url": "https://www.ojk.go.id/en/news/2026-11-06-device-lock-approval-checklist",
+      "source": "OJK",
+      "tags": [
+        "OJK",
+        "印尼"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "bfd16b4d26",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-11-06",
+      "time_raw": "11-06",
+      "title": "Knox Guard 开始支持中端 A 系列机型",
+      "summary": "Knox Guard 正式把支持矩阵扩展到中端 A 系列机型,针对东南亚和拉美下沉渠道推出轻量化部署包;对其他品牌而言是份额压力信号,特别是在印尼、巴西两地的 200-350 美元价位带,锁机能力将成为运营商选品的新门槛。",
+      "url": "https://www.samsungknox.com/en/blog/knox-guard-a-series",
+      "source": "Samsung",
+      "tags": [
+        "A系列"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-07-23",
+  "count": 2,
+  "items": [
+    {
+      "id": "982b24fd5d",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-07-23",
+      "time_raw": "07-23",
+      "title": "哥伦比亚 | 7/23 | PayJoy Mastercard信用卡推广 | 监管支持锁机分期向综合金融升级",
+      "summary": "7/23 | PayJoy Mastercard信用卡推广 | 监管支持锁机分期向综合金融升级",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "ca62d1c0ab",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-07-23",
+      "time_raw": "07-23",
+      "title": "💰 PayJoy入选CNBC全球Top 500 Fintech 2026（7/23）— CNBC与Statista联合评选，PayJoy作为新兴市场消费金融领军",
+      "summary": "💰 **PayJoy入选CNBC全球Top 500 Fintech 2026**（7/23）— CNBC与Statista联合评选，PayJoy作为新兴市场消费金融领军企业入选，同时在哥伦比亚Expomobile展示PayJoy Mastercard信用卡，进军综合金融服务。",
+      "url": "",
+      "source": "—",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    }
+  ]
+}

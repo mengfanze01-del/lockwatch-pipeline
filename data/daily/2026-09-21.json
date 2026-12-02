@@ -1,0 +1,80 @@
+{
+  "date": "2026-09-21",
+  "count": 5,
+  "items": [
+    {
+      "id": "bde5ec63b9",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-09-21",
+      "time_raw": "09-21",
+      "title": "肯尼亚数字信贷监管双线收紧",
+      "summary": "肯尼亚国民议会推动收紧数字放贷法律，要求贷款机构**全面披露费用与条款**、禁止骚扰式/debt-shaming 催收、**贷款回收须经法院程序**并提供合理通知（来源：[Daily Nation 社论](https://nation.africa/kenya/blogs-opinion/editorials/curb-predatory-lending-5606768)）；同时 CBK 与 ODPC 签署 MOU，**要求数字放贷机构先取得 ODPC 数据合规证书，才能获得 CBK 运营牌照**，形成\"数据合规+金融牌照\"双重前置的非洲监管样板（来源：[citizen.digital](ht",
+      "url": "https://nation.africa/kenya/blogs-opinion/editorials/curb-predatory-lending-5606768",
+      "source": "Daily Nation 社论",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "036dd06fea",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-09-21",
+      "time_raw": "09-21",
+      "title": "🇮🇳 印度 | RBI《贷款和垫款利率指引草案 2026》：拟对 5 万卢比以下小额贷款设置 APR 上限、按日下降余额计息，预计 2027-04-01 生效（9/22 解读）",
+      "summary": "RBI《贷款和垫款利率指引草案 2026》：拟对 5 万卢比以下小额贷款设置 APR 上限、按日下降余额计息，预计 2027-04-01 生效（9/22 解读）。 | 直接约束小额分期定价，锁机分期 APR 空间将被压缩，需提前测算合规后的单位经济模型。",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "fffb1b6930",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-09-21",
+      "time_raw": "09-21",
+      "title": "🇳🇬 尼日利亚 | CBN/FCCPC 消费者保护框架与 NCGC 信用担保体系持续推进",
+      "summary": "CBN/FCCPC 消费者保护框架与 NCGC 信用担保体系持续推进；NCGC 首贷人群占比 33.5%。 | 信用基础设施补齐，利好\"设备即信用入口\"模式。",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "887777157a",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-09-21",
+      "time_raw": "09-21",
+      "title": "🇨🇳 中国（国内） | 三大运营商自 9/24 起暂停新增分期购机业务（和包信用购/橙分期/沃分期）",
+      "summary": "三大运营商自 9/24 起暂停新增分期购机业务（和包信用购/橙分期/沃分期）；《金融产品网络营销管理办法》9/30 生效；移动数据/短信/宽带增值税自 2026-01-01 起由 6% 上调至 9%（9/26 报道）。 | 国内分期购机渠道阶段性收口，运营商渠道分期被重塑，需重估国内锁机分期的渠道策略。",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "982cbb6279",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-09-21",
+      "time_raw": "09-21",
+      "title": "印度节日季智能手机销量预计出现十年来最大降幅，分期渗透率逆势走高",
+      "summary": "IDC 预计 7–9 月印度智能手机出货量同比下滑约 25% 至约 3600 万台（上年同期 4800 万台），为 2016 年 9 月以来最差；内存涨价使入门机型（<15000 卢比，占销量过半）选择锐减。Counterpoint 预计节日季销量同比降约 10%。同时，**NBFC 及银行卡 EMI 分期在 2026 年智能手机销售中的占比预计升至约 42%（2025 年约 35%）**——分期从\"促销工具\"升级为\"购买力基础设施\"。（来源：[eflip 引 Mint/IDC](https://eflip.in/festive-smartphone-sales-face-steepest-d",
+      "url": "https://eflip.in/festive-smartphone-sales-face-steepest-decline-in-decade-in-wake-of-memory-chip-crisis/",
+      "source": "eflip 引 Mint/IDC",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    }
+  ]
+}

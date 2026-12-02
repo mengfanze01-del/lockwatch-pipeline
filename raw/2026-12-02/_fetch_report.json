@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "ok": 2,
+  "total": 3,
+  "items": 70,
+  "report": [
+    {
+      "source_id": "xiaomi-global-blog",
+      "ok": false,
+      "items": 0,
+      "err": "http: <urlopen error [Errno 11001] getaddrinfo failed>",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "samsung-newsroom-global",
+      "ok": true,
+      "items": 50,
+      "err": null,
+      "elapsed_ms": 2087
+    },
+    {
+      "source_id": "gsmarena-news",
+      "ok": true,
+      "items": 20,
+      "err": null,
+      "elapsed_ms": 1538
+    }
+  ]
+}

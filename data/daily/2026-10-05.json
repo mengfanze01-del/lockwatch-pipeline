@@ -1,0 +1,52 @@
+{
+  "date": "2026-10-05",
+  "count": 3,
+  "items": [
+    {
+      "id": "15e43e5468",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-10-05",
+      "time_raw": "10-05",
+      "title": "肯尼亚 CBK 发布《2026 年非存款类信贷机构监管新规》，牌照年费从 KES 2 万暴涨至 50 万、违规罚款上限 KES 100 万，数字信贷行业准入门槛大幅提升",
+      "summary": "新规覆盖数字贷方、BNPL、P2P 借贷，要求所有非存款类信贷机构必须持牌运营。截至 9 月 CBK 已持牌 227+ 家 DCP。新规将\"合规成本\"大幅推高，小型不合规机构面临出清，头部合规机构（含锁机分期方）竞争环境改善。（来源：[Tech-ish](https://tech-ish.com/2026/10/05/cbk-raises-licensed-lenders-annual-fee-to-kes-500000-from-kes-20000/)、[TechTrendsKE](https://techtrendske.co.ke/2026/10/05/cbk-non-deposit-t",
+      "url": "https://tech-ish.com/2026/10/05/cbk-raises-licensed-lenders-annual-fee-to-kes-500000-from-kes-20000/",
+      "source": "Tech-ish",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "b837bb6a94",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-10-05",
+      "time_raw": "10-05",
+      "title": "🇰🇪 肯尼亚 | CBK 发布《2026 年非存款类信贷机构监管新规》（Non-Deposit Taking Credit Providers Regulations 2026）…",
+      "summary": "CBK 发布《2026 年非存款类信贷机构监管新规》（Non-Deposit Taking Credit Providers Regulations 2026），10/5 刊登于肯尼亚公报。覆盖数字贷方、BNPL、P2P 借贷；牌照年费从 KES 2 万暴涨至 KES 50 万；违规罚款上限 KES 100 万。截至 9 月已持牌 DCP 227+ 家。（10/5） | 准入门槛大幅提升，小型/灰色机构面临出清，利好头部合规锁机分期方。年费 25 倍跳涨将直接传导至借贷成本，需关注终端利率变化。",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "056ccf11f1",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-10-05",
+      "time_raw": "10-05",
+      "title": "全球内存涨价持续推高智能手机价格，撒哈拉以南非洲入门级智能机\"消失\"——锁机分期的标的单价被迫上移",
+      "summary": "AI 数据中心对 HBM 的需求挤占通用 DRAM 产能：2026 年全球智能手机均价上涨约 15%、新发布机型贵约 25%；Q2 全球 <$100 手机出货量同比暴跌约 60%（IDC）。非洲市场智能手机均价同比 +$41 至 $202、<$100 出货同比 -34%；尼日利亚消费者出现\"反向降级\"——从智能手机退回功能机（\"palasa\"）。Omdia 预测非洲全年出货同比 -26%。**分期标的从 \\$75 上移至 \\$200+，对锁机分期的单位经济模型与风控敞口产生结构性影响。**（来源：[MediaBites](https://mediabites.com.pk/ai-boom-is",
+      "url": "https://mediabites.com.pk/ai-boom-is-making-cheap-smartphones-disappear-worldwide/",
+      "source": "MediaBites",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    }
+  ]
+}

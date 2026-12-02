@@ -1,0 +1,20 @@
+{
+  "date": "2026-07-30",
+  "count": 1,
+  "items": [
+    {
+      "id": "619f119531",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-07-30",
+      "time_raw": "07-30",
+      "title": "Cholamandalam NBFC财报",
+      "summary": "（7/30 ETBanking）：印度消费耐用品融资NBFC Cholamandalam Q1 FY26无担保个人贷款组合约₹4,000亿（约\\$480M），重点服务现有黄金贷款客户。Cholamandalam警示：西亚地缘政治紧张可能推高油价、挤压可支配收入，FY27消费贷款增长可能放缓。",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

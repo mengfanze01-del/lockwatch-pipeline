@@ -1,0 +1,90 @@
+{
+  "date": "2026-07-06",
+  "count": 6,
+  "items": [
+    {
+      "id": "820cee5b96",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-07-06",
+      "time_raw": "07-06",
+      "title": "CVE编号 | CVE-2026-20435",
+      "summary": "CVE-2026-20435",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "c0e60c5ec1",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-07-06",
+      "time_raw": "07-06",
+      "title": "攻击方式 | 物理连接电脑，45秒内提取PIN、加密数据、钱包种子",
+      "summary": "物理连接电脑，45秒内提取PIN、加密数据、钱包种子",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "bed2de552a",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-07-06",
+      "time_raw": "07-06",
+      "title": "修复状态 | MediaTek于2026年1月5日推送补丁",
+      "summary": "MediaTek于2026年1月5日推送补丁",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "6a1ebe762d",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-07-06",
+      "time_raw": "07-06",
+      "title": "对锁机分期的趋势性影响",
+      "summary": "监管趋严将推动消费金融从\"粗放扩张\"转向\"精细运营\"，锁机分期技术作为\"资产级风控工具\"的价值将持续提升。\n\n---",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "01b152532d",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-07-06",
+      "time_raw": "07-06",
+      "title": "影响范围 | 搭载MediaTek芯片+Trustonic TEE的Android设备",
+      "summary": "搭载MediaTek芯片+Trustonic TEE的Android设备",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "dae8d68f24",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-07-06",
+      "time_raw": "07-06",
+      "title": "受影响品牌 | OPPO、vivo、OnePlus、Samsung等",
+      "summary": "OPPO、vivo、OnePlus、Samsung等",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-22",
+  "count": 1,
+  "items": [
+    {
+      "id": "9d2204c87c",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-11-22",
+      "time_raw": "11-22 22:40",
+      "title": "FCA 发布《消费者分期设备责任条款》草案,拟限制远程停用触发条件",
+      "summary": "英国金融行为监管局针对消费者分期设备发布专项条款草案征求意见,首次把远程停用的触发条件、消费者书面告知、可撤回窗口和单次锁机时长写进监管文本;草案将于 2027Q1 开启为期 12 周的公开咨询,意见直接决定明年欧洲运营商与金融机构的合同重写节奏,业内认为是从披露型监管转向合约型监管的拐点信号。",
+      "url": "https://www.fca.org.uk/publications/consultation-papers/cp26-consumer-credit-devices",
+      "source": "FCA.gov.uk",
+      "tags": [
+        "FCA",
+        "分期合规"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

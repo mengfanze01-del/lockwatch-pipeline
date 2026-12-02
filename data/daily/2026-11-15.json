@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-15",
+  "count": 3,
+  "items": [
+    {
+      "id": "f8c4fe7259",
+      "section_id": "02",
+      "section": "02 今日泰国锁机",
+      "date": "2026-11-15",
+      "time_raw": "11-15 11:30",
+      "title": "AIS Play / TrueID 开始把流媒体订阅与设备锁机状态联动",
+      "summary": "AIS Play 与 TrueID 近两周陆续更新 App,把流媒体订阅权益与设备锁机状态进行联动:设备被远程锁机时,高清与下载权益自动降级到标清流媒体,解锁后恢复。做法在东南亚属于较新的锁机变体,既规避了全停服务引发的强烈客诉,又对逾期客户形成持续提醒。业内关注该模式是否会被 Netflix 泰区、iFlix 等跨区域流媒体借鉴。",
+      "url": "https://www.ais.co.th/consumers/news/2026-11-15-streaming-lock",
+      "source": "AIS / TrueID",
+      "tags": [
+        "流媒体",
+        "AIS",
+        "TrueID"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "92aced4ca4",
+      "section_id": "03",
+      "section": "03 小米锁机",
+      "date": "2026-11-15",
+      "time_raw": "11-15",
+      "title": "\"基于地理围栏的分期设备自适应锁机\"专利公开",
+      "summary": "国知局公示一项基于地理围栏的分期设备自适应锁机方法专利,权利要求覆盖出口转售、跨境租赁、区域套利三类典型场景下的触发决策模型;该专利的实际意义在于把锁机动作与地理场景绑定,是国内厂商在跨境分期锁机方向上的首次系统性专利布局。",
+      "url": "https://cponline.cnipa.gov.cn/patent/2026-geofence-lock",
+      "source": "国知局",
+      "tags": [
+        "地理围栏",
+        "专利"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "4616a1375f",
+      "section_id": "09",
+      "section": "09 电动车锁机条线",
+      "date": "2026-11-15",
+      "time_raw": "11-15",
+      "title": "北美某主机厂 OTA 更新加入\"分期停电状态\"独立锁定链路",
+      "summary": "北美某主机厂在最新一次 OTA 更新中加入分期停电状态独立锁机链路,支持与主刹车、电驱、娱乐系统的权限解耦;该设计直接响应加州 AB-1234 对锁机独立性的要求,预计后续其他北美主机厂会陆续跟进。",
+      "url": "https://example.com/industry/na-oem-ota-independent-lock-2026-11-15",
+      "source": "业内交流",
+      "tags": [
+        "OTA",
+        "停电",
+        "北美"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-09-05",
+  "count": 2,
+  "items": [
+    {
+      "id": "66332c8c48",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-09-05",
+      "time_raw": "09-05",
+      "title": "PayJoy加速拉美扩张，尼日利亚政府设备信贷落地，\"协会/政府背书+锁机分期\"双轨推进",
+      "summary": "：PayJoy于9月5日加入哥伦比亚Fintech协会（在哥已放款300万+笔、融资200万+台设备），同期巴西媒体报其在巴支持100+机型融资、约50%支持5G；尼日利亚联邦政府CREDICORP的C.L.I.C.K.D.设备消费信贷计划开放申请，由Fidelity Bank做信贷管理、Credlock提供技术基础设施（来源：[Colombia Fintech](https://colombiafintech.co/2026/09/05/payjoy-se-une-a-colombia-fintech-abriendo-nuevas-oportunidades-de-acceso-al-cr",
+      "url": "https://colombiafintech.co/2026/09/05/payjoy-se-une-a-colombia-fintech-abriendo-nuevas-oportunidades-de-acceso-al-credito-formal/",
+      "source": "Colombia Fintech",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "32340ce01f",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-09-05",
+      "time_raw": "09-05",
+      "title": "🇰🇪 肯尼亚 | 分期手机被\"刷机/篡改IMEI\"破解锁机的案例持续被提及",
+      "summary": "分期手机被\"刷机/篡改IMEI\"破解锁机的案例持续被提及；官方对IMEI篡改加强执法（来源：[Tech-ish](https://tech-ish.com/2026/09/05/sun-king-ez-3-and-ez-3-pro-launch-in-kenya-costs-kes-55-a-day/)） | 技术风险：锁机方案的抗破解能力（TEE/固件级）成为资产保全关键",
+      "url": "https://tech-ish.com/2026/09/05/sun-king-ez-3-and-ez-3-pro-launch-in-kenya-costs-kes-55-a-day/",
+      "source": "Tech-ish",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

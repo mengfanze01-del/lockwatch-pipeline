@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-17",
+  "count": 7,
+  "items": [
+    {
+      "id": "94f2473f38",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-11-17",
+      "time_raw": "11-17 11:08",
+      "title": "Telegram 渠道出现 \"Knox Guard 解锁\" 报价帖,单台 45 USD",
+      "summary": "监测到 Telegram 多个中英文频道同期出现单台 45 美元的 Knox Guard 解锁报价,话术结构、截图模板、支付通道高度一致,疑为同一团伙组织化外包;其中部分帖子已经开始冒用小米、三星售后名义引流,风险从单点技术迁移到品牌层面,建议纳入本期品牌保护重点处置清单。",
+      "url": "https://example.com/telegram-redacted/knox-guard-unlock-2026-11-17",
+      "source": "Telegram 脱敏",
+      "tags": [
+        "Telegram",
+        "话术"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "c1239de84b",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-11-17",
+      "time_raw": "11-17 14:20",
+      "title": "MTN 与三星 Knox Guard 续签三年协议,覆盖南非与加纳分期渠道",
+      "summary": "MTN 集团向投资者披露与三星 Knox Guard 续签三年合作协议,新版协议新增批量告警 API 与按批次告警节奏控制,优先覆盖南非与加纳的分期销售渠道;该续签基本锁死了三星在非洲运营商侧的主导位,也为其它锁机方案进入非洲市场设置了明确的时间窗约束。",
+      "url": "https://investors.mtn.com/announcements/2026-11-knox-guard-renewal",
+      "source": "MTN Investor",
+      "tags": [
+        "MTN",
+        "Knox",
+        "非洲"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "4f371603d6",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-11-17",
+      "time_raw": "11-17 18:05",
+      "title": "苹果 iOS 19.2 Beta 将\"丢失模式自动锁\"延长至 60 天,激活锁机制同步升级",
+      "summary": "iOS 19.2 Beta 把丢失模式下的自动锁定窗口由 30 天拉长至 60 天,Find My 服务端与激活锁同步升级,取消条件变得更严格;业内担心二手翻新窗口被动延长会放大渠道价差、拉动灰产刷机需求,但同时也抬高了整个苹果生态的被盗设备二次流通门槛,官方修复描述未提及二手市场。",
+      "url": "https://9to5mac.com/2026/11/17/ios-19-2-beta-lost-mode-60-days",
+      "source": "9to5Mac",
+      "tags": [
+        "Apple",
+        "激活锁",
+        "iOS19"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "bd7f7f20d7",
+      "section_id": "02",
+      "section": "02 今日泰国锁机",
+      "date": "2026-11-17",
+      "time_raw": "11-17 20:15",
+      "title": "AIS 与 True 推出新一代 4G/5G 分期锁机手机套餐,面向工薪阶层",
+      "summary": "AIS 与 True 几乎同期上线新一代分期锁机手机套餐,主打 5000-9000 泰铢档位,支持 24 期和 36 期并引入运营商侧远程锁机能力,目标客群为曼谷及东北部工薪阶层。两家都在官方 App 内加入泰语合规告知与锁机申诉入口,后续计划接入 BOT 指引要求的统一告知模板,业内预计将推动泰国中低端机型市场出现一轮锁机 SDK 装机高峰。",
+      "url": "https://www.bangkokpost.com/business/telecom/2026-11-17-ais-true-installment",
+      "source": "Bangkok Post",
+      "tags": [
+        "AIS",
+        "True",
+        "分期"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "e63707171c",
+      "section_id": "03",
+      "section": "03 小米锁机",
+      "date": "2026-11-17",
+      "time_raw": "11-17 19:10",
+      "title": "小米印度与 Bajaj Finance 达成锁机能力技术评估",
+      "summary": "小米印度已与 Bajaj Finance 完成锁机能力技术评估第一阶段,重点验证 OTA 锁机链路在印度 4G/5G 混合网络下的到达率、客诉治理机制以及跨语言告知兼容性;若评估通过,将成为小米锁机能力在次级分期渠道落地的标杆案例,具备向 Bajaj Auto Finance 两轮车业务外溢的可能。",
+      "url": "https://example.com/mi-internal/india/2026-11-17-bajaj-finance",
+      "source": "印度分部",
+      "tags": [
+        "Bajaj",
+        "印度"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "84c5272a53",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-11-17",
+      "time_raw": "11-17",
+      "title": "\"Knox Guard 解锁\"报价帖 · 单台 45 USD(Telegram)",
+      "summary": "监测到 Telegram 多个中英文频道同期出现单台 45 美元的 Knox Guard 解锁报价,话术结构、支付通道、截图模板高度一致,疑为同一团伙组织化外包;部分帖子已开始冒用三星和小米售后名义引流,建议纳入品牌保护重点处置清单并联动社媒方下架。原属 07 社媒巡检,按主体对象分入三星专档。",
+      "url": "https://example.com/channel-redacted/telegram-knox-unlock-2026-11-17",
+      "source": "渠道脱敏",
+      "tags": [
+        "Telegram",
+        "话术",
+        "社媒"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "50ac95c106",
+      "section_id": "09",
+      "section": "09 电动车锁机条线",
+      "date": "2026-11-17",
+      "time_raw": "11-17",
+      "title": "某东亚主机厂发布分期车机锁机能力白皮书(摘要)",
+      "summary": "东亚某主机厂发布分期车机锁机能力白皮书摘要,披露其权限分级设计、异常解锁 SOP 和与车联网服务的联动机制,并给出合规沙盒与客诉指标两项考核;是东亚 OEM 首次系统性对外披露车机锁机能力的材料,值得作为行业基线对照。",
+      "url": "https://example.com/oem/ea-vehicle-lock-whitepaper-2026-11-17",
+      "source": "官方",
+      "tags": [
+        "白皮书",
+        "东亚"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

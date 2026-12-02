@@ -1,0 +1,36 @@
+{
+  "date": "2026-07-15",
+  "count": 2,
+  "items": [
+    {
+      "id": "2772a1c3f2",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-07-15",
+      "time_raw": "07-15",
+      "title": "🇬🇧 英国FCA正式将BNPL纳入监管（7/15）— 全球最严BNPL监管正式生效：强制可负担性评估、临时授权机构6个月内申请全授权、用户享Section 75",
+      "summary": "🇬🇧 **英国FCA正式将BNPL纳入监管**（7/15）— 全球最严BNPL监管正式生效：强制可负担性评估、临时授权机构6个月内申请全授权、用户享Section 75联合责任保护和金融申诉专员服务。预计行业收入冲击约14亿英镑。",
+      "url": "",
+      "source": "—",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "1f917411df",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-07-15",
+      "time_raw": "07-15",
+      "title": "🏦 英国 FCA BNPL 新规落地",
+      "summary": "7 月 15 日生效，要求可负担性检查——全球 BNPL 监管收紧趋势延续，可能影响东南亚/拉美监管思路",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

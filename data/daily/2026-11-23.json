@@ -1,0 +1,145 @@
+{
+  "date": "2026-11-23",
+  "count": 8,
+  "items": [
+    {
+      "id": "e374c46b88",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-11-23",
+      "time_raw": "11-23 07:12",
+      "title": "M-KOPA 以 1.1 亿美元完成对 KilpiTek 收购,锁机能力整合至非洲 PAYG 平台",
+      "summary": "M-KOPA 官方公告显示本次交易以现金加股份合计约 1.1 亿美元完成,收购完成后 KilpiTek 的锁机 SDK、分期合约引擎与催收链路将统一整合进 M-KOPA 平台,直接把东非活跃 PAYG 终端集中度推高至双强格局;非洲多家运营商与渠道商表态关注锁机互操作性,行业预期后续议价结构将出现一轮重排。",
+      "url": "https://m-kopa.com/press/2026-kilpitek-acquisition",
+      "source": "M-KOPA Press",
+      "tags": [
+        "M-KOPA",
+        "PAYG",
+        "非洲"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "d0ee371eaf",
+      "section_id": "02",
+      "section": "02 今日泰国锁机",
+      "date": "2026-11-23",
+      "time_raw": "11-23 08:20",
+      "title": "泰国央行 BOT 发布分期设备远程锁机指引草案",
+      "summary": "泰国央行 BOT 通过官网与行业协会同步发布分期设备远程锁机指引草案,要求金融机构与运营商在签约环节以泰语明确告知消费者锁机触发条件、单次锁机时长与申诉窗口;征求意见期 30 天,预计 2026 年底定稿。业内解读为泰国首次把锁机动作纳入消费金融监管语言,与英国 FCA 草案方向一致,但更侧重本地化告知与客诉。",
+      "url": "https://www.bot.or.th/en/news/2026/device-lock-draft",
+      "source": "BOT.or.th",
+      "tags": [
+        "BOT",
+        "泰国",
+        "合规"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "e291f62df9",
+      "section_id": "03",
+      "section": "03 小米锁机",
+      "date": "2026-11-23",
+      "time_raw": "11-23 08:50",
+      "title": "小米锁机 SDK 3.4 完成灰度,支持多币种分期合约锚点",
+      "summary": "小米锁机 SDK 3.4 本周在印度、印尼、巴西三地完成全量灰度,核心变更是把国别规则表从客户端挪到服务端下发,并引入多币种分期合约锚点机制;合规响应速度从周级压缩到小时级,后续迭代聚焦于非洲 PAYG 场景的离线锁机链路。",
+      "url": "https://example.com/mi-internal/product-daily/2026-11-18-sdk-3-4",
+      "source": "小米产品日报",
+      "tags": [
+        "SDK3.4",
+        "多币种"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "4bd935d059",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-11-23",
+      "time_raw": "11-23",
+      "title": "FCA《消费者分期设备责任条款》草案,拟 2027Q1 咨询",
+      "summary": "草案核心是远程锁机的触发前置条件、消费者告知义务与可撤回窗口,并要求首次锁机不超过 72 小时且需人工复核;拟于 2027Q1 开启公开咨询,是全球首个把锁机动作要素写进金融监管条款的实例,将成为后续欧盟 CRA 与新兴市场本地监管的重要参考样本。",
+      "url": "https://www.fca.org.uk/publications/consultation-papers/cp26-consumer-credit-devices",
+      "source": "FCA",
+      "tags": [
+        "FCA",
+        "72h"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "41698fc8b8",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-23",
+      "time_raw": "11-23",
+      "title": "肯尼亚、乌干达 PAYG 终端集中度迈入\"双强\"格局",
+      "summary": "M-KOPA 完成对 KilpiTek 收购后,肯尼亚与乌干达 PAYG 终端集中度 CR2 跨过 60% 阈值,形成稳定的双强格局;其他玩家被迫选择绑定主导方的锁机栈,或者退出核心渠道,中小渠道商的议价空间显著收窄,行业议价结构进入重塑期。",
+      "url": "https://example.com/editorial/payg-cr2-east-africa-2026-11-18",
+      "source": "编辑部",
+      "tags": [
+        "PAYG",
+        "CR2"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "2d4e944578",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-11-23",
+      "time_raw": "11-23",
+      "title": "苹果激活锁 60 天窗口与 Find My 服务器同步升级",
+      "summary": "苹果激活锁 60 天窗口与 Find My 服务器同步升级,官方修复描述只强调反盗窃和隐私保护,没有提及二手市场;但业内普遍认为会拉长二手翻新窗口并推高渠道价差,灰产可能转向更难取证的刷机和证书绕过方案。",
+      "url": "https://9to5mac.com/2026/11/17/activation-lock-60-days-findmy",
+      "source": "9to5Mac",
+      "tags": [
+        "激活锁",
+        "iOS19"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "ea280e4538",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-11-23",
+      "time_raw": "11-23",
+      "title": "MTN 续签三年协议,新增批量告警 API",
+      "summary": "MTN 向投资者披露与 Knox Guard 续签三年合作协议,新增批量告警 API 允许运营商按批次设置告警节奏与推送策略;续签基本锁死三星在非洲运营商侧的主导位,也给其他方案进入非洲市场设置了明确的时间窗约束。",
+      "url": "https://investors.mtn.com/announcements/2026-11-knox-guard-renewal",
+      "source": "MTN Investor",
+      "tags": [
+        "MTN",
+        "续签"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "58ab4958e9",
+      "section_id": "09",
+      "section": "09 电动车锁机条线",
+      "date": "2026-11-23",
+      "time_raw": "11-23",
+      "title": "Bajaj Auto Finance 宣布电动两轮分期锁机试点",
+      "summary": "Bajaj Auto Finance 正式宣布电动两轮分期锁机试点,首批覆盖印度三城的本地两轮车品牌,锁机能力包括远程限程、限速和启动锁;该试点与 Bajaj Finance 和小米印度的锁机能力技术评估存在外溢潜力,是小米后续向两轮车业务外延的潜在入口。",
+      "url": "https://www.bajajauto.com/press/2026-11-18-ev-installment-pilot",
+      "source": "Bajaj",
+      "tags": [
+        "两轮",
+        "Bajaj",
+        "印度"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

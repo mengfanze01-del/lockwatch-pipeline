@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-18",
+  "count": 1,
+  "items": [
+    {
+      "id": "efde89eb5c",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-18",
+      "time_raw": "11-18",
+      "title": "欧洲本周无公开动态(已核对四项主口径)",
+      "summary": "本周已核对 FCA、ECB、BaFin、AMF 四项主口径的官方公告、新闻稿和研讨议程,均无与锁机相关的新公开动态;栏目保留占位以维持节奏,避免跳过给读者造成口径不完整的误判。",
+      "url": "",
+      "source": "编辑部",
+      "tags": [
+        "占位"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

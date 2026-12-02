@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-08",
+  "count": 1,
+  "items": [
+    {
+      "id": "e56f6292fe",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-11-08",
+      "time_raw": "11-08",
+      "title": "BACEN 对分期设备锁机 KYC 口径发函澄清",
+      "summary": "巴西央行就分期设备锁机的 KYC 认定口径发函澄清,重点解决被代理场景下的责任主体识别问题,厘清了运营商、金融机构、厂商三方的分担关系;预计巴西主要运营商和分期渠道将在 12 月中旬恢复推广节奏,为之前因口径模糊而推迟的几个合作项目扫清障碍。",
+      "url": "https://www.bcb.gov.br/en/pressdetail/kyc-clarification-2026-11-08",
+      "source": "BACEN",
+      "tags": [
+        "BACEN",
+        "巴西"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

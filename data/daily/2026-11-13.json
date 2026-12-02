@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-13",
+  "count": 2,
+  "items": [
+    {
+      "id": "bfd5752931",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-11-13",
+      "time_raw": "11-13",
+      "title": "Google Device Management API v3 Preview 释出",
+      "summary": "Google 在 Android Developers 博客释出 Device Management API v3 Preview,核心变更是提供粒度化锁机权限控制与设备状态审计接口,主要面向企业分期和小微商户场景;Preview 版本距离正式稳定还有半年左右,但方向上为 Android 阵营提供了更标准化的锁机能力底座。",
+      "url": "https://android-developers.googleblog.com/2026/11/dmapi-v3-preview.html",
+      "source": "Android Dev",
+      "tags": [
+        "Google",
+        "DMAPI"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "832e555ced",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-11-13",
+      "time_raw": "11-13",
+      "title": "\"PAYG 设备拆解视频\"播放集中增长(YouTube 跨平台引流)",
+      "summary": "YouTube 上数个 PAYG 设备拆解视频播放量集中增长,部分视频在描述区留下私域联系方式引流到 Telegram 和 WhatsApp,形成跨平台的灰产引流链;短期内无法直接下架,但可作为平台处置证据链留存。原属 07 社媒巡检,按技术主体(拆解)分入 06 技术与产品。",
+      "url": "https://example.com/channel-redacted/youtube-payg-teardown-2026-11-13",
+      "source": "YouTube",
+      "tags": [
+        "YouTube",
+        "拆解",
+        "社媒"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

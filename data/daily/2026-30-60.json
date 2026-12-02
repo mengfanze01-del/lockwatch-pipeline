@@ -1,0 +1,20 @@
+{
+  "date": "2026-30-60",
+  "count": 1,
+  "items": [
+    {
+      "id": "83af10d1f7",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-30-60",
+      "time_raw": "30-60",
+      "title": "📋 印度 RBI 合规框架落地",
+      "summary": "分级锁定（30/60 天）、隐私保护、赔偿机制成为行业标杆。其他新兴市场（东南亚、非洲）可能参照制定类似法规",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

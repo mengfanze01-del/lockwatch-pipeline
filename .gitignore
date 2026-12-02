@@ -1,0 +1,5 @@
+
+# fetcher raw & intermediate（可选择保留或忽略，MVP 阶段先保留，便于复盘）
+# raw/
+# matched/
+# candidates/

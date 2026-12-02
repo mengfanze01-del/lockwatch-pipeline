@@ -1,0 +1,64 @@
+{
+  "date": "2026-09-28",
+  "count": 4,
+  "items": [
+    {
+      "id": "915b6584ec",
+      "section_id": "03",
+      "section": "03 小米锁机",
+      "date": "2026-09-28",
+      "time_raw": "09-28",
+      "title": "印度节日季电商首两天 GMV 约 24,200 亿卢比（约 25 亿美元），手机占比 38-40% 为最大品类；Counterpoint 预计节日季销量同比下降 12% 但市场价值增长 5%",
+      "summary": "Redseer 数据：首两天约 8-9 千万订单、6,000-6,500 万消费者参与。手机 GMV 约 9,100-9,600 亿卢比。**分期成为支撑高端化的核心引擎**——Samsung/vivo/小米/Realme/OPPO 首次将 EMI 延长至 30 个月（高端）和 18 个月（入门/中端），**分期在智能手机销售中的占比升至 42-43%**（2025 年约 35%），65% 以上高端机通过 EMI 购买。厂商承担 8-18% 利息成本。（来源：[Economic Times](https://m.economictimes.com/industry/services/retai",
+      "url": "https://m.economictimes.com/industry/services/retail/e-commerce-festive-sales-touch-rs-24000-crore-in-first-two-days-mobiles-lead/amp_articleshow/134868597.cms",
+      "source": "Economic Times",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "ba8d2bd567",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-09-28",
+      "time_raw": "09-28",
+      "title": "🇳🇬 尼日利亚 | CBN 对 fintech 市场份额实施限制，Moove 宣布退出尼日利亚市场（详见第二章）",
+      "summary": "CBN 对 fintech 市场份额实施限制，Moove 宣布退出尼日利亚市场（详见第二章）。（来源：[WeeTracker](https://weetracker.com/weetracker-free-reads-african-startup-news/?article=nigeria-cbn-fintech-market-share-restrictions)） | CBN 监管收紧信号明确，大型 fintech 扩张受限。对设备分期/锁机模式的合规要求可能进一步提高。",
+      "url": "https://weetracker.com/weetracker-free-reads-african-startup-news/?article=nigeria-cbn-fintech-market-share-restrictions",
+      "source": "WeeTracker",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "b8f682e6a9",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-09-28",
+      "time_raw": "09-28",
+      "title": "🇮🇳 印度 | Counterpoint 确认：印度智能手机均价 2026H1 上涨 16%（存储成本+卢比贬值），1-9 月销量同比下降超 12%",
+      "summary": "Counterpoint 确认：印度智能手机均价 2026H1 上涨 16%（存储成本+卢比贬值），1-9 月销量同比下降超 12%。节日季（10-11 月）销量预计同比降 12%，但市场价值增长 5%——量缩价升。（来源：[The Raisina Hills](https://theraisinahills.com/smartphone-prices-india-memory-costs-2026/)、[TazaPulse](https://tazapulse.com/festive-phone-market-set-to-shrink-in-volume/)） | \"量缩价升\"格局强化分期",
+      "url": "https://theraisinahills.com/smartphone-prices-india-memory-costs-2026/",
+      "source": "The Raisina Hills",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "5cfc8f09a7",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-09-28",
+      "time_raw": "09-28",
+      "title": "🇮🇩 印尼 | 印尼 BNPL 账户数达 3,355 万（截至 2026 年 7 月，同比+33.54%）",
+      "summary": "印尼 BNPL 账户数达 3,355 万（截至 2026 年 7 月，同比+33.54%）。Kredivo 在安汶用户增长 4.5 倍，向印尼东部扩张。（来源：[Infobanknews](https://infobanknews.com/kredivo-ekspansi-paylater-ke-indonesia-timur-pengguna-ambon-tumbuh-45-kali-lipat)） | BNPL 渗透率持续走高，为\"分期+锁机\"提供用户基础。",
+      "url": "https://infobanknews.com/kredivo-ekspansi-paylater-ke-indonesia-timur-pengguna-ambon-tumbuh-45-kali-lipat",
+      "source": "Infobanknews",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

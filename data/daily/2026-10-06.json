@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-06",
+  "count": 3,
+  "items": [
+    {
+      "id": "95ee9ca3d2",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-10-06",
+      "time_raw": "10-06",
+      "title": "尼日利亚 | 已启用 | 设备 IMEI 中央注册，10/6 截止 | 2026-10-06",
+      "summary": "已启用 | 设备 IMEI 中央注册，10/6 截止 | 2026-10-06",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "ab755f5601",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-10-06",
+      "time_raw": "10-06",
+      "title": "🇳🇬 尼日利亚启用中央设备身份注册（CEIR）（9/9 宣布，9/11 报道）— NCC 上线 Device Management System + 中央 IM",
+      "summary": "🇳🇬 **尼日利亚启用中央设备身份注册（CEIR）**（9/9 宣布，9/11 报道）— NCC 上线 Device Management System + 中央 IMEI 注册库，要求存量设备于 **2026 年 10 月 6 日**前完成登记，未登记、不合规或报失设备将被禁止接入本地网络。（[Ecofin Agency](https://www.ecofinagency.com/news-digital/1109-58820-nigeria-moves-to-block-unregistered-devices-from-its-networks)、[Afrikactus](https:/",
+      "url": "https://www.ecofinagency.com/news-digital/1109-58820-nigeria-moves-to-block-unregistered-devices-from-its-networks",
+      "source": "Ecofin Agency",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "7f642d9ea7",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-10-06",
+      "time_raw": "10-06",
+      "title": "非洲（尼日利亚） | NCC 启用 CEIR，10/6 存量登记截止 | 设备身份管理基础设施补齐，对\"设备锁定\"生态是正向基础",
+      "summary": "NCC 启用 CEIR，10/6 存量登记截止 | 设备身份管理基础设施补齐，对\"设备锁定\"生态是正向基础",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

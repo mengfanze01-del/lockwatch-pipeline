@@ -1,0 +1,54 @@
+{
+  "date": "2026-08-05",
+  "count": 3,
+  "items": [
+    {
+      "id": "ebc4839cc6",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-08-05",
+      "time_raw": "08-05",
+      "title": "🇻🇪 \\*\\*委内瑞拉Cashea完成$100M双轮融资（8/5 El Español等报道）— A轮$40M（B轮$60M，FinSight领投），累计100",
+      "summary": "🇻🇪 \\*\\*委内瑞拉Cashea完成$100M双轮融资**（8/5 El Español等报道）— A轮$40M（B轮$60M，FinSight领投），累计1000万+用户（占委内瑞拉成年人口50%+），4万+商家，1亿+笔交易，估值超$660M。\"硬锁机\"vs\"软BNPL\"双轨格局进一步分化。",
+      "url": "",
+      "source": "—",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "2c6fa7ef50",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-08-05",
+      "time_raw": "08-05",
+      "title": "💵 PayJoy聚焦巴西5G手机分期（8/5 Teletime报道）— 累计向1300万+巴西人提供信贷，100+款机型可融资，约50%为5G手机；运营逻辑：\"",
+      "summary": "💵 **PayJoy聚焦巴西5G手机分期（8/5 Teletime报道）— 累计向1300万+巴西人提供信贷，100+款机型可融资，约50%为5G手机**；运营逻辑：\"降首付+3/6/9个月双周分期+boleto/Pix还款\"，逾期锁机（但**不锁SIM卡**）。同期招聘Principal PM, Mobile Product，显示PayJoy正在从\"分期服务商\"升级为\"移动金融APP平台\"。\n\n---",
+      "url": "",
+      "source": "—",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "7ba22dff20",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-08-05",
+      "time_raw": "08-05",
+      "title": "🌍 三星金融全球扩张+摩洛哥Samsung Finance+上线（8/5）— 摩洛哥成为首个非洲市场引入Samsung Finance+，通过SOFAC合作，最",
+      "summary": "🌍 **三星金融全球扩张+摩洛哥Samsung Finance+上线**（8/5）— 摩洛哥成为**首个非洲市场引入Samsung Finance+，通过SOFAC合作，最长36个月分期，月付低至100 MAD起，采用Knox Guard技术实现设备锁机，20分钟内完成审批**。同期印度Galaxy Z系列30个月免息EMI（Fold8 Ultra ₹6,667/月起）、巴西Z Fold8 Itaú 21期免息，全球高端机型\"分期化\"加速。",
+      "url": "",
+      "source": "—",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    }
+  ]
+}

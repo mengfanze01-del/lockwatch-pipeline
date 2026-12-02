@@ -1,0 +1,120 @@
+{
+  "date": "2026-09-14",
+  "count": 8,
+  "items": [
+    {
+      "id": "0409435453",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-09-14",
+      "time_raw": "09-14",
+      "title": "南亚（孟加拉/巴基斯坦）",
+      "summary": "本周无重大新增 | 观察为主",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "e1449372a7",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-09-14",
+      "time_raw": "09-14",
+      "title": "拉美（墨西哥/巴西/哥伦比亚）",
+      "summary": "Nelo 续签 1 亿额度；PayJoy 巴西推 5G 分期 | 分期渗透加深，但逾期与消费者争议同步抬头",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "9d1b1c452e",
+      "section_id": "02",
+      "section": "02 今日泰国锁机",
+      "date": "2026-09-14",
+      "time_raw": "09-14",
+      "title": "东南亚（泰国） | BoT 拟 Q4 发 BNPL 牌照 | 牌照准入将是新玩家（含我们）的关键前置条件",
+      "summary": "BoT 拟 Q4 发 BNPL 牌照 | 牌照准入将是新玩家（含我们）的关键前置条件",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "28a711da52",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-09-14",
+      "time_raw": "09-14",
+      "title": "南亚（印度） | RBI 新指引明确设备限制边界，2027/1/1 生效 | 合规化转折点：融资设备锁机被认可，非融资设备锁机被划红线",
+      "summary": "RBI 新指引明确设备限制边界，2027/1/1 生效 | 合规化转折点：融资设备锁机被认可，非融资设备锁机被划红线",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "8c40c0d5ec",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-09-14",
+      "time_raw": "09-14",
+      "title": "东南亚（印尼） | OJK 通报 BNPL 新规执行良好",
+      "summary": "OJK 通报 BNPL 新规执行良好；BNPL 余额同比 +54.65% | 收入/年龄/机构数门槛抬升准入合规成本，但市场增速强劲",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "0f742d73f5",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-09-14",
+      "time_raw": "09-14",
+      "title": "🇵🇭 PayJoy 联手 Kservico 把菲律宾分期推向非城市市场（9/14–9/15）— PayJoy Philippines 与家电电子零售商 Kser",
+      "summary": "🇵🇭 **PayJoy 联手 Kservico 把菲律宾分期推向非城市市场**（9/14–9/15）— PayJoy Philippines 与家电电子零售商 Kservico 合作，借助其**近 170 家门店**网络，将手机分期覆盖范围从城市扩展到非城市地区。（[Context.ph](https://context.ph/2026/09/14/payjoy-kservico-expand-smartphone-financing-beyond-cities/)、[FintechNewsPh](https://fintechnewsph.com/payjoy-kservico-team-u",
+      "url": "https://context.ph/2026/09/14/payjoy-kservico-expand-smartphone-financing-beyond-cities/",
+      "source": "Context.ph",
+      "tags": [
+        "核心要点"
+      ],
+      "is_core": true,
+      "origin": "current_html"
+    },
+    {
+      "id": "372992186c",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-09-14",
+      "time_raw": "09-14",
+      "title": "东南亚（菲律宾/越南）",
+      "summary": "PayJoy 菲律宾下沉非城市市场 | 渠道下沉 + 零售商合作是可复制路径",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "973e58667d",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-09-14",
+      "time_raw": "09-14",
+      "title": "非洲（肯尼亚/南非） | 三星×Watu 地推分期模式被媒体详细复盘 | 印证\"分期+锁机\"是非洲做大蛋糕的主要方式",
+      "summary": "三星×Watu 地推分期模式被媒体详细复盘 | 印证\"分期+锁机\"是非洲做大蛋糕的主要方式",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

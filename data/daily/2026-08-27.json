@@ -1,0 +1,48 @@
+{
+  "date": "2026-08-27",
+  "count": 3,
+  "items": [
+    {
+      "id": "14aac8f01a",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-08-27",
+      "time_raw": "08-27",
+      "title": "South Africa NCR Updates Reporting Codes: BNPL Debt to Be Reported to Credit Bureaus, \"Invisible Credit\" Era Ends",
+      "summary": "8 月 27 日，南非国家信用监管局（NCR）更新了与信息共享相关的报告准则（Reporting Codes），要求 BNPL 服务商将用户的分期数据上报至信用局，使其对传统信贷机构可见。",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "c2c1c48fde",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-08-27",
+      "time_raw": "08-27",
+      "title": "🇮🇩 印尼 | OJK 发布 PADK No.2/2026（8/27） | 最低年龄 18 岁或已婚",
+      "summary": "OJK 发布 PADK No.2/2026（8/27） | 最低年龄 18 岁或已婚；最低月收入 Rp 300 万；DTI 上限 2027-2028 年 40%、2029 年起 30%；BNPL 余额 Rp 13.4 万亿（YoY +57%）；NPF 3.09%（较 3.44% 改善）",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "e01daffcd2",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-08-27",
+      "time_raw": "08-27",
+      "title": "Samsung | 🟢 ① Galaxy S26 FE 发布（8/27），One UI 9 首发，7 年 OS 升级+安全更新 ② 南非 Samsung Wallet 推出 Sca…",
+      "summary": "🟢 ① Galaxy S26 FE 发布（8/27），One UI 9 首发，7 年 OS 升级+安全更新 ② 南非 Samsung Wallet 推出 Scan to Pay QR 支付功能（8/28），由 EFT Corp 提供 ③ Galaxy S26 FE Enterprise Edition 同步推出，含 Knox Suite 企业版许可",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}

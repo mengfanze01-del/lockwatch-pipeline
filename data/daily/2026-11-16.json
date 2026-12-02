@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-16",
+  "count": 3,
+  "items": [
+    {
+      "id": "f2f54d56e2",
+      "section_id": "02",
+      "section": "02 今日泰国锁机",
+      "date": "2026-11-16",
+      "time_raw": "11-16 15:40",
+      "title": "Lazada 与 Shopee 泰国站分期锁机手机销量破 10 万台",
+      "summary": "Lazada 与 Shopee 泰国站 Q4 以来分期锁机机型累计销量突破 10 万台,头部品牌包括三星、小米、OPPO 与本地品牌 Wiko,锁机 SDK 由 Samsung Knox Guard 和第三方平台共同支撑。平台数据显示,来自二三线城市的订单占比超过 60%,催收逾期率在接入锁机后下降约 14%,是泰国电商侧首次系统性披露锁机对分期风控的改善效果。",
+      "url": "https://www.nationthailand.com/business/2026-11-16-lazada-shopee-installment",
+      "source": "The Nation",
+      "tags": [
+        "Lazada",
+        "Shopee",
+        "电商"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "c5e070ba6a",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-16",
+      "time_raw": "11-16",
+      "title": "印度次级分期渠道锁机 SDK 装机数破 8000 万",
+      "summary": "印度次级分期渠道锁机 SDK 装机总量在 11 月破 8000 万台,主要增量来自南印两州的小额分期场景;锁机 SDK 正在从头部运营商向次级渠道普及,与 Bajaj Finance 等金融机构的合作意味着锁机能力正在被纳入消费金融风控的基础层。",
+      "url": "https://example.com/editorial/india-sdk-80m-2026-11-16",
+      "source": "编辑部",
+      "tags": [
+        "印度",
+        "SDK"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    },
+    {
+      "id": "51d96a0316",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-16",
+      "time_raw": "11-16",
+      "title": "\"PAYG 设备刷机解锁\"小组活跃度回升(Facebook/肯尼亚加纳)",
+      "summary": "Facebook 上数个 PAYG 设备刷机解锁小组活跃度连续两周回升,发帖集中在肯尼亚和加纳两地,内容主要是刷机教程、工具贩卖和二手回收报价;对 M-KOPA 收购后的新平台而言需要尽快关注,避免形成灰产口碑外溢。原属 07 社媒巡检,按区域主体分入 05 区域市场。",
+      "url": "https://example.com/channel-redacted/fb-payg-flash-group-2026-11-16",
+      "source": "渠道脱敏",
+      "tags": [
+        "Facebook",
+        "非洲",
+        "灰产",
+        "社媒"
+      ],
+      "is_core": false,
+      "origin": "current_html"
+    }
+  ]
+}
