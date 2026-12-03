@@ -2,8 +2,8 @@ name: lockwatch-daily
 
 on:
   schedule:
-    # CST 08:00 = UTC 00:00；CST 21:00 = UTC 13:00
-    - cron: "0 0 * * *"
+    # CST 09:00 = UTC 01:00（早档从 08:00 挪到 09:00 避开 MiCO Autopilot 8a3f21f6）；CST 21:00 = UTC 13:00
+    - cron: "0 1 * * *"
     - cron: "0 13 * * *"
   workflow_dispatch:
     inputs:
@@ -69,4 +69,6 @@ jobs:
             exit 0
           fi
           git commit -m "chore: daily pipeline ${{ steps.date.outputs.run_date }}"
+          # 推送前 rebase 一次，避让 MiCO Autopilot 08:00 的产物
+          git pull --rebase origin main
           git push

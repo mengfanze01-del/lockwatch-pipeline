@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T00:05:24+00:00",
-  "count": 256,
+  "generated_at": "2026-12-03T02:53:44+00:00",
+  "count": 295,
   "items": [
     {
       "id": "d538d54538",
@@ -815,6 +815,123 @@
       "origin": "current_html"
     },
     {
+      "id": "d68a42451a",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-10-08",
+      "time_raw": "10-08",
+      "title": "M-KOPA 以约 800 万美元 100% 收购芬兰锁机技术公司 KilpiTek",
+      "summary": "从\"租用第三方锁定\"转向自有风控基础设施，分期手机远程锁定能力从外采转自有；客户 1,000 万、营收约 6 亿美元，8 年首个 100 万 → 6 年新增 900 万，智能手机转向驱动超高速增长。",
+      "url": "https://dealroom.co/news/160706-m-kopa-buys-finnish-phone-locking-firm-kilpitek-for-8m/",
+      "source": "Business360News / Dealroom / TechCabal",
+      "tags": [
+        "M-KOPA",
+        "KilpiTek",
+        "收购",
+        "锁机技术"
+      ],
+      "is_core": false,
+      "origin": "weekly_background",
+      "source_issue": "17c"
+    },
+    {
+      "id": "744d4400af",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-11-07",
+      "time_raw": "11-07",
+      "title": "东非破解黑产公开揽客：社媒明码标价解锁 M-KOPA/D-Light/Sunking/Watu 融资设备",
+      "summary": "肯尼亚社媒出现公开解锁服务广告（11.07）：\"MKOPA、D-LIGHT、SUNKING、WATU CREDIT 手机解锁器，价格公道\"，另帖点名 PayJoy/M-KOPA；与《破解生态威胁情报》监控关键词（payjoy bypass、m-kopa unlock）完全吻合——黑产以\"本地服务点+公开报价\"形态常态化运营。",
+      "url": "https://www.facebook.com/groups/996066128216873/posts/1868952150928262/",
+      "source": "Facebook 肯尼亚解锁服务帖",
+      "tags": [
+        "破解黑产",
+        "M-KOPA",
+        "解锁服务",
+        "威胁情报"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "19"
+    },
+    {
+      "id": "02e8d3d24a",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-11-10",
+      "time_raw": "11-10",
+      "title": "PayJoy CEO 播客定调\"手机=数字抵押品+区块链\"路线",
+      "summary": "11 月 10 日 PayJoy CEO Doug Ricket 登上 The Money Pot 播客，阐述以智能手机为数字抵押、借区块链创新向全球南方扩大信贷覆盖；PayJoy 覆盖 9 国 2,000 万客户、累计融资超 USD 3.5B（2026-05 官方口径）。",
+      "url": "https://www.payjoy.com/newsroom",
+      "source": "PayJoy Newsroom / The Money Pot",
+      "tags": [
+        "PayJoy",
+        "区块链",
+        "数字抵押品"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "17a"
+    },
+    {
+      "id": "1e4aa149de",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-11-16",
+      "time_raw": "11-16",
+      "title": "Quora 上 M-KOPA 设备\"移除 tracer/卸载软件\"讨论持续",
+      "summary": "终端用户侧绕锁意图常态化，与社媒解锁广告共同构成破解生态观察面。",
+      "url": "https://www.quora.com/How-do-I-remove-an-MKopa-phone-s-tracer",
+      "source": "Quora",
+      "tags": [
+        "M-KOPA",
+        "绕锁",
+        "Quora"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "19"
+    },
+    {
+      "id": "8bc951b44e",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-11-17",
+      "time_raw": "11-17",
+      "title": "M-KOPA 与 Freshworks 联合线上研讨：AI 时代客服规模化",
+      "summary": "11 月 17 日线上研讨，M-KOPA 分享超 500 万客户规模下的服务运营实践，头部设备融资商把 AI 客服作为降本增效抓手。",
+      "url": "https://www.linkedin.com/",
+      "source": "Freshworks / LinkedIn",
+      "tags": [
+        "M-KOPA",
+        "AI客服",
+        "Freshworks"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "20"
+    },
+    {
+      "id": "0c3ef83f8f",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-11-17",
+      "time_raw": "11-17",
+      "title": "社媒/短视频解锁广告专项巡检命中：\"无监管锁\"营销话术 + FRP 解锁工具站",
+      "summary": "今日头条短视频以\"没有监管锁\"为卖点招揽租机分期客户（规避锁机风控的诱导性宣传）；frp-unlock.com 等 FRP 解锁工具站长期运营，提供 Google 账户锁绕过工具，属破解生态基础设施。",
+      "url": "https://frp-unlock.com/",
+      "source": "今日头条 / 独立工具站",
+      "tags": [
+        "解锁广告",
+        "FRP",
+        "监管锁",
+        "威胁情报"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "20"
+    },
+    {
       "id": "94f2473f38",
       "section_id": "01",
       "section": "01 今日信息流",
@@ -1019,6 +1136,26 @@
       "tags": [],
       "is_core": false,
       "origin": "current_html"
+    },
+    {
+      "id": "48dd5911b1",
+      "section_id": "02",
+      "section": "02 今日泰国锁机",
+      "date": "2026-10-19",
+      "time_raw": "10-19",
+      "title": "泰国央行拟对 BNPL 数字平台实施牌照管理",
+      "summary": "提案要求数字平台运营商必须持牌，以遏制消费者过度借贷；叠加英国 FCA 自 2026-07-15 将约 1,100 万 BNPL 用户纳入监管，全球分期消费金融监管持续收紧（背景/窗口外）。",
+      "url": "https://www.bot.or.th/",
+      "source": "泰国央行公告 / 腾讯新闻",
+      "tags": [
+        "泰国",
+        "BNPL",
+        "牌照",
+        "BOT"
+      ],
+      "is_core": false,
+      "origin": "weekly_background",
+      "source_issue": "20"
     },
     {
       "id": "09a206e52d",
@@ -1367,7 +1504,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": true
     },
     {
@@ -1384,7 +1521,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": true
     },
     {
@@ -1401,7 +1538,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": true
     },
     {
@@ -2181,6 +2318,26 @@
       "origin": "current_html"
     },
     {
+      "id": "db0d265496",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-09-30",
+      "time_raw": "09-30",
+      "title": "中国八部门信贷营销新规施行，整治借贷广告诱导与暗黑模式",
+      "summary": "2026-09-30 起实施；《消费者报道》10-27 警示手机租赁监管锁陷阱；黑猫投诉上即分期\"借款买手机被装监管锁\"（2026-01-07）、人人租\"买断后监管锁未解除\"（2026-01-02）——锁机告知义务与买断后解锁履约是投诉高发点。",
+      "url": "https://www.21jingji.com/",
+      "source": "网易 / 21 世纪经济报道 / 黑猫投诉",
+      "tags": [
+        "中国",
+        "信贷营销",
+        "监管锁",
+        "投诉"
+      ],
+      "is_core": false,
+      "origin": "weekly_background",
+      "source_issue": "20"
+    },
+    {
       "id": "b837bb6a94",
       "section_id": "04",
       "section": "04 监管与合规",
@@ -2226,6 +2383,45 @@
       "origin": "current_html"
     },
     {
+      "id": "c33149ba1b",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-11-06",
+      "time_raw": "11-06",
+      "title": "RBI 设备锁\"高度设防\"路径持续发酵：90 天宽限期、仅限融资标的设备",
+      "summary": "监管脉络：2025-09 起审视设备锁技术 → 2026-05 草案（含 90 天宽限期）→ 2026-08 第三修正案指示落地解读。锁定对象限定融资标的设备本身，强调程序设防与可审计催收；争议集中于设备准公共品属性、误锁救济与隐私。2027-01-01 生效窗口不变。",
+      "url": "https://vinodkothari.com/2026/05/remote-device-locking-rbi-proposes-highly-guarded-path/",
+      "source": "Vinod Kothari / Mint / Indian Express",
+      "tags": [
+        "RBI",
+        "设备锁",
+        "宽限期",
+        "印度"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "17c"
+    },
+    {
+      "id": "4008075c7a",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-11-06",
+      "time_raw": "11-06",
+      "title": "风险信号：智能机 EMI 逾期上升，部分放贷方停止远程锁机",
+      "summary": "逾期走高叠加合规审慎，有放贷方弃用远程锁机（remote cell blocking）——设备\"担保物\"属性弱化、贴息成本可能转为拨备成本；反向凸显锁机可靠性与合规分级能力的价值。（Economic Times 报道时间较早，作背景警示）",
+      "url": "https://www.economictimes.com/tech/technology/smartphone-emi-defaults-rise-as-lenders-stop-remote-cell-blocking/articleshow/125622029.cms",
+      "source": "Economic Times",
+      "tags": [
+        "EMI",
+        "逾期",
+        "远程锁机"
+      ],
+      "is_core": false,
+      "origin": "weekly_background",
+      "source_issue": "17c"
+    },
+    {
       "id": "e56f6292fe",
       "section_id": "04",
       "section": "04 监管与合规",
@@ -2260,6 +2456,26 @@
       "origin": "current_html"
     },
     {
+      "id": "846e8918ae",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-11-11",
+      "time_raw": "11-11",
+      "title": "OJK 要求银行在 P2P 合作贷 NPL 飙升时暂停放贷，印尼 P2P 不良率已达 5.36%",
+      "summary": "印尼 P2P 不良率超 OJK 5% 阈值；银行资金方对分期资产更谨慎，BNPL/设备分期合作的资产质量门槛提高；POJK 32/2025 BNPL 专规下牌照与杠杆约束持续收紧（窗口外背景）。",
+      "url": "https://fintechnews.id/111032/lending/ojk-p2p-lending-banks-npl-warning/",
+      "source": "Fintech News Indonesia / CrowdSpace",
+      "tags": [
+        "OJK",
+        "印尼",
+        "P2P",
+        "NPL"
+      ],
+      "is_core": false,
+      "origin": "weekly_background",
+      "source_issue": "21"
+    },
+    {
       "id": "c01334d5b1",
       "section_id": "04",
       "section": "04 监管与合规",
@@ -2275,6 +2491,45 @@
       ],
       "is_core": false,
       "origin": "current_html"
+    },
+    {
+      "id": "b8c8b383a7",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-11-15",
+      "time_raw": "11-15",
+      "title": "印度：未注册贷款 App 无权锁机，RBI 引导公众经 Sachet 门户举报",
+      "summary": "合规放贷方的锁机权与持牌绑定，灰色渠道锁机被明确排除，利好持牌玩家的风控工具合法性；RBI 设备锁规则 2027-01-01 生效（30 天部分限制/60 天全锁/1 小时解锁/₹250 小时赔偿），Loksiz 11-03 上线 57 问 FAQ 持续更新。",
+      "url": "https://www.loksiz.com/faqs",
+      "source": "Loksiz FAQ / Reuters",
+      "tags": [
+        "RBI",
+        "Sachet",
+        "锁机权",
+        "印度"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "17a"
+    },
+    {
+      "id": "d0d728ce1a",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-11-16",
+      "time_raw": "11-16",
+      "title": "印度信贷决策监管趋严：RBI 模型风险管理指引引发讨论，设备锁被律所定位\"新追收手段\"",
+      "summary": "行业对 RBI 模型风险管理（credit decisioning 合规）讨论升温；Cyril Amarchand 律所将设备锁定性为\"进入监管视野的新追收手段\"——合规窗口（2027-01 机构就绪）口径不变。",
+      "url": "https://corporate.cyrilamarchandblogs.com/2026/07/device-locking-in-digital-lending-welcoming-the-new-recovery-agent-in-town/",
+      "source": "Trustt / Cyril Amarchand",
+      "tags": [
+        "RBI",
+        "模型风险",
+        "信贷决策"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "19"
     },
     {
       "id": "4bd935d059",
@@ -2294,6 +2549,26 @@
       "origin": "current_html"
     },
     {
+      "id": "fb17bb15cc",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-11-23",
+      "time_raw": "11-23",
+      "title": "RBI 就\"电子银行交易预防性保障\"发布 7 份修订指令草案，反欺诈合规向分期链路渗透",
+      "summary": "11 月 23 日印度央行就可信人机制、紧急止付开关等发布 7 份修订指令草案，征求意见截止 2026-12-14；叠加 RBI 设备锁修订方向（2027-01-01 生效）35 天倒计时，印度设备分期合规成本与时点均已锁定。",
+      "url": "https://www.weiyangx.com/488232.html",
+      "source": "未央网 / Loksiz",
+      "tags": [
+        "RBI",
+        "反欺诈",
+        "止付",
+        "印度"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "21"
+    },
+    {
       "id": "406388c084",
       "section_id": "04",
       "section": "04 监管与合规",
@@ -2301,20 +2576,6 @@
       "time_raw": "11-30",
       "title": "马来西亚 | Consumer Credit Commission牌照制 | 申请截止11月30日 | 从\"无监管\"走向\"强制授权\"",
       "summary": "Consumer Credit Commission牌照制 | 申请截止11月30日 | 从\"无监管\"走向\"强制授权\"",
-      "url": "",
-      "source": "—",
-      "tags": [],
-      "is_core": false,
-      "origin": "current_html"
-    },
-    {
-      "id": "83af10d1f7",
-      "section_id": "04",
-      "section": "04 监管与合规",
-      "date": "2026-30-60",
-      "time_raw": "30-60",
-      "title": "📋 印度 RBI 合规框架落地",
-      "summary": "分级锁定（30/60 天）、隐私保护、赔偿机制成为行业标杆。其他新兴市场（东南亚、非洲）可能参照制定类似法规",
       "url": "",
       "source": "—",
       "tags": [],
@@ -2756,6 +3017,65 @@
       "origin": "current_html"
     },
     {
+      "id": "5bee6d6566",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-06",
+      "time_raw": "11-06",
+      "title": "Counterpoint：印度智能机融资渗透率升至约 42%，分期成为市场结构",
+      "summary": "涨价推动下印度智能机融资渗透率约 42%（三星领跑）；Tier-2 城市 EMI 渗透超 50%、贡献 57% 融资量；Q2 2026 平均融资期限拉长至 10 个月；节日季三星/vivo/小米把 EMI 拉长至 30 个月并自担利息成本。",
+      "url": "https://counterpointresearch.com/default.htm/insights/average-smartphone-financing-tenure-reaches-10-months-in-q2-2026",
+      "source": "Counterpoint / Business Standard / Economic Times",
+      "tags": [
+        "Counterpoint",
+        "印度",
+        "EMI",
+        "融资渗透"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "17c"
+    },
+    {
+      "id": "459422bf06",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-06",
+      "time_raw": "11-06",
+      "title": "Sun King 以 EZ 系列 PAYGO 手机+肯尼亚本地制造入局，挑战 M-KOPA/Watu",
+      "summary": "以分期智能手机入局肯尼亚，沿用太阳能 PAYGO\"小额分期+远程停用\"运营能力，宣布肯尼亚本地制造；\"设备被远程锁定/所有权转移条件\"条款的消费者认知落差被点名（信任缺口）。",
+      "url": "https://pro.edgex.exchange/en-US/news/article/sun-king-ez3-paygo-smartphone-kenya",
+      "source": "edgeX / Brandspur",
+      "tags": [
+        "Sun King",
+        "肯尼亚",
+        "PAYGO"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "17c"
+    },
+    {
+      "id": "391a470152",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-09",
+      "time_raw": "11-09",
+      "title": "Yoco 获 USD 100M 信贷额度；Samsung 以日供/周供分期在非洲 -16.6% 下滑市场逆势扩张",
+      "summary": "南非 Yoco 获 1 亿美元信贷额度（中小企业信用扩张延续）；Samsung 在非洲智能手机市场同比 -16.6% 的下行周期中以日供/周供灵活分期策略驱动出货，设备锁为逾期管理托底（据报待核）。",
+      "url": "https://techcabal.com/",
+      "source": "TechCabal / 行业社媒转述",
+      "tags": [
+        "Yoco",
+        "三星",
+        "非洲",
+        "分期"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "17a"
+    },
+    {
       "id": "9cd3c6ea98",
       "section_id": "05",
       "section": "05 区域市场",
@@ -2770,6 +3090,26 @@
       ],
       "is_core": false,
       "origin": "current_html"
+    },
+    {
+      "id": "b5461fa29b",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-15",
+      "time_raw": "11-15",
+      "title": "内存危机压制出货：印度 3Q26 智能机出货 3,580 万台（-26% YoY，十年同期最低）",
+      "summary": "全球 3Q26 下滑约 20%；中国品牌在印份额从 75%（3Q25）降至约 68%（3Q26）；涨价+消费谨慎抑制换机。出货下行与 ASP 上行并存，直接推升分期需求与单户授信敞口。",
+      "url": "https://omdia.tech.informa.com/pr/2026/oct/indias-smartphone-shipments-fell-26percent-to-a-decade-low-third-quarter-level-despite-festive-season",
+      "source": "Omdia / TelecomLead / Times of India",
+      "tags": [
+        "Omdia",
+        "印度",
+        "出货",
+        "内存危机"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "17a"
     },
     {
       "id": "c5e070ba6a",
@@ -2808,6 +3148,25 @@
       "origin": "current_html"
     },
     {
+      "id": "9fbf0e5127",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-16",
+      "time_raw": "11-16",
+      "title": "东南亚 Q2 2026 智能机出货同比 -15%，三年最大跌幅",
+      "summary": "需求承压反而强化分期作为转化刚需的逻辑，与\"分期从促销工具变基础购买方式\"主线一致（背景数据）。",
+      "url": "https://www.facebook.com/gadgetbytenepal/posts/southeast-asias-smartphone-market-is-facing-its-sharpest-decline-in-over-three-y/1480899900735043/",
+      "source": "GadgetByTenepal",
+      "tags": [
+        "东南亚",
+        "出货",
+        "市场"
+      ],
+      "is_core": false,
+      "origin": "weekly_background",
+      "source_issue": "19"
+    },
+    {
       "id": "efde89eb5c",
       "section_id": "05",
       "section": "05 区域市场",
@@ -2822,6 +3181,25 @@
       ],
       "is_core": false,
       "origin": "current_html"
+    },
+    {
+      "id": "e5178da3df",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-18",
+      "time_raw": "11-18",
+      "title": "印度排灯节消费贷 74/100 流向手机购买",
+      "summary": "据报排灯节期间每 100 笔消费贷中 74 笔用于手机购买；Q2 分期渗透率二线城 57.5%、平均期限 10 个月。",
+      "url": "https://telanganatoday.com/indias-smartphone-financing-tenure-averages-10-months-in-q2",
+      "source": "Business Today / Telangana Today",
+      "tags": [
+        "印度",
+        "排灯节",
+        "消费贷"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "21"
     },
     {
       "id": "41698fc8b8",
@@ -2839,6 +3217,105 @@
       ],
       "is_core": false,
       "origin": "current_html"
+    },
+    {
+      "id": "60d23e906a",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-23",
+      "time_raw": "11-23",
+      "title": "M-KOPA 发布非洲五国智能机渗透率盘点",
+      "summary": "覆盖肯尼亚、尼日利亚、加纳、乌干达、南非的智能手机渗透率盘点，为其分期客群扩张提供市场底稿。",
+      "url": "https://www.m-kopa.com/blog",
+      "source": "M-KOPA Blog",
+      "tags": [
+        "M-KOPA",
+        "非洲",
+        "渗透率"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "21"
+    },
+    {
+      "id": "34e9a45f20",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-25",
+      "time_raw": "11-25",
+      "title": "PayJoy 南非 Black Friday 分期促销（11.27-11.30）",
+      "summary": "PayJoy ZA 联合参与门店推黑五购机分期活动，为期 4 天、售完即止；显示 PayJoy 在南非以购物节节点拉新获客。",
+      "url": "https://www.facebook.com/PayJoyZA/posts/1706778831460915/",
+      "source": "PayJoy ZA Facebook",
+      "tags": [
+        "PayJoy",
+        "南非",
+        "黑五",
+        "促销"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "21"
+    },
+    {
+      "id": "55a994d277",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-29",
+      "time_raw": "11-29",
+      "title": "Omdia：非洲智能手机出货 3Q26 同比暴跌 40% 至 1,370 万部，设备融资成渠道对冲工具",
+      "summary": "出货创近年最大季度跌幅，2027 年预计再降 25%；Vodacom 已在全部非洲市场推出预付费手机融资、vivo 尼日利亚联合 Credit Direct 做设备分期、M-KOPA 持续扩张——存量竞争下\"分期即渠道\"。",
+      "url": "https://omdia.tech.informa.com/pr/2026/nov/africas-smartphone-shipments-fall-40percent-in-3q26-with-a-further-25percent-decline-forecast-for-2027",
+      "source": "Omdia / IT之家 / 199IT",
+      "tags": [
+        "Omdia",
+        "非洲",
+        "出货",
+        "设备融资"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "21"
+    },
+    {
+      "id": "5c6d47247c",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-29",
+      "time_raw": "11-29",
+      "title": "Counterpoint：存储成本飙涨，印度高端旗舰 2026 年底较 2025 年涨价超 30%",
+      "summary": "AI 数据中心需求推高 DRAM/NAND 价格，印度旗舰价格门槛从约 ₹5.5 万上移；手机 ASP 上行直接放大 EMI 分期需求（印度智能机分期渗透率近 50%，二线城 Q2 达 57.5%，平均期限 10 个月）。",
+      "url": "https://www.ithome.com/1/029/653.htm",
+      "source": "IT之家 / Business Standard",
+      "tags": [
+        "Counterpoint",
+        "涨价",
+        "印度",
+        "EMI"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "21"
+    },
+    {
+      "id": "ac3f03f864",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-29",
+      "time_raw": "11-29",
+      "title": "vivo 尼日利亚与 Credit Direct 合作设备分期落地",
+      "summary": "\"厂商+持牌信贷机构\"范式，随 Omdia 3Q26 报告被点名；尼日利亚设备分期供给端新增一员。",
+      "url": "https://itweb.africa/article/african-smartphone-shipments-plunge-40/xA9POvNEnGVqo4J8",
+      "source": "Omdia / ITWeb Africa",
+      "tags": [
+        "vivo",
+        "尼日利亚",
+        "Credit Direct",
+        "设备分期"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "21"
     },
     {
       "id": "71a5a1663e",
@@ -2910,8 +3387,8 @@
       "id": "393c229c5e",
       "section_id": "06",
       "section": "06 技术与产品",
-      "date": "2026-12-24",
-      "time_raw": "12-24",
+      "date": "2026-11-24",
+      "time_raw": "11-24",
       "title": "苹果 Apple Upgrade（Klarna 租机型）持续被深度解读，\"租机\"范式对锁机分期构成结构性竞争",
       "summary": "月付 \\$17.99 起、12/24 个月租期、覆盖 iPhone/iPad/Mac/Watch，含\"6 个月未操作\"设备条款、折抵/旧机折价补偿；WebBank 为 Klarna 银行合作方（软性信用查询）。该模式以\"租赁+回购\"替代\"抵押+锁机\"，弱化了对设备锁技术的依赖，值得国内锁机分期路线对照研究。（来源：[newsanyway 深度解析](https://newsanyway.com/)）\n\n---",
       "url": "https://newsanyway.com/",
@@ -2935,6 +3412,25 @@
       "tags": [],
       "is_core": false,
       "origin": "current_html"
+    },
+    {
+      "id": "24156acb1c",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-07-15",
+      "time_raw": "07-15",
+      "title": "苹果封堵分期购机\"无锁漏洞\"：网络锁 60 天 + 测试\"渐进式限制\"",
+      "summary": "经 T-Mobile/Verizon 分期计划购买的 iPhone 施加网络锁（锁 60 天后自动解锁）；同期苹果测试分期逾期\"渐进式限制\"机制（先限部分 App 而非整机变砖），OEM 锁机策略向\"锁服务、轻限制\"演进（背景/窗口外）。",
+      "url": "https://www.macrumors.com/",
+      "source": "MacRumors / 网易",
+      "tags": [
+        "Apple",
+        "网络锁",
+        "渐进式限制"
+      ],
+      "is_core": false,
+      "origin": "weekly_background",
+      "source_issue": "20"
     },
     {
       "id": "b183d7d4cd",
@@ -3077,6 +3573,44 @@
       "origin": "current_html"
     },
     {
+      "id": "fbbf9dbb16",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-11-06",
+      "time_raw": "11-06",
+      "title": "AI 存储争夺推高入门机 BOM 成本，分期可及性上限受供应链约束",
+      "summary": "AI 数据中心需求争夺存储产能，入门机供给收缩直接削弱分期模式可及性边界；低端机内存成本占 BOM 已达 43%（Counterpoint），供应链预估 2027Q1 DRAM/NAND 合约价较 2026 年底再涨 30-40%。",
+      "url": "https://telcoforge.com/news/policy/ai-deprives-poorest-of-smartphones-for-its-memory-fix",
+      "source": "TelcoForge / Counterpoint / BusinessKorea",
+      "tags": [
+        "BOM",
+        "存储",
+        "内存涨价"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "17c"
+    },
+    {
+      "id": "474a213af4",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-11-06",
+      "time_raw": "11-06",
+      "title": "Mondato：\"手机不是产品\"——设备融资的真正产品是信用记录与客户关系",
+      "summary": "行业观点强调设备融资的核心资产是信用记录、还款数据与客户关系，手机只是载体；数据资产化与算法治理（GSMA 提示）成为新议题。",
+      "url": "https://blog.mondato.com/device-financing-the-phone-is-not-the-product",
+      "source": "Mondato",
+      "tags": [
+        "设备融资",
+        "数据资产",
+        "行业观点"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "17c"
+    },
+    {
       "id": "930f6147f8",
       "section_id": "06",
       "section": "06 技术与产品",
@@ -3145,6 +3679,26 @@
       "origin": "current_html"
     },
     {
+      "id": "fd3d87dca2",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-11-19",
+      "time_raw": "11-19",
+      "title": "锁机能力被产品化：Loksiz 更新 RBI 合规映射，Datacultr 面向巴西 BNPL 输出锁机技术",
+      "summary": "三方合规厂商 Loksiz 于 11 月 19 日更新 RBI 设备锁规则合规映射；Datacultr 面向巴西 BNPL 手机融资输出锁机技术——锁机从\"风控手段\"变成\"合规产品\"。",
+      "url": "https://www.loksiz.com/technology/rbi-compliance",
+      "source": "Loksiz / Datacultr Blog",
+      "tags": [
+        "Loksiz",
+        "Datacultr",
+        "合规产品",
+        "锁机技术"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "21"
+    },
+    {
       "id": "2d4e944578",
       "section_id": "06",
       "section": "06 技术与产品",
@@ -3175,7 +3729,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": true
     },
     {
@@ -3192,7 +3746,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": true
     },
     {
@@ -3209,7 +3763,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": true
     },
     {
@@ -3226,7 +3780,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": true
     },
     {
@@ -3358,6 +3912,25 @@
       "origin": "current_html"
     },
     {
+      "id": "3c23570b59",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-01-28",
+      "time_raw": "01-28",
+      "title": "三星 Knox Guard 26.01 面向 Device Financing 租户推出 Hardened Security mode",
+      "summary": "锁定+多层加固并举，独家支持 Galaxy S26 及后续机型；与 Trustonic、PayJoy Access 并列全球设备锁三大技术底座（背景/窗口外）。",
+      "url": "https://docs.samsungknox.com/admin/knox-guard",
+      "source": "Samsung Knox Docs",
+      "tags": [
+        "三星",
+        "Knox Guard",
+        "Hardened Security"
+      ],
+      "is_core": false,
+      "origin": "weekly_background",
+      "source_issue": "20"
+    },
+    {
       "id": "dae8d68f24",
       "section_id": "08",
       "section": "08 三星专档",
@@ -3470,6 +4043,26 @@
       "origin": "current_html"
     },
     {
+      "id": "d1ab289d79",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-08-24",
+      "time_raw": "08-24",
+      "title": "MTN 南非联合三星对分期手机部署 Knox Guard 远程锁机",
+      "summary": "覆盖未还款合约机，依托 Knox 芯片级安全绕过第三方锁 App 可卸载问题，运营商+OEM 联合锁机模式在非洲主流市场落地（背景/窗口外）。",
+      "url": "https://www.telecompaper.com/",
+      "source": "Telecompaper",
+      "tags": [
+        "MTN",
+        "三星",
+        "Knox Guard",
+        "南非"
+      ],
+      "is_core": false,
+      "origin": "weekly_background",
+      "source_issue": "20"
+    },
+    {
       "id": "e01daffcd2",
       "section_id": "08",
       "section": "08 三星专档",
@@ -3496,6 +4089,26 @@
       "tags": [],
       "is_core": false,
       "origin": "current_html"
+    },
+    {
+      "id": "2446f30277",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-10-20",
+      "time_raw": "10-20",
+      "title": "Galaxy S26 Ultra 免解锁 Bootloader 原生运行 LineageOS 且不触发 Knox 熔断",
+      "summary": "开发者在 S26 Ultra 上免解锁 Bootloader 运行 LineageOS 不触发 Knox 熔断（CNMO/日媒）——芯片级锁机防线出现新绕过路径，需持续跟踪（背景/窗口外）。",
+      "url": "https://www.cnmo.com/",
+      "source": "CNMO / 日媒",
+      "tags": [
+        "三星",
+        "Knox",
+        "绕过",
+        "LineageOS"
+      ],
+      "is_core": false,
+      "origin": "weekly_background",
+      "source_issue": "20"
     },
     {
       "id": "bfd16b4d26",
@@ -3546,6 +4159,65 @@
       "origin": "current_html"
     },
     {
+      "id": "b49fad3cba",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-11-12",
+      "time_raw": "11-12",
+      "title": "KG Lock 攻防生态活跃：旧固件移除方法流传、商业破解 $10-30/单、全款二手机亦被锁",
+      "summary": "KG Lock（Knox Guard）是全球被破解最多的融资锁：社媒流传\"旧固件批量移除 KG\"方法，Freelancer 平台破解悬赏低至 $10-30/单，Reddit 用户报告全款购二手机仍被 KG 锁定。二手流通环节是攻防重灾区。",
+      "url": "https://www.reddit.com/r/Android/comments/1poac96/psa_samsung_devices_bought_at_full_price_can_be/",
+      "source": "Facebook/MNMobileGuy / Freelancer / Reddit",
+      "tags": [
+        "Knox Guard",
+        "KG Lock",
+        "破解",
+        "三星"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "18"
+    },
+    {
+      "id": "d26c5e6431",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-11-12",
+      "time_raw": "11-12",
+      "title": "Galaxy S26 Ultra 印度在售组合：Finance+ EMI + Galaxy Forever + Assured Buyback",
+      "summary": "三星以融资+换新+回购组合锁定换机全周期；官方明确 Assured Buyback 与 Galaxy Forever 互斥；Finance+ 主打免纸质材料快速放款。",
+      "url": "https://www.samsung.com/in/smartphones/galaxy-s26-ultra/buy/",
+      "source": "Samsung India",
+      "tags": [
+        "三星",
+        "Galaxy S26",
+        "Finance+",
+        "Galaxy Forever"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "18"
+    },
+    {
+      "id": "c12d20483b",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-11-12",
+      "time_raw": "11-12",
+      "title": "Knox Guard 官方能力边界确认：定位\"最后手段付款追回\"，门户 passkey/PIN 解锁",
+      "summary": "KG 官方文档明确锁机是 payment recovery 的 last resort，解锁走 KG 门户 passkey→PIN 流程；Knox Vault/物理熔断是绕过的最大威慑；三星 2023 年漏洞赏金支出 $827,925（113 名研究员）。",
+      "url": "https://docs.samsungknox.com/admin/knox-guard",
+      "source": "Samsung Knox Docs / IT之家",
+      "tags": [
+        "Knox Guard",
+        "Knox Vault",
+        "漏洞赏金"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "18"
+    },
+    {
       "id": "84c5272a53",
       "section_id": "08",
       "section": "08 三星专档",
@@ -3594,7 +4266,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": true
     },
     {
@@ -3611,7 +4283,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": true
     },
     {
@@ -3628,7 +4300,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": true
     },
     {
@@ -3645,7 +4317,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": true
     },
     {
@@ -3662,7 +4334,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": false
     },
     {
@@ -3679,7 +4351,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": false
     },
     {
@@ -3696,7 +4368,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": false
     },
     {
@@ -3713,7 +4385,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": true
     },
     {
@@ -3730,7 +4402,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": false
     },
     {
@@ -3747,7 +4419,7 @@
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "smoke_test",
       "has_numbers": false
     },
     {
@@ -3799,6 +4471,25 @@
       "origin": "current_html"
     },
     {
+      "id": "743da59878",
+      "section_id": "09",
+      "section": "09 电动车锁机条线",
+      "date": "2026-07-28",
+      "time_raw": "07-28",
+      "title": "国内新能源车分期逾期远程锁车案例：行驶中锁断动力引安全边界讨论",
+      "summary": "杭州车主车贷逾期两个月在高速服务区被锁断动力、营运新能源物流车分期逾期被厂家后台锁车——锁车时机与安全边界（行驶中禁锁、静止+身份验证联锁）仍是行业合规焦点（背景）。",
+      "url": "https://www.yoojia.com/",
+      "source": "有驾",
+      "tags": [
+        "新能源车",
+        "远程锁车",
+        "合规"
+      ],
+      "is_core": false,
+      "origin": "weekly_background",
+      "source_issue": "20"
+    },
+    {
       "id": "01fdbe7ec3",
       "section_id": "09",
       "section": "09 电动车锁机条线",
@@ -3811,6 +4502,26 @@
       "tags": [],
       "is_core": false,
       "origin": "current_html"
+    },
+    {
+      "id": "38458136c5",
+      "section_id": "09",
+      "section": "09 电动车锁机条线",
+      "date": "2026-11-06",
+      "time_raw": "11-06",
+      "title": "EV/车辆锁机全区域扫描基线：三大技术主轴确立（telematics/immobilizer/OTA）",
+      "summary": "非洲：Watu/Mogo/OnFon 以 GPS 锁车+immobilizer 做 boda 资产融资（市场约 $5.1B）；东南亚：印尼 location-tracking 车贷试验、泰国高风险车贷装 GPS 追踪；欧洲：远程禁用合规四要件（披露/宽限/紧急豁免/比例原则）；中东：UAE FMC920 类 GPS 终端生态；东欧/俄罗斯：VTS 集体锁死事件暴露\"远程协议优先于本地操作\"风险；东亚：极氪海外锁车事件；南亚：印度 NBFC EV 贷款 GPS immobilizer 回收、e-rickshaw BAT-BMS 远程停用。",
+      "url": "https://paybillke.com/guides/asset-finance-kenya",
+      "source": "Paybillke / ZDNET / Navixy / 大数跨境",
+      "tags": [
+        "电动车锁机",
+        "GPS",
+        "immobilizer",
+        "telematics"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "17c"
     },
     {
       "id": "6ba879bf47",
@@ -3829,6 +4540,25 @@
       ],
       "is_core": false,
       "origin": "current_html"
+    },
+    {
+      "id": "3a85f3c3cb",
+      "section_id": "09",
+      "section": "09 电动车锁机条线",
+      "date": "2026-11-12",
+      "time_raw": "11-12",
+      "title": "生产资料融资锁机外溢：工程机械远程锁机系统（三一重工专利）",
+      "summary": "EV 锁机三大主轴=telematics 盒子 / immobilizer / 厂商 OTA 远程禁用；新增观察点：工程机械远程锁机系统（三一重工专利）代表\"生产资料融资锁机\"外溢，方法论与手机锁机同构。",
+      "url": "https://doc.wendoc.com/b530fd9fd2fc02b48a1226d69-4.html",
+      "source": "wendoc 专利文档",
+      "tags": [
+        "工程机械",
+        "远程锁机",
+        "专利"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "18"
     },
     {
       "id": "e75ef6bd04",
@@ -3883,6 +4613,26 @@
       "origin": "current_html"
     },
     {
+      "id": "a827b841f2",
+      "section_id": "09",
+      "section": "09 电动车锁机条线",
+      "date": "2026-11-19",
+      "time_raw": "11-19",
+      "title": "M-KOPA 把设备融资模式外溢到电动摩托：PAYGO 电摩按日付费、可退车退首付",
+      "summary": "M-KOPA Mobility 的 pay-as-you-go 电摩融资——骑手首付后按日付费、可退车退首付；对标传统摩托车贷款（KCB Boda Boda 10% 首付、最长 24 个月）。东非电摩现金价约 US$2,050 vs 燃油 150cc 约 US$1,140，可负担性缺口是分期渗透空间；合作电摩品牌含 Ampersand、Roam、Spiro。",
+      "url": "https://www.m-kopa.com/blog/how-device-financing-is-pushing-e-bike-adoption",
+      "source": "M-KOPA Blog",
+      "tags": [
+        "M-KOPA",
+        "电动摩托",
+        "PAYGO",
+        "电摩融资"
+      ],
+      "is_core": false,
+      "origin": "weekly",
+      "source_issue": "21"
+    },
+    {
       "id": "58ab4958e9",
       "section_id": "09",
       "section": "09 电动车锁机条线",
@@ -3899,6 +4649,26 @@
       ],
       "is_core": false,
       "origin": "current_html"
+    },
+    {
+      "id": "a401f5ebd6",
+      "section_id": "09",
+      "section": "09 电动车锁机条线",
+      "date": "2026-11-29",
+      "time_raw": "11-29",
+      "title": "印尼电摩补贴（Rp500 万/辆，覆盖 10 万辆）等待金融监管配套落地",
+      "summary": "Grab/Gojek 承诺 2030 全电车队；五菱印尼×Grab 租赁平台批量导车；SWAP 等换电方与 Grab 车队合作——东南亚 EV 融资锁机场景持续铺开（背景延续）。",
+      "url": "https://www.systemiq.earth/wp-content/uploads/2026/10/Report-Powering-Indonesias-Growth-2026.pdf",
+      "source": "Systemiq",
+      "tags": [
+        "印尼",
+        "电摩补贴",
+        "Grab",
+        "换电"
+      ],
+      "is_core": false,
+      "origin": "weekly_background",
+      "source_issue": "21"
     }
   ]
 }
