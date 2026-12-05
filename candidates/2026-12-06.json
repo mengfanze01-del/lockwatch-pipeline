@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-06",
+  "input": 72,
+  "dropped_duplicate": 67,
+  "dropped_exclusion": 0,
+  "downgraded_no_numbers": 0,
+  "accepted": 5,
+  "by_section": {
+    "08": 3,
+    "01": 1,
+    "06": 1
+  },
+  "items": [
+    {
+      "id": "81eac5325a",
+      "section_id": "08",
+      "date": "2026-12-06",
+      "time_raw": "12-06",
+      "title": "Samsung says clear your memory for speed, but my apps launched 5x slower after I did",
+      "summary": "Clearing RAM felt like a fix, but my apps opened slower",
+      "url": "https://www.androidpolice.com/samsung-says-clear-memory-for-speed-but-apps-launched-5x-slower/",
+      "source": "Android Police",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Samsung",
+          "Samsung"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "17502afb18",
+      "section_id": "01",
+      "date": "2026-12-06",
+      "time_raw": "12-06",
+      "title": "Honor’s next X-series phone could be a 7.5-inch phablet",
+      "summary": "<img width=\"300\" height=\"200\" src=\"https://www.gizmochina.com/wp-content/uploads/2026/12/Honor-X10-Note-Design-300x200.jpg?x77172\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Honor X10 Note Design\" style=\"display: block; margin: auto; margin-bottom: 5px;max-width: 100%;\" link_thumbnail=\"\" srcset=\"https://www.gizmochina.com/wp-content/uploads/2026/12/Honor-X10-Note-Design-300x200.jpg 300w, https://www.gizmochina.com/wp-content/uploads/2026/12/Honor-X10-Note-Design-768x512.jpg 768w, https://www.gizmochina.com/wp-content/uploads/2026/12/Honor-X10-Note-Design-696x464.jpg 696w, https://www.gizmochina.com/wp-content/uploads/2026/12/Honor-X10-Note-Design-630x420.jpg 630w, https://www.gizmochina.com/wp-content/uploads/2026/12/Honor-X10-Note-Design.jpg 900w\" sizes=\"(max-width: 300px) 100vw, 300px\" /><p>Honor may be preparing a new phablet with a screen that is unusually wide by today&#8217;s smartphone standards.  A leak coming out of China suggests the upcoming Honor X10 Note has a 7.5-inch display, a traditional 16:9 aspect ratio, and an 8,800mAh battery. Tipster Digital Chat Station shared the specifications today and expects it to [&#8230;]</p>\n<p>The post <a rel=\"nofollow\" href=\"https://www.gizmochina.com/2026/12/05/honor-x10-note-7-5-inch-phablet-8800mah-battery-specs-image-leak/\">Honor&#8217;s next X-series phone could be a 7.5-inch phablet</a> appeared first on <a rel=\"nofollow\" href=\"https://www.gizmochina.com\">Gizmochina</a>.</p>",
+      "url": "https://www.gizmochina.com/2026/12/05/honor-x10-note-7-5-inch-phablet-8800mah-battery-specs-image-leak/",
+      "source": "Gizmochina",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "honor": [
+          "HONOR",
+          "Honor X",
+          "Honor",
+          "HONOR",
+          "HONOR",
+          "HONOR",
+          "HONOR",
+          "HONOR"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "fbde94ff48",
+      "section_id": "08",
+      "date": "2026-12-06",
+      "time_raw": "12-06",
+      "title": "Galaxy S27 series launch timeframe, European prices revealed in new leak",
+      "summary": "<img width=\"300\" height=\"169\" src=\"https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-series-launch-timeframe-300x169.jpg?x77172\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Galaxy S27 Ultra back design\" loading=\"lazy\" style=\"display: block; margin: auto; margin-bottom: 5px;max-width: 100%;\" link_thumbnail=\"\" srcset=\"https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-series-launch-timeframe-300x169.jpg 300w, https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-series-launch-timeframe-768x432.jpg 768w, https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-series-launch-timeframe-696x392.jpg 696w, https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-series-launch-timeframe-747x420.jpg 747w, https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-series-launch-timeframe.jpg 1024w\" sizes=\"(max-width: 300px) 100vw, 300px\" /><p>According to Greek publication Techmaniacs, Samsung will announce the Galaxy S27 series in February 2027, with sales expected to begin in the second half of the month.</p>\n<p>The post <a rel=\"nofollow\" href=\"https://www.gizmochina.com/2026/12/05/galaxy-s27-series-tipped-to-launch-in-february-2027-starting-at-e1149/\">Galaxy S27 series launch timeframe, European prices revealed in new leak</a> appeared first on <a rel=\"nofollow\" href=\"https://www.gizmochina.com\">Gizmochina</a>.</p>",
+      "url": "https://www.gizmochina.com/2026/12/05/galaxy-s27-series-tipped-to-launch-in-february-2027-starting-at-e1149/",
+      "source": "Gizmochina",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Galaxy",
+          "Galaxy S",
+          "Galaxy",
+          "Galaxy",
+          "Galaxy",
+          "Samsung",
+          "Galaxy",
+          "Samsung",
+          "Galaxy"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "d564800127",
+      "section_id": "08",
+      "date": "2026-12-06",
+      "time_raw": "12-06",
+      "title": "Deal: the Samsung Galaxy Z Fold8 is up to $450 off",
+      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/12/deal-samsung-galaxy-z-fold-8-dec-4/-184x111/gsmarena_001.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>Amazon’s Black Friday week started with a solid $350 discount for the Samsung Galaxy Z Fold8. A few days later, the discount increased to $400 off for the base 256GB model and $450 off for the 512GB model. We thought that prices would go back to normal now that the whole Black Friday/Cyber Monday business is over, but they didn’t.\n\n\n\n\n\n\nSamsung Galaxy Z Fold8\n\nSo, if you missed the big sales event, you can still grab the Z Fold8 for well below its MSRP. For what it’s worth, the iPhone Duo starts at $2,000 for the base 256GB model – this is the only other wide foldable on the US...</p>",
+      "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783.php",
+      "source": "GSMArena News",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Galaxy",
+          "Galaxy Z",
+          "Galaxy",
+          "Galaxy",
+          "Galaxy",
+          "Samsung",
+          "Galaxy",
+          "Samsung",
+          "Galaxy"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "5f4b5bbe8c",
+      "section_id": "06",
+      "date": "2026-12-06",
+      "time_raw": "12-06",
+      "title": "Oppo Find X10 will get a new color in the UK next week",
+      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/12/oppo-find-x10-olive-green-uk-launch-date/-184x111/gsmarena_001.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>The Oppo Find X10 is currently available in the UK in three colors: Glacier Blue, Mist Grey, and Glow Coral. On December 10, the Find X10 will get a new color - Olive Green.\n\nOppo hasn't revealed pricing for the Find X10 Olive Green yet, but it will likely cost the same as the other colorways: 12GB/256GB at £1,099 and 12GB/512GB at £1,249. Note that the Glow Coral model comes only in a 12GB/512GB configuration in the UK, so it remains to be seen whether Olive Green will offer two memory options or one.\n\n\n\n\nOppo Find X10 Olive Green\n\nThat said, Olive Green isn't entirely new, as Oppo...</p>",
+      "url": "https://www.gsmarena.com/oppo_find_x10_olive_green_uk_launch_date-news-75791.php",
+      "source": "GSMArena News",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "oppo": [
+          "OPPO",
+          "Find X",
+          "OPPO",
+          "Find X",
+          "OPPO",
+          "OPPO",
+          "OPPO",
+          "OPPO"
+        ]
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    }
+  ]
+}
