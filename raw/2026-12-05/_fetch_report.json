@@ -16,56 +16,56 @@
       "ok": true,
       "items": 50,
       "err": null,
-      "elapsed_ms": 569
+      "elapsed_ms": 284
     },
     {
       "source_id": "gsmarena-news",
       "ok": true,
       "items": 20,
       "err": null,
-      "elapsed_ms": 990
+      "elapsed_ms": 1142
     },
     {
       "source_id": "androidauthority",
       "ok": true,
       "items": 80,
       "err": null,
-      "elapsed_ms": 112
+      "elapsed_ms": 183
     },
     {
       "source_id": "androidpolice",
       "ok": true,
       "items": 10,
       "err": null,
-      "elapsed_ms": 322
+      "elapsed_ms": 313
     },
     {
       "source_id": "9to5google",
       "ok": true,
       "items": 80,
       "err": null,
-      "elapsed_ms": 149
+      "elapsed_ms": 114
     },
     {
       "source_id": "xda-developers",
       "ok": true,
       "items": 10,
       "err": null,
-      "elapsed_ms": 312
+      "elapsed_ms": 377
     },
     {
       "source_id": "theverge-mobile",
       "ok": true,
       "items": 10,
       "err": null,
-      "elapsed_ms": 150
+      "elapsed_ms": 73
     },
     {
       "source_id": "engadget-mobile",
       "ok": true,
       "items": 20,
       "err": null,
-      "elapsed_ms": 98
+      "elapsed_ms": 76
     },
     {
       "source_id": "techcrunch-mobile",
@@ -93,35 +93,35 @@
       "ok": true,
       "items": 0,
       "err": null,
-      "elapsed_ms": 154
+      "elapsed_ms": 129
     },
     {
       "source_id": "beartai",
       "ok": true,
       "items": 20,
       "err": null,
-      "elapsed_ms": 2843
+      "elapsed_ms": 3213
     },
     {
       "source_id": "gizmochina",
       "ok": true,
       "items": 40,
       "err": null,
-      "elapsed_ms": 115
+      "elapsed_ms": 94
     },
     {
       "source_id": "hitech-mail-ru",
       "ok": true,
       "items": 50,
       "err": null,
-      "elapsed_ms": 1405
+      "elapsed_ms": 1540
     },
     {
       "source_id": "4pda",
       "ok": true,
       "items": 30,
       "err": null,
-      "elapsed_ms": 112
+      "elapsed_ms": 61
     },
     {
       "source_id": "trashbox",
@@ -135,28 +135,28 @@
       "ok": true,
       "items": 30,
       "err": null,
-      "elapsed_ms": 1250
+      "elapsed_ms": 847
     },
     {
       "source_id": "andro4all",
       "ok": true,
       "items": 15,
       "err": null,
-      "elapsed_ms": 579
+      "elapsed_ms": 688
     },
     {
       "source_id": "gizmodo-es",
       "ok": true,
       "items": 20,
       "err": null,
-      "elapsed_ms": 447
+      "elapsed_ms": 226
     },
     {
       "source_id": "aitnews",
       "ok": true,
       "items": 10,
       "err": null,
-      "elapsed_ms": 911
+      "elapsed_ms": 501
     },
     {
       "source_id": "reddit-android",
@@ -212,21 +212,21 @@
       "ok": true,
       "items": 15,
       "err": null,
-      "elapsed_ms": 343
+      "elapsed_ms": 146
     },
     {
       "source_id": "mrwhosetheboss",
       "ok": true,
       "items": 15,
       "err": null,
-      "elapsed_ms": 73
+      "elapsed_ms": 26
     },
     {
       "source_id": "geekyranjit",
       "ok": true,
       "items": 15,
       "err": null,
-      "elapsed_ms": 134
+      "elapsed_ms": 149
     },
     {
       "source_id": "technical-guruji",
