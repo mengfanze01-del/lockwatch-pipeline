@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-27",
+  "count": 2,
+  "items": [
+    {
+      "id": "ff003cb216",
+      "section_id": "07",
+      "section": "07 产业事件",
+      "date": "2026-11-27",
+      "time_raw": "11-27",
+      "title": "African fintech company M-Kopa aims to boost smartphone sales",
+      "summary": "M-KOPA CEO Jesse Moore 向 Semafor 披露 2027 年目标出货 500 万台融资手机，手机业务同比增长约 50%，肯尼亚自有工厂月产 15 万台，核心仍依赖远程锁机软件管控拖欠。",
+      "url": "https://urgent.news/2026/11/27/african-fintech-company-m-kopa-aims-to-boost-smartphone-sales",
+      "source": "urgent.news",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    },
+    {
+      "id": "1e2ce96ae9",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-11-27",
+      "time_raw": "11-27",
+      "title": "Uganda: BOU Backs MTN-Mogo Smartphone Financing Drive",
+      "summary": "乌干达央行 IT 执行总监 Collins Babirukamu 为 MTN-Mogo 锁机式手机分期合作公开背书，定调设备融资是推进数字普惠的政策方向，降低锁机模式在东非的监管不确定性。",
+      "url": "https://allafrica.com/stories/202611270340.html",
+      "source": "allAfrica",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    }
+  ]
+}

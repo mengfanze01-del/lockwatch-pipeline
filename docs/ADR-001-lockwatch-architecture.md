@@ -244,10 +244,11 @@
 |---|---|
 | URL 为空、`example.com` 占位、或 HTTP 实测 ≥400 | `origin` 置为 `legacy_mock`，默认不展示、不计入 KPI |
 | 有 URL 且实测可达 | 正常入库，`origin` 按真实来源填 `agent` / `fetcher` / `weekly` |
+| 回溯补抓的历史真实新闻（采集中断期人工补回） | `origin: backfill`，正常展示并计入 KPI，入库前 URL 必须实测可达 |
 | 周报引用的窗口外旧闻 | `origin: weekly_background`，默认隐身（已有规则） |
 | 冒烟/联调产物 | `origin: smoke_test`，默认隐身（已有规则） |
 
-**可见集合 = `origin ∈ {agent, fetcher, weekly}`**；其余打标但保留，支持日后回滤。
+**可见集合 = `origin ∈ {agent, fetcher, weekly, backfill}`**；其余打标但保留，支持日后回滤。
 
 ---
 

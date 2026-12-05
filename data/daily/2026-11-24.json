@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-24",
+  "count": 1,
+  "items": [
+    {
+      "id": "60d3e58bdb",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-24",
+      "time_raw": "11-24",
+      "title": "Africa's Smartphone Shipments Plunge 40% as Rising Prices Hit Demand (Omdia)",
+      "summary": "Omdia 数据：非洲 Q3 2026 智能手机出货量同比骤降 40% 至 1370 万台，尼日利亚暴跌 47%；低端机萎缩推动 M-KOPA、vivo/Credit Direct、Vodacom 等分期融资模式加速渗透。",
+      "url": "https://www.ecofinagency.com/news/2411-61117-africa-s-smartphone-shipments-plunge-40-as-rising-prices-hit-demand-omdia",
+      "source": "Ecofin Agency",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    }
+  ]
+}

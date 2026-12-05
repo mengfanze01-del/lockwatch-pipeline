@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "406388c084",
@@ -15,6 +15,20 @@
       "tags": [],
       "is_core": false,
       "origin": "current_html"
+    },
+    {
+      "id": "8d26a3029b",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-30",
+      "time_raw": "11-30",
+      "title": "Africa Smartphone Shipments Q3 2026: Costs Reshape Upgrades",
+      "summary": "TechAfricaNews 指出内存涨价将非洲均价推至十年高位，依赖分期锁机的 M-KOPA、Mogo、Sun King、PayJoy 在低价机萎缩背景下将承受更高违约敞口。",
+      "url": "https://techafricanews.com/2026/11/30/higher-memory-and-component-costs-are-reshaping-how-africans-upgrade-their-phones/",
+      "source": "TechAfricaNews",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
     }
   ]
 }

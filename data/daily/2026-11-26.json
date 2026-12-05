@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-26",
+  "count": 4,
+  "items": [
+    {
+      "id": "ddf7a48eea",
+      "section_id": "07",
+      "section": "07 产业事件",
+      "date": "2026-11-26",
+      "time_raw": "11-26",
+      "title": "Absa and Vodacom look to link handset financing, banking and mobile rewards in South Africa",
+      "summary": "南非 Absa 银行放弃自建 MVNO，转与 Vodacom 南非合作推出整合设备分期、银行账户与连接服务的联合产品；Vodacom 原 Easy2Own 手机分期与 Absa 资产负债表结合，有望放大 Knox Guard 等锁机工具使用。",
+      "url": "https://www.kachwanya.com/2026/11/26/absa-and-vodacom-say-they-will-introduce-offers-progressively-as-they-complete-the-necessary-commercial-legal-and-regulatory-arrangements/",
+      "source": "Kachwanya.com",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    },
+    {
+      "id": "0b379393e7",
+      "section_id": "07",
+      "section": "07 产业事件",
+      "date": "2026-11-26",
+      "time_raw": "11-26",
+      "title": "What the Absa and Vodacom South Africa deal means for customers",
+      "summary": "tech-ish 解析 Absa-Vodacom 合作细节：Vodacom 带入 4630 万用户与 Easy2Own 手机分期渠道，Absa 带入 1340 万客户和银行信贷能力，手机设备金融将成为核心场景之一。",
+      "url": "https://tech-ish.com/2026/11/26/absa-vodacom-banking-mobile-partnership/",
+      "source": "tech-ish",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    },
+    {
+      "id": "c5efba5b7a",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-26",
+      "time_raw": "11-26",
+      "title": "Kenya Smartphone Shipments Fall 35% in Q3 2026 as Budget Phones Disappear from Shelves",
+      "summary": "肯尼亚 Q3 2026 智能机出货量同比下跌 35%，低于 150 美元机型骤降 44%；M-KOPA、Mogo、Sun King 等锁机分期玩家进一步占据首次购机群体。",
+      "url": "https://gadgets-africa.com/2026/11/26/kenya-smartphone-shipments-fall-35-percent-2026/",
+      "source": "Gadgets Africa",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    },
+    {
+      "id": "53b5c6a590",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-26",
+      "time_raw": "11-26",
+      "title": "MTN Uganda partners with Mogo to offer smartphone financing",
+      "summary": "MTN 乌干达与 Mogo 在 Kampala Sheraton 酒店正式启动合作，覆盖 TECNO、Infinix、itel 等品牌，支持日/周/月分期最长 52 周；Mogo 自 2025 年 4 月已在乌干达锁机式融资 30 万台手机。",
+      "url": "https://developingtelecoms.com/telecom-business/operator-news/21202-mtn-uganda-partners-with-mogo-to-offer-smartphone-financing.html",
+      "source": "Developing Telecoms",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    }
+  ]
+}

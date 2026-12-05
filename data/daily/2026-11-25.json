@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-25",
+  "count": 2,
+  "items": [
+    {
+      "id": "de880e2048",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-11-25",
+      "time_raw": "11-25",
+      "title": "Credlock targets banks with device-backed lending infrastructure after facilitating $2.6m in credit",
+      "summary": "尼日利亚 Ilorin 初创 Credlock 披露通过自研锁机平台 Kavro 已撮合 260 万美元手机抵押信贷、回收率近 95%，正接入一家一级银行将设备管控作为银行级基础设施输出。",
+      "url": "https://businessday.ng/technology/article/credlock-targets-banks-with-device-backed-lending-infrastructure-after-facilitating-2-6m-in-credit/",
+      "source": "BusinessDay NG",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    },
+    {
+      "id": "5267b9edda",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-25",
+      "time_raw": "11-25",
+      "title": "Smartphone shipments plunge across Africa as manufacturers struggle with rising costs",
+      "summary": "TechTrends KE 解读 Omdia 报告：非洲均价升至十年新高 222 美元，肯尼亚出货量跌 35%，分期与 PAYGO 模式（M-KOPA、Vodacom、vivo-Credit Direct）成为厂商下沉主要渠道。",
+      "url": "https://techtrendske.co.ke/2026/11/25/african-smartphone-shipments-decline-q3-2026/",
+      "source": "TechTrends KE",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    }
+  ]
+}

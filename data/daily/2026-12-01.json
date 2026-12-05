@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-01",
+  "count": 1,
+  "items": [
+    {
+      "id": "44bc65145f",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-12-01",
+      "time_raw": "12-01",
+      "title": "BoU backs MTN-MOGO partnership to expand smartphone ownership",
+      "summary": "The Independent（乌干达）详述乌干达央行对 MTN-Mogo 锁机分期合作的支持，央行强调智能手机已是数字金融基础设施，官方立场明朗将带动区域内更多央行跟进。",
+      "url": "https://www.independent.co.ug/bou-backs-mtn-mogo-partnership-to-expand-smartphone-ownership/",
+      "source": "The Independent (Uganda)",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    }
+  ]
+}
