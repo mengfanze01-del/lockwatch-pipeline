@@ -16,7 +16,7 @@
         "latam"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "fetcher_noise",
       "has_numbers": true
     },
     {
@@ -26,14 +26,14 @@
       "date": "2026-12-07",
       "time_raw": "12-07",
       "title": "Samsung Galaxy A18 5G to launch in three familiar colors",
-      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-a18-5g-colors/-184x111/gsmarena_000.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>Samsung launched the Galaxy A18 4G back in September, and just a few days ago a certification revealed the charging speed of its still-unannounced 5G sibling. Now the official color options for the Galaxy A18 5G have reportedly been outed.\n\nThe phone is said to be launching globally in Blue, Black, and Silver. As usual, color availability may vary by market, so some regions might not get all three options.\n\n\nSamsung Galaxy A18 4G\n\nThese seem to be the same colors already offered on the 4G model. That said, the 4G's blue is officially called Light Blue, so the 5G's Blue might not be an...</p>",
+      "summary": "Samsung launched the Galaxy A18 4G back in September, and just a few days ago a certification revealed the charging speed of its still-unannounced 5G sibling. Now the official color options for the Galaxy A18 5G have reportedly been outed. The phone is said to be launching globally in Blue, Black, and Silver. As usual, color availability may vary by market, so some regions might not get all three options. Samsung Galaxy A18 4G These seem to be the same colors already offered on the 4G model. That said, the 4G's blue is officially called Light Blue, so the 5G's Blue might not be an...",
       "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php",
       "source": "GSMArena News",
       "tags": [
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "fetcher_noise",
       "has_numbers": true
     },
     {
@@ -43,14 +43,14 @@
       "date": "2026-12-07",
       "time_raw": "12-07",
       "title": "Instagram finally stops recommending AI slop, Samsung faces a sales ban in the US, Week 49 in review",
-      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/12/week-49-in-review/-184x111/gsmarena_000.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>Once again, the leading news story this week is about Instagram. But this time around it's not just Instagram, it's also about AI, which partially explains why it became a hot topic around these parts.\n\nInstagram will finally stop recommending realistic-looking and unlabeled AI content, which is increasingly problematic across the globe. In fact, the decision also spreads to all Meta platforms, including Facebook. This means misleading \"slopaganda\" that's not labeled as AI content will not be recommended by the algorithms, which will potentially slow down the spread of misleading and...</p>",
+      "summary": "Once again, the leading news story this week is about Instagram. But this time around it's not just Instagram, it's also about AI, which partially explains why it became a hot topic around these parts. Instagram will finally stop recommending realistic-looking and unlabeled AI content, which is increasingly problematic across the globe. In fact, the decision also spreads to all Meta platforms, including Facebook. This means misleading \"slopaganda\" that's not labeled as AI content will not be recommended by the algorithms, which will potentially slow down the spread of misleading and...",
       "url": "https://www.gsmarena.com/instagram_finally_stops_recommending_unlabeled_ai_slop_samsung_faces_a_sales_ban_in_the_us_week_49_i-news-75786.php",
       "source": "GSMArena News",
       "tags": [
         "global"
       ],
       "is_core": false,
-      "origin": "fetcher",
+      "origin": "fetcher_noise",
       "has_numbers": true
     }
   ]

@@ -1,87 +1,12 @@
 {
   "date": "2026-12-07",
-  "input": 68,
-  "dropped_duplicate": 65,
+  "input": 0,
+  "dropped_duplicate": 0,
   "dropped_exclusion": 0,
+  "dropped_irrelevant": 0,
   "downgraded_no_numbers": 0,
-  "accepted": 3,
-  "by_section": {
-    "03": 1,
-    "08": 2
-  },
-  "items": [
-    {
-      "id": "937fb73f65",
-      "section_id": "03",
-      "date": "2026-12-07",
-      "time_raw": "12-07",
-      "title": "El Xiaomi 18 Pro Max con el mejor Snapdragon, pantalla trasera y 7.050 mAh todavía sale 300 euros más barato",
-      "summary": "descuentos",
-      "url": "https://www.larazon.es/tecnologia-consumo/xiaomi/xiaomi-18-pro-max-mejor-snapdragon-pantalla-trasera-7050-mah-todavia-sale-300-euros-barato_202612066b15a0707de908406e533a47.html",
-      "source": "Andro4all (ES)",
-      "source_tier": null,
-      "region": "latam",
-      "lang": "es",
-      "brand_hits": {
-        "xiaomi": [
-          "Xiaomi",
-          "Xiaomi",
-          "Xiaomi"
-        ]
-      },
-      "has_numbers": true,
-      "origin": "fetcher"
-    },
-    {
-      "id": "2d37b049df",
-      "section_id": "08",
-      "date": "2026-12-07",
-      "time_raw": "12-07",
-      "title": "Samsung Galaxy A18 5G to launch in three familiar colors",
-      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-a18-5g-colors/-184x111/gsmarena_000.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>Samsung launched the Galaxy A18 4G back in September, and just a few days ago a certification revealed the charging speed of its still-unannounced 5G sibling. Now the official color options for the Galaxy A18 5G have reportedly been outed.\n\nThe phone is said to be launching globally in Blue, Black, and Silver. As usual, color availability may vary by market, so some regions might not get all three options.\n\n\nSamsung Galaxy A18 4G\n\nThese seem to be the same colors already offered on the 4G model. That said, the 4G's blue is officially called Light Blue, so the 5G's Blue might not be an...</p>",
-      "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php",
-      "source": "GSMArena News",
-      "source_tier": null,
-      "region": "global",
-      "lang": "en",
-      "brand_hits": {
-        "samsung": [
-          "Samsung",
-          "Galaxy",
-          "Galaxy A",
-          "Galaxy",
-          "Galaxy",
-          "Galaxy",
-          "Samsung",
-          "Galaxy",
-          "Samsung",
-          "Galaxy"
-        ]
-      },
-      "has_numbers": true,
-      "origin": "fetcher"
-    },
-    {
-      "id": "50334b22c3",
-      "section_id": "08",
-      "date": "2026-12-07",
-      "time_raw": "12-07",
-      "title": "Instagram finally stops recommending AI slop, Samsung faces a sales ban in the US, Week 49 in review",
-      "summary": "<img src=\"https://fdn.gsmarena.com/imgroot/news/26/12/week-49-in-review/-184x111/gsmarena_000.jpg\" width=\"184\" height=\"111\" hspace=\"3\" alt=\"\" border=\"0\" align=left style=\"background:#333333;padding:0px;margin:0px 4px 0px 0px;border-style:solid;border-color:#aaaaaa;border-width:1px\" /> <p>Once again, the leading news story this week is about Instagram. But this time around it's not just Instagram, it's also about AI, which partially explains why it became a hot topic around these parts.\n\nInstagram will finally stop recommending realistic-looking and unlabeled AI content, which is increasingly problematic across the globe. In fact, the decision also spreads to all Meta platforms, including Facebook. This means misleading \"slopaganda\" that's not labeled as AI content will not be recommended by the algorithms, which will potentially slow down the spread of misleading and...</p>",
-      "url": "https://www.gsmarena.com/instagram_finally_stops_recommending_unlabeled_ai_slop_samsung_faces_a_sales_ban_in_the_us_week_49_i-news-75786.php",
-      "source": "GSMArena News",
-      "source_tier": null,
-      "region": "global",
-      "lang": "en",
-      "brand_hits": {
-        "samsung": [
-          "Samsung",
-          "Samsung",
-          "Samsung"
-        ]
-      },
-      "has_numbers": true,
-      "origin": "fetcher"
-    }
-  ]
+  "accepted": 0,
+  "accepted_hit_in": {},
+  "by_section": {},
+  "items": []
 }
