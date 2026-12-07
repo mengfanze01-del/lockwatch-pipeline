@@ -18,6 +18,10 @@ except ImportError:
     print("Need PyYAML", file=sys.stderr); raise
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+from matcher import relevance_gate
+
 KW_YAML = ROOT / "configs" / "keywords.yaml"
 RAW_DIR = ROOT / "raw"
 MATCHED_DIR = ROOT / "matched"
@@ -101,11 +105,16 @@ def match_item(it, kw):
     # 规则：brand AND (topic OR security)
     if not (topic_hits or security_hits):
         return None
+    # 第二道闸：业务相关度（标题命中才入库，仅摘要命中进待审）
+    rel = relevance_gate.evaluate(it.get("title", ""), it.get("summary", ""))
+    if rel["reason"] == "no_business_term":
+        return None
     return {
         "brand_hits": brand_hits,
         "topic_hits": topic_hits,
         "security_hits": security_hits,
         "players_hits": players_hits,
+        "relevance": rel,
     }
 
 
@@ -122,8 +131,10 @@ def main(date=None):
 
     total = 0
     matched = 0
+    body_only = 0
     by_brand = defaultdict(int)
-    with out_path.open("w", encoding="utf-8") as fout:
+    review_path = MATCHED_DIR / f"{date}.review.jsonl"
+    with out_path.open("w", encoding="utf-8") as fout, review_path.open("w", encoding="utf-8") as rout:
         for jsonl in sorted(in_dir.glob("*.jsonl")):
             if jsonl.name.startswith("_"):
                 continue
@@ -133,13 +144,21 @@ def main(date=None):
                 hit = match_item(it, kw)
                 if not hit:
                     continue
+                # 仅摘要命中的条目不进去重窗口，直接进待审
+                if not hit["relevance"]["admit"]:
+                    body_only += 1
+                    it["match"] = hit
+                    rout.write(json.dumps(it, ensure_ascii=False) + "\n")
+                    continue
                 matched += 1
                 for b in hit["brand_hits"]:
                     by_brand[b] += 1
                 it["match"] = hit
                 fout.write(json.dumps(it, ensure_ascii=False) + "\n")
+    if body_only == 0:
+        review_path.unlink(missing_ok=True)
     print(f"=== matcher summary ===")
-    print(f"total: {total}  matched: {matched}")
+    print(f"total: {total}  matched: {matched}  body_only_review: {body_only}")
     print(f"by brand: {dict(by_brand)}")
     print(f"→ {out_path}")
 

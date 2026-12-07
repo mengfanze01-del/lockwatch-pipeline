@@ -233,6 +233,117 @@ security:
     - "bloqueo FRP"
 
 # ========================================
+# 业务相关度门槛（intake_gate.business_relevance）
+# 独立于品牌×议题规则的第二道闸：只有标题命中下列强业务词才直接入库；
+# 仅摘要命中 → 进待审区（candidates/{date}.review.json），不上看板。
+# 口径：只收锁机 / 分期 / 信贷 / 设备管理强词。
+# 不收 credit / loan / financ / lock / 分期?等裸泛词，避免 earbuds、block、sale price 误命中。
+# ASCII 词按词边界匹配（lock 不会命中 block/locked/blocking）。
+# ========================================
+business_relevance:
+  label: 业务相关度强词
+  terms:
+    en:
+      - device lock
+      - device locking
+      - device lock program
+      - remote lock
+      - remote locking
+      - lock device
+      - locked device
+      - SIM lock
+      - network lock
+      - carrier lock
+      - subsidy lock
+      - activation lock
+      - bootloader lock
+      - factory reset protection
+      - FRP lock
+      - IMEI blacklist
+      - blacklisted IMEI
+      - IMEI block
+      - device financing
+      - phone financing
+      - handset financing
+      - smartphone financing
+      - device-backed lending
+      - device-backed credit
+      - device credit
+      - pay-as-you-go phone
+      - PAYG
+      - installment plan
+      - installment payment
+      - hire purchase
+      - repossession
+      - credit check
+      - KYC device
+      - MDM
+      - mobile device management
+      - Knox Guard
+      - KG Lock
+      - unlock service
+      - unlock code
+      - phone unlock
+      - m-kopa
+      - mogo
+      - payjoy
+      - trustonic
+      - watu
+    zh:
+      - 锁机
+      - 远程锁机
+      - 设备锁
+      - 激活锁
+      - 开机锁
+      - 锁网
+      - IMEI 黑名单
+      - 设备分期
+      - 分期付款
+      - 分期购机
+      - 信用购机
+      - 以租代购
+      - 解锁服务
+      - 刷机变砖
+      - 设备管理
+    hi:
+      - डिवाइस लॉक
+      - रिमोट लॉक
+      - IMEI ब्लैकलिस्ट
+      - किस्त
+      - ईएमआई
+      - डिवाइस फाइनेंसिंग
+    th:
+      - ล็อกเครื่อง
+      - ล็อกระยะไกล
+      - ผ่อนชำระ
+      - เช่าซื้อ
+      - ชำระรายงวด
+      - แบล็คลิสต์ IMEI
+      - สินเชื่อมือถือ
+    ar:
+      - قفل الجهاز
+      - قفل عن بعد
+      - القائمة السوداء IMEI
+      - تقسيط
+      - بالأقساط
+      - تمويل الأجهزة
+    ru:
+      - блокировка устройства
+      - удалённая блокировка
+      - рассрочка
+      - чёрный список IMEI
+      - кредит на телефон
+    es:
+      - bloqueo del dispositivo
+      - bloqueo de dispositivo
+      - bloqueo remoto
+      - bloqueo de activación
+      - lista negra IMEI
+      - financiación de dispositivos
+      - pago a plazos
+      - venta a crédito
+
+# ========================================
 # 入库规则
 # ========================================
 match_rules:

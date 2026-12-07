@@ -22,6 +22,10 @@ except ImportError:
     print("Need PyYAML", file=sys.stderr); raise
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+from matcher import relevance_gate
+
 RULES_YAML = ROOT / "configs" / "pipeline_rules.yaml"
 MATCHED_DIR = ROOT / "matched"
 CAND_DIR = ROOT / "candidates"
@@ -111,7 +115,6 @@ def main(date=None):
 
     today_items = [json.loads(line) for line in path.open("r", encoding="utf-8")]
     window = load_window(date, hours=48)
-
     # 去重 key 索引（含 48h 窗口内的早先条目）
     seen_url = set()
     seen_title = set()
@@ -124,8 +127,10 @@ def main(date=None):
         seen_title.add(norm_title_key(it.get("title", "")))
 
     out_items = []
+    review_items = []
     dropped_dup = 0
     dropped_excl = 0
+    dropped_irrelevant = 0
     downgraded = 0
     CAND_DIR.mkdir(parents=True, exist_ok=True)
     report = defaultdict(int)
@@ -147,6 +152,22 @@ def main(date=None):
         if u:
             seen_url.add(u)
         seen_title.add(tkey)
+
+        # 业务相关度门槛：标题命中才直接入库；仅摘要命中 → 待审区
+        rel = relevance_gate.evaluate(it.get("title", ""), it.get("summary", ""))
+        if not rel["admit"]:
+            if rel["reason"] == "body_only_review":
+                review_items.append({
+                    "title": it.get("title") or "",
+                    "summary": (it.get("summary") or "")[:300],
+                    "url": it.get("url") or "",
+                    "source": it.get("source_name") or it.get("source_id") or "",
+                    "date": date,
+                    "body_hits": rel["body_hits"],
+                })
+            else:
+                dropped_irrelevant += 1
+            continue
 
         # must_have_numbers
         numbers_ok = has_numbers(text)
@@ -178,6 +199,8 @@ def main(date=None):
         "input": len(today_items),
         "dropped_duplicate": dropped_dup,
         "dropped_exclusion": dropped_excl,
+        "dropped_irrelevant": dropped_irrelevant,
+        "review_body_only": len(review_items),
         "downgraded_no_numbers": downgraded,
         "accepted": len(out_items),
         "by_section": dict(report),
@@ -186,10 +209,22 @@ def main(date=None):
     out_path = CAND_DIR / f"{date}.json"
     out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 
+    review_path = CAND_DIR / f"{date}.review.json"
+    if review_items:
+        review_path.write_text(
+            json.dumps({"date": date, "count": len(review_items), "items": review_items},
+                       ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+    elif review_path.exists():
+        review_path.unlink()
+
     print(f"=== pipeline summary ===")
     print(f"input       : {len(today_items)}")
     print(f"dedup dropped: {dropped_dup}")
     print(f"excl dropped : {dropped_excl}")
+    print(f"irrelevant   : {dropped_irrelevant} (无业务强词，丢弃)")
+    print(f"review       : {len(review_items)} (仅摘要命中，进待审)")
     print(f"downgraded   : {downgraded} (无数字，入库但打标)")
     print(f"accepted     : {len(out_items)}")
     print(f"by section   : {dict(report)}")

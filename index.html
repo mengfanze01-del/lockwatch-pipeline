@@ -347,11 +347,12 @@
   function mmdd(d){ return (d || '').slice(5, 10); }
   function dayNum(d){ return Date.parse((d || '') + 'T00:00:00+08:00') || 0; }
 
-  // 默认展示集合:smoke_test / legacy_mock 永不展示;weekly_background 默认隐藏
+  // 默认展示集合:smoke_test / legacy_mock / fetcher_noise 永不展示;weekly_background 默认隐藏
   function shownItems(){
     return ALL.filter(it => {
       if(it.origin === 'smoke_test') return false;
       if(it.origin === 'legacy_mock') return false;
+      if(it.origin === 'fetcher_noise') return false;
       if(it.origin === 'weekly_background' && !showBackground) return false;
       return true;
     });
