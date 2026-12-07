@@ -5,10 +5,12 @@
 背景：品牌×议题规则里 topics 含 launch/unveiled/review 等泛词，任何手机新品都会命中，
 导致 fetcher 灌入大量消费电子资讯。这里再加一道独立门槛：
 
-  - 只有 **标题** 命中强业务词才允许直接入库；
-  - 标题未命中、仅摘要命中 → 进待审区，不上看板；
+  - **标题、正文、评论任一命中**强业务词 → 直接入库；
+  - 三者都未命中 → 丢弃；
   - 词表只收锁机/分期/信贷/设备管理强词，不收 credit / loan / financ / lock 这类裸泛词；
   - ASCII 词用词边界匹配（\\block\\b 不会命中 block/locked/blocking），CJK/泰/阿/印地用子串匹配。
+
+注：评论字段依赖 fetcher 是否抓到；当前 RSS 源不含评论，`comments` 为空字符串即可。
 """
 import re
 from pathlib import Path
@@ -30,7 +32,6 @@ def _is_ascii(term):
 def _compile(term):
     t = term.strip()
     if _is_ascii(t):
-        # 允许词内空格/连字符；两端必须是非字母数字边界
         body = re.escape(t.lower()).replace(r"\ ", r"[\s\-]+")
         return re.compile(r"(?<![a-z0-9])" + body + r"(?![a-z0-9])", re.IGNORECASE)
     return re.compile(re.escape(t), re.IGNORECASE)
@@ -72,15 +73,47 @@ def hits(text, path=KW_YAML):
     return out
 
 
-def evaluate(title, summary=""):
-    """返回 {title_hits, body_hits, admit, reason}。
+def evaluate(title, summary="", comments=""):
+    """评估单条 item 的业务相关度。
 
-    admit=True 仅当标题命中；body_hits 非空但标题未命中 → 待审。
+    准入条件：**标题、正文、评论任一命中**业务强词 → admit=True。
+    三者都未命中 → admit=False，reason=no_business_term。
+
+    Args:
+        title: 条目标题
+        summary: 条目摘要/正文
+        comments: 评论文本（可拼接多条）。当前 RSS fetcher 不抓评论，传空即可。
+
+    Returns:
+        {title_hits, body_hits, comment_hits, admit, reason, hit_in}
+        hit_in: 命中位置清单，供下游溯源（如 ["title", "body"]）
     """
     title_hits = hits(title or "")
     body_hits = hits(summary or "")
+    comment_hits = hits(comments or "")
+
+    hit_in = []
     if title_hits:
-        return {"title_hits": title_hits, "body_hits": body_hits, "admit": True, "reason": "title_hit"}
+        hit_in.append("title")
     if body_hits:
-        return {"title_hits": [], "body_hits": body_hits, "admit": False, "reason": "body_only_review"}
-    return {"title_hits": [], "body_hits": [], "admit": False, "reason": "no_business_term"}
+        hit_in.append("body")
+    if comment_hits:
+        hit_in.append("comment")
+
+    if hit_in:
+        return {
+            "title_hits": title_hits,
+            "body_hits": body_hits,
+            "comment_hits": comment_hits,
+            "admit": True,
+            "reason": "+".join(hit_in) + "_hit",
+            "hit_in": hit_in,
+        }
+    return {
+        "title_hits": [],
+        "body_hits": [],
+        "comment_hits": [],
+        "admit": False,
+        "reason": "no_business_term",
+        "hit_in": [],
+    }

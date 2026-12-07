@@ -234,11 +234,13 @@ security:
 
 # ========================================
 # 业务相关度门槛（intake_gate.business_relevance）
-# 独立于品牌×议题规则的第二道闸：只有标题命中下列强业务词才直接入库；
-# 仅摘要命中 → 进待审区（candidates/{date}.review.json），不上看板。
+# 独立于品牌×议题规则的第二道闸：
+#   标题、正文（summary）、评论（comments）任一命中下列强业务词 → 入库；
+#   三者均未命中 → 丢弃。
 # 口径：只收锁机 / 分期 / 信贷 / 设备管理强词。
 # 不收 credit / loan / financ / lock / 分期?等裸泛词，避免 earbuds、block、sale price 误命中。
 # ASCII 词按词边界匹配（lock 不会命中 block/locked/blocking）。
+# comments 字段当前 fetcher 未抓取，门槛会同步纳入；无需改代码即可支持未来的评论采集。
 # ========================================
 business_relevance:
   label: 业务相关度强词

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""回放 12-03~12-07 的 raw，对比旧规则与新门槛的入库结果（不写仓库内文件）。"""
+"""回放 12-03~12-07 的 raw，对比新门槛（title OR body OR comment）的入库结果（不写仓库内文件）。"""
 import json
 import sys
 import tempfile
@@ -22,8 +22,8 @@ with tempfile.TemporaryDirectory() as tmp:
     keywords = keyword_match.load_keywords()
 
     totals = Counter()
+    hit_in_counter = Counter()
     admitted = []
-    reviewed = []
     for d in DATES:
         in_dir = keyword_match.RAW_DIR / d
         if not in_dir.exists():
@@ -43,10 +43,11 @@ with tempfile.TemporaryDirectory() as tmp:
                 rel = hit["relevance"]
                 if rel["admit"]:
                     totals["admit"] += 1
-                    admitted.append((d, it["title"]))
-                else:
-                    totals["review"] += 1
-                    reviewed.append((d, it["title"], rel["body_hits"]))
+                    for loc in rel.get("hit_in", []):
+                        hit_in_counter[loc] += 1
+                    admitted.append((d, rel.get("hit_in", []), it["title"],
+                                     rel.get("title_hits", []),
+                                     rel.get("body_hits", [])[:3]))
                 matched_lines.append(it)
         (tmp / f"{d}.jsonl").write_text(
             "\n".join(json.dumps(x, ensure_ascii=False) for x in matched_lines) + ("\n" if matched_lines else ""),
@@ -56,9 +57,8 @@ with tempfile.TemporaryDirectory() as tmp:
 print("=== 回放统计 ===")
 for k, v in totals.items():
     print(f"{k}: {v}")
+print(f"hit_in 分布: {dict(hit_in_counter)}")
 print(f"\n=== 准入 {len(admitted)} 条 ===")
-for d, t in admitted:
-    print(d, "|", t[:100])
-print(f"\n=== 待审 {len(reviewed)} 条 ===")
-for d, t, bh in reviewed[:40]:
-    print(d, "|", bh, "|", t[:90])
+for d, hit_in, t, th, bh in admitted:
+    marker = ("T" if "title" in hit_in else " ") + ("B" if "body" in hit_in else " ") + ("C" if "comment" in hit_in else " ")
+    print(f"{d} [{marker}] title_hits={th[:2]} body_hits={bh} | {t[:95]}")

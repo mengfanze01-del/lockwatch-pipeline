@@ -127,7 +127,6 @@ def main(date=None):
         seen_title.add(norm_title_key(it.get("title", "")))
 
     out_items = []
-    review_items = []
     dropped_dup = 0
     dropped_excl = 0
     dropped_irrelevant = 0
@@ -153,20 +152,14 @@ def main(date=None):
             seen_url.add(u)
         seen_title.add(tkey)
 
-        # 业务相关度门槛：标题命中才直接入库；仅摘要命中 → 待审区
-        rel = relevance_gate.evaluate(it.get("title", ""), it.get("summary", ""))
+        # 业务相关度门槛：标题 / 正文 / 评论任一命中即入库
+        rel = relevance_gate.evaluate(
+            it.get("title", ""),
+            it.get("summary", ""),
+            it.get("comments", ""),
+        )
         if not rel["admit"]:
-            if rel["reason"] == "body_only_review":
-                review_items.append({
-                    "title": it.get("title") or "",
-                    "summary": (it.get("summary") or "")[:300],
-                    "url": it.get("url") or "",
-                    "source": it.get("source_name") or it.get("source_id") or "",
-                    "date": date,
-                    "body_hits": rel["body_hits"],
-                })
-            else:
-                dropped_irrelevant += 1
+            dropped_irrelevant += 1
             continue
 
         # must_have_numbers
@@ -175,6 +168,12 @@ def main(date=None):
             downgraded += 1
 
         section_id = section_from(it)
+        rel_out = {
+            "hit_in": rel.get("hit_in", []),
+            "title_hits": rel.get("title_hits", []),
+            "body_hits": rel.get("body_hits", []),
+            "comment_hits": rel.get("comment_hits", []),
+        }
         cand = {
             "id": hashlib.sha1(f"{date}|{it.get('title','')[:40]}".encode("utf-8")).hexdigest()[:10],
             "section_id": section_id,
@@ -188,11 +187,17 @@ def main(date=None):
             "region": it.get("source_region"),
             "lang": it.get("source_lang"),
             "brand_hits": it.get("match", {}).get("brand_hits", {}),
+            "relevance_hit_in": rel_out,
             "has_numbers": numbers_ok,
             "origin": "fetcher",
         }
         out_items.append(cand)
         report[section_id] += 1
+
+    hit_in_counter = defaultdict(int)
+    for item in out_items:
+        for loc in item.get("relevance_hit_in", {}).get("hit_in", []):
+            hit_in_counter[loc] += 1
 
     out = {
         "date": date,
@@ -200,33 +205,27 @@ def main(date=None):
         "dropped_duplicate": dropped_dup,
         "dropped_exclusion": dropped_excl,
         "dropped_irrelevant": dropped_irrelevant,
-        "review_body_only": len(review_items),
         "downgraded_no_numbers": downgraded,
         "accepted": len(out_items),
+        "accepted_hit_in": dict(hit_in_counter),
         "by_section": dict(report),
         "items": out_items,
     }
     out_path = CAND_DIR / f"{date}.json"
     out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 
+    # 新规则下不再产生待审区（title/body/comment 任一命中即入库）；清理旧残留
     review_path = CAND_DIR / f"{date}.review.json"
-    if review_items:
-        review_path.write_text(
-            json.dumps({"date": date, "count": len(review_items), "items": review_items},
-                       ensure_ascii=False, indent=2),
-            encoding="utf-8",
-        )
-    elif review_path.exists():
+    if review_path.exists():
         review_path.unlink()
 
     print(f"=== pipeline summary ===")
     print(f"input       : {len(today_items)}")
     print(f"dedup dropped: {dropped_dup}")
     print(f"excl dropped : {dropped_excl}")
-    print(f"irrelevant   : {dropped_irrelevant} (无业务强词，丢弃)")
-    print(f"review       : {len(review_items)} (仅摘要命中，进待审)")
+    print(f"irrelevant   : {dropped_irrelevant} (标题/正文/评论都无业务强词，丢弃)")
     print(f"downgraded   : {downgraded} (无数字，入库但打标)")
-    print(f"accepted     : {len(out_items)}")
+    print(f"accepted     : {len(out_items)}  hit_in={dict(hit_in_counter)}")
     print(f"by section   : {dict(report)}")
     print(f"→ {out_path}")
 

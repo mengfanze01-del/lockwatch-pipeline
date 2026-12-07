@@ -252,7 +252,7 @@
 
 ---
 
-## 7.6 业务相关度门槛（2026-12-07 新增）
+## 7.6 业务相关度门槛（2026-12-07 新增，2026-12-07 修订）
 
 **背景**：matcher 原规则 `brand AND (topic OR security)` 中 topics 含 launch/unveiled/review 等泛词，12-03~12-07 fetcher 入库 116 条，标题命中锁机/分期/信贷词的 **0 条**，实际是耳机评测、新品爆料、家电资讯；其中 96 条摘要还带原始 RSS HTML。
 
@@ -260,17 +260,25 @@
 
 | 情形 | 处置 |
 |---|---|
-| 标题命中业务强词 | 正常入库（`origin: fetcher`） |
-| 标题未命中、仅摘要命中 | 进 `candidates/{date}.review.json` 待审，不上看板 |
-| 均未命中 | 丢弃（计入 `dropped_irrelevant`） |
+| **标题、正文、评论任一命中**业务强词 | 正常入库（`origin: fetcher`），落库记录 `relevance_hit_in` 字段标注命中位置 |
+| 三者均未命中 | 丢弃（计入 `dropped_irrelevant`） |
 
-**词表口径**：只收锁机 / 分期 / 信贷 / 设备管理强词（device financing、installment、IMEI blacklist、锁机、远程锁机、ผ่อนชำระ、تقسيط、рассрочка 等）；不收 `credit` / `loan` / `financ` / `lock` 等裸泛词。ASCII 词按词边界匹配（`lock` 不命中 block/locked/blocking）。
+**词表口径**：只收锁机 / 分期 / 信贷 / 设备管理强词（device financing、installment plan、IMEI blacklist、锁机、远程锁机、ผ่อนชำระ、تقسيط、рассрочка 等）；不收 `credit` / `loan` / `financ` / `lock` 等裸泛词。ASCII 词按词边界匹配（`lock` 不命中 block/locked/blocking）。
 
-**已知边界**：出货量 / 价格类市场数据（Omdia、Counterpoint 统计稿）不含分期词，走 `weekly` / `backfill` 人工核对入库，不依赖 fetcher 自动通道。
+**评论字段（comments）**：当前 RSS fetcher 不抓评论，`comments` 字段默认为空字符串，门槛逻辑与数据无关——若将来扩展 fetcher 抓取站点评论/Disqus/原生评论 API，门槛自动把评论命中纳入 `hit_in`，无需改代码。
 
-**存量处置**：116 条历史 fetcher 条目打 `origin: fetcher_noise`，前端默认不展示、不计入 KPI，数据保留可回滚；同一批摘要统一剥 HTML 标签（132 条摘要受影响）。
+**版本演进**：
+- 2026-12-07 首版：**仅标题命中**才入库，仅摘要命中进 `candidates/{date}.review.json` 待审。该规则召回严格但漏抓评论稿和出货量稿（Omdia、Counterpoint、tech-ish 等分析稿标题无强词）。
+- 2026-12-07 修订（本版）：扩成**标题 / 正文 / 评论任一命中**即入库。原待审区机制取消——降低漏抓同时词表已收窄至强词，摘要命中不再引发消费电子噪音回潮（12-03~12-07 raw 2700 条回放准入 0 条消费电子）。
 
-**验收**：用 12-03~12-07 raw 回放，fetcher 通道准入消费电子资讯 0 条；11 条 `backfill` 业务条目中 6 条命中并准入、5 条为出货量/评论稿（不属分期词表，符合预期）。
+**验收（本版）**：
+- 11 条 `backfill` 真业务条目召回率 **10/11**（旧规则 6/11）；多出的 4 条是 Omdia/TechTrends/TechAfricaNews/Kenya Shipments 出货量稿，仅 1 条 tech-ish 评论稿因摘要全分析语言仍未命中。
+- 12-03~12-07 raw 2700 条消费电子回放准入 **0 条**，词表收窄保住了噪音拦截。
+- 单元合成样本（body-only/comment-only/block 不误命中/credit 不误命中）7/7 通过。
+
+**已知边界**：纯分析稿（无强词的评论/观察稿）仍需 `weekly` / `backfill` 人工补抓，不依赖 fetcher 自动通道。
+
+**存量处置**：116 条历史 fetcher 条目仍打 `origin: fetcher_noise`，前端默认不展示、不计入 KPI，数据保留可回滚。
 
 ---
 
