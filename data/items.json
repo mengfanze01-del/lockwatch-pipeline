@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-07T00:03:02+00:00",
-  "count": 411,
+  "count": 422,
   "items": [
     {
       "id": "d538d54538",
@@ -3334,6 +3334,20 @@
       "source_issue": "21"
     },
     {
+      "id": "1e2ce96ae9",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-11-27",
+      "time_raw": "11-27",
+      "title": "Uganda: BOU Backs MTN-Mogo Smartphone Financing Drive",
+      "summary": "乌干达央行 IT 执行总监 Collins Babirukamu 为 MTN-Mogo 锁机式手机分期合作公开背书，定调设备融资是推进数字普惠的政策方向，降低锁机模式在东非的监管不确定性。",
+      "url": "https://allafrica.com/stories/202611270340.html",
+      "source": "allAfrica",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    },
+    {
       "id": "406388c084",
       "section_id": "04",
       "section": "04 监管与合规",
@@ -3346,6 +3360,20 @@
       "tags": [],
       "is_core": false,
       "origin": "legacy_mock"
+    },
+    {
+      "id": "44bc65145f",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-12-01",
+      "time_raw": "12-01",
+      "title": "BoU backs MTN-MOGO partnership to expand smartphone ownership",
+      "summary": "The Independent（乌干达）详述乌干达央行对 MTN-Mogo 锁机分期合作的支持，央行强调智能手机已是数字金融基础设施，官方立场明朗将带动区域内更多央行跟进。",
+      "url": "https://www.independent.co.ug/bou-backs-mtn-mogo-partnership-to-expand-smartphone-ownership/",
+      "source": "The Independent (Uganda)",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
     },
     {
       "id": "ef7f11efda",
@@ -4105,6 +4133,20 @@
       "source_issue": "21"
     },
     {
+      "id": "60d3e58bdb",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-24",
+      "time_raw": "11-24",
+      "title": "Africa's Smartphone Shipments Plunge 40% as Rising Prices Hit Demand (Omdia)",
+      "summary": "Omdia 数据：非洲 Q3 2026 智能手机出货量同比骤降 40% 至 1370 万台，尼日利亚暴跌 47%；低端机萎缩推动 M-KOPA、vivo/Credit Direct、Vodacom 等分期融资模式加速渗透。",
+      "url": "https://www.ecofinagency.com/news/2411-61117-africa-s-smartphone-shipments-plunge-40-as-rising-prices-hit-demand-omdia",
+      "source": "Ecofin Agency",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    },
+    {
       "id": "34e9a45f20",
       "section_id": "05",
       "section": "05 区域市场",
@@ -4123,6 +4165,48 @@
       "is_core": false,
       "origin": "weekly",
       "source_issue": "21"
+    },
+    {
+      "id": "5267b9edda",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-25",
+      "time_raw": "11-25",
+      "title": "Smartphone shipments plunge across Africa as manufacturers struggle with rising costs",
+      "summary": "TechTrends KE 解读 Omdia 报告：非洲均价升至十年新高 222 美元，肯尼亚出货量跌 35%，分期与 PAYGO 模式（M-KOPA、Vodacom、vivo-Credit Direct）成为厂商下沉主要渠道。",
+      "url": "https://techtrendske.co.ke/2026/11/25/african-smartphone-shipments-decline-q3-2026/",
+      "source": "TechTrends KE",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    },
+    {
+      "id": "c5efba5b7a",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-26",
+      "time_raw": "11-26",
+      "title": "Kenya Smartphone Shipments Fall 35% in Q3 2026 as Budget Phones Disappear from Shelves",
+      "summary": "肯尼亚 Q3 2026 智能机出货量同比下跌 35%，低于 150 美元机型骤降 44%；M-KOPA、Mogo、Sun King 等锁机分期玩家进一步占据首次购机群体。",
+      "url": "https://gadgets-africa.com/2026/11/26/kenya-smartphone-shipments-fall-35-percent-2026/",
+      "source": "Gadgets Africa",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    },
+    {
+      "id": "53b5c6a590",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-26",
+      "time_raw": "11-26",
+      "title": "MTN Uganda partners with Mogo to offer smartphone financing",
+      "summary": "MTN 乌干达与 Mogo 在 Kampala Sheraton 酒店正式启动合作，覆盖 TECNO、Infinix、itel 等品牌，支持日/周/月分期最长 52 周；Mogo 自 2025 年 4 月已在乌干达锁机式融资 30 万台手机。",
+      "url": "https://developingtelecoms.com/telecom-business/operator-news/21202-mtn-uganda-partners-with-mogo-to-offer-smartphone-financing.html",
+      "source": "Developing Telecoms",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
     },
     {
       "id": "55a994d277",
@@ -4183,6 +4267,20 @@
       "is_core": false,
       "origin": "weekly",
       "source_issue": "21"
+    },
+    {
+      "id": "8d26a3029b",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-11-30",
+      "time_raw": "11-30",
+      "title": "Africa Smartphone Shipments Q3 2026: Costs Reshape Upgrades",
+      "summary": "TechAfricaNews 指出内存涨价将非洲均价推至十年高位，依赖分期锁机的 M-KOPA、Mogo、Sun King、PayJoy 在低价机萎缩背景下将承受更高违约敞口。",
+      "url": "https://techafricanews.com/2026/11/30/higher-memory-and-component-costs-are-reshaping-how-africans-upgrade-their-phones/",
+      "source": "TechAfricaNews",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
     },
     {
       "id": "71a5a1663e",
@@ -4617,6 +4715,20 @@
       "origin": "legacy_mock"
     },
     {
+      "id": "de880e2048",
+      "section_id": "06",
+      "section": "06 技术与产品",
+      "date": "2026-11-25",
+      "time_raw": "11-25",
+      "title": "Credlock targets banks with device-backed lending infrastructure after facilitating $2.6m in credit",
+      "summary": "尼日利亚 Ilorin 初创 Credlock 披露通过自研锁机平台 Kavro 已撮合 260 万美元手机抵押信贷、回收率近 95%，正接入一家一级银行将设备管控作为银行级基础设施输出。",
+      "url": "https://businessday.ng/technology/article/credlock-targets-banks-with-device-backed-lending-infrastructure-after-facilitating-2-6m-in-credit/",
+      "source": "BusinessDay NG",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    },
+    {
       "id": "7f3515d48b",
       "section_id": "06",
       "section": "06 技术与产品",
@@ -4870,6 +4982,48 @@
       "is_core": false,
       "origin": "fetcher",
       "has_numbers": true
+    },
+    {
+      "id": "ddf7a48eea",
+      "section_id": "07",
+      "section": "07 产业事件",
+      "date": "2026-11-26",
+      "time_raw": "11-26",
+      "title": "Absa and Vodacom look to link handset financing, banking and mobile rewards in South Africa",
+      "summary": "南非 Absa 银行放弃自建 MVNO，转与 Vodacom 南非合作推出整合设备分期、银行账户与连接服务的联合产品；Vodacom 原 Easy2Own 手机分期与 Absa 资产负债表结合，有望放大 Knox Guard 等锁机工具使用。",
+      "url": "https://www.kachwanya.com/2026/11/26/absa-and-vodacom-say-they-will-introduce-offers-progressively-as-they-complete-the-necessary-commercial-legal-and-regulatory-arrangements/",
+      "source": "Kachwanya.com",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    },
+    {
+      "id": "0b379393e7",
+      "section_id": "07",
+      "section": "07 产业事件",
+      "date": "2026-11-26",
+      "time_raw": "11-26",
+      "title": "What the Absa and Vodacom South Africa deal means for customers",
+      "summary": "tech-ish 解析 Absa-Vodacom 合作细节：Vodacom 带入 4630 万用户与 Easy2Own 手机分期渠道，Absa 带入 1340 万客户和银行信贷能力，手机设备金融将成为核心场景之一。",
+      "url": "https://tech-ish.com/2026/11/26/absa-vodacom-banking-mobile-partnership/",
+      "source": "tech-ish",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    },
+    {
+      "id": "ff003cb216",
+      "section_id": "07",
+      "section": "07 产业事件",
+      "date": "2026-11-27",
+      "time_raw": "11-27",
+      "title": "African fintech company M-Kopa aims to boost smartphone sales",
+      "summary": "M-KOPA CEO Jesse Moore 向 Semafor 披露 2027 年目标出货 500 万台融资手机，手机业务同比增长约 50%，肯尼亚自有工厂月产 15 万台，核心仍依赖远程锁机软件管控拖欠。",
+      "url": "https://urgent.news/2026/11/27/african-fintech-company-m-kopa-aims-to-boost-smartphone-sales",
+      "source": "urgent.news",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
     },
     {
       "id": "0e1698fb2c",
