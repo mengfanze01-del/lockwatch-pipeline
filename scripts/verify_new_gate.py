@@ -115,6 +115,34 @@ samples = [
         "comments": "",
         "expect_admit": False,
     },
+    {
+        "name": "Apple 融资 Restricted Mode（只提 Restricted Mode，无排除语境，应准入）",
+        "title": "Apple's Managed Financing Restricted Mode explained",
+        "summary": "Missed payments put the iPhone into Restricted Mode until the lender provides a one-time code.",
+        "comments": "",
+        "expect_admit": True,
+    },
+    {
+        "name": "YouTube 同名 Restricted Mode（排除语境，target 词应被否决）",
+        "title": "YouTube Restricted Mode update changes comment visibility",
+        "summary": "The new setting rolls out this week.",
+        "comments": "",
+        "expect_admit": False,
+    },
+    {
+        "name": "Chromebook 同名 Restricted Mode（排除语境，target 词应被否决）",
+        "title": "Chromebook Restricted Mode for schools explained",
+        "summary": "IT admins can lock down student devices.",
+        "comments": "",
+        "expect_admit": False,
+    },
+    {
+        "name": "同稿混语境（YouTube 否决 restricted mode，但 managed financing 仍应放行）",
+        "title": "Apple Restricted Mode vs YouTube Restricted Mode",
+        "summary": "Comparison article; Apple's version ties into managed financing arrears.",
+        "comments": "",
+        "expect_admit": True,
+    },
 ]
 for s in samples:
     rel = relevance_gate.evaluate(s["title"], s["summary"], s["comments"])

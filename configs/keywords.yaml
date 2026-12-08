@@ -278,6 +278,7 @@ business_relevance:
       - IMEI block
       - managed financing
       - iphone financing
+      - restricted mode
       - device financing
       - phone financing
       - handset financing
@@ -358,6 +359,18 @@ business_relevance:
       - financiación de dispositivos
       - pago a plazos
       - venta a crédito
+  # 同名语境否决：条目文本命中任一 context 时，target 词（restricted mode）的命中作废，
+  # 其他业务词命中不受影响。restricted mode 是跨生态同名泛词
+  # （YouTube / Chromebook / Android Enterprise / macOS 均有同名功能），
+  # Apple 融资锁机语境下的 Restricted Mode 才是我们要的（依赖 managed financing 等词兜底）。
+  exclusions:
+    target: restricted mode
+    contexts:
+      - youtube restricted
+      - chromebook restricted
+      - google restricted mode
+      - android enterprise restricted
+      - macos restricted
 
 # ========================================
 # 入库规则

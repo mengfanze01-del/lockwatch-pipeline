@@ -23,6 +23,7 @@ KW_YAML = ROOT / "configs" / "keywords.yaml"
 _ASCII_RE = re.compile(r"^[\x00-\x7f]+$")
 _TERMS = None
 _COMPILED = None
+_EXCL = None  # {"target": str, "contexts": [(str, compiled)]}
 
 
 def _is_ascii(term):
@@ -37,11 +38,29 @@ def _compile(term):
     return re.compile(re.escape(t), re.IGNORECASE)
 
 
+def _load_exclusions(cfg):
+    """加载同名语境否决配置（business_relevance.exclusions）。
+
+    语义：条目文本命中任一 context 时，target 词（restricted mode）的命中作废——
+    只否决该词，其他业务词命中不受影响，避免误杀同时覆盖真业务的稿子。
+    """
+    block = (cfg.get("business_relevance") or {}).get("exclusions") or {}
+    target = str(block.get("target") or "").strip().lower()
+    contexts = []
+    for c in block.get("contexts") or []:
+        c = str(c).strip()
+        if c:
+            contexts.append((c, _compile(c)))
+    return {"target": target, "contexts": contexts}
+
+
 def load_terms(path=KW_YAML):
-    global _TERMS, _COMPILED
+    global _TERMS, _COMPILED, _EXCL
     if _COMPILED is not None and path == KW_YAML:
         return _TERMS
     cfg = yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {}
+    if path == KW_YAML:
+        _EXCL = _load_exclusions(cfg)
     block = (cfg.get("business_relevance") or {}).get("terms") or {}
     terms = []
     seen = set()
@@ -88,9 +107,20 @@ def evaluate(title, summary="", comments=""):
         {title_hits, body_hits, comment_hits, admit, reason, hit_in}
         hit_in: 命中位置清单，供下游溯源（如 ["title", "body"]）
     """
+    load_terms()
     title_hits = hits(title or "")
     body_hits = hits(summary or "")
     comment_hits = hits(comments or "")
+
+    # 同名语境否决：命中排除语境时，target 词（restricted mode）的命中作废，
+    # 其余业务词命中不受影响（避免误杀同稿真业务）。
+    if _EXCL and _EXCL["target"]:
+        full = f"{title or ''} {summary or ''} {comments or ''}"
+        if any(rx.search(full) for _, rx in _EXCL["contexts"]):
+            tgt = _EXCL["target"]
+            title_hits = [t for t in title_hits if t.lower() != tgt]
+            body_hits = [t for t in body_hits if t.lower() != tgt]
+            comment_hits = [t for t in comment_hits if t.lower() != tgt]
 
     hit_in = []
     if title_hits:
