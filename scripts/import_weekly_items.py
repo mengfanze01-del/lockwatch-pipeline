@@ -21,7 +21,7 @@ ITEMS_PATH = ROOT / "data" / "items.json"
 SECTION_TITLE = {
     "01": "01 今日信息流", "02": "02 今日泰国锁机", "03": "03 小米锁机",
     "04": "04 监管与合规", "05": "05 区域市场", "06": "06 技术与产品",
-    "08": "08 三星专档",   "09": "09 电动车锁机条线",
+    "07": "07 产业事件",   "08": "08 三星专档",   "09": "09 电动车锁机条线",
 }
 
 
@@ -48,7 +48,11 @@ def main(src_path):
     items = full["items"]
 
     existing_ids = {it["id"] for it in items}
-    existing_hashes = {title_hash(it["title"]) for it in items}
+    # 去重只比对看板可见的既有条目；legacy_mock/smoke_test/fetcher_noise 永不展示，
+    # 隐藏行不能挡掉本次正式入库的可见内容。
+    hidden = {"legacy_mock", "smoke_test", "fetcher_noise"}
+    shown = [it for it in items if it.get("origin") not in hidden]
+    existing_hashes = {title_hash(it["title"]) for it in shown}
 
     added, skipped = [], []
     for w in weekly:
@@ -57,7 +61,7 @@ def main(src_path):
         nw = norm(w["title"])
         dup = h in existing_hashes
         if not dup and d is not None:
-            for c in items:
+            for c in shown:
                 dc = parse_date(c.get("date"))
                 if dc is None or abs((d - dc).days) > 2:
                     continue
@@ -91,6 +95,7 @@ def main(src_path):
             "source_issue": w.get("source_issue", ""),
         }
         items.append(it)
+        shown.append(it)
         existing_ids.add(iid)
         existing_hashes.add(h)
         added.append(it)

@@ -207,13 +207,13 @@
   <!-- KPI STRIP -->
   <section class="kpis">
     <div class="kpi"><div class="kpi-lbl">本期动态</div><div class="kpi-val">18</div><div class="kpi-foot"><span class="up">▲ 5</span> 环比上期</div></div>
-    <div class="kpi"><div class="kpi-lbl">近一月累计</div><div class="kpi-val">327</div><div class="kpi-foot">覆盖 8 大栏目</div></div>
+    <div class="kpi"><div class="kpi-lbl">近一月累计</div><div class="kpi-val">327</div><div class="kpi-foot">覆盖 9 大栏目</div></div>
     <div class="kpi"><div class="kpi-lbl">高危数量</div><div class="kpi-val">2</div><div class="kpi-foot"><span class="dn">▲ 1</span> 破解锁机相关</div></div>
     <div class="kpi"><div class="kpi-lbl">负面声量</div><div class="kpi-val">14</div><div class="kpi-foot"><span class="dn">▲ 3</span> 小米锁机相关</div></div>
   </section>
 
   <div class="stack">
-    <!-- 8 栏骨架,数据由 data/items.json 在前端渲染 -->
+    <!-- 9 栏骨架,数据由 data/items.json 在前端渲染 -->
     <section class="mod col-feed" data-mod="01" id="mod-01">
       <div class="sec-head">
         <div class="sec-left"><span class="sec-no">01</span><span class="sec-title">今日信息流</span></div>
@@ -267,6 +267,16 @@
     <section class="mod" data-mod="06" id="mod-06">
       <div class="sec-head">
         <div class="sec-left"><span class="sec-no">06</span><span class="sec-title">技术与产品</span></div>
+        <span class="sec-count">加载中…</span>
+      </div>
+      <div class="row-head"><div>时间</div><div>标题</div><div>摘要</div><div>来源</div><div>关键字</div><div>动作</div></div>
+      <div class="rows"></div>
+      <div class="mod-foot"><div class="mod-foot-note">全量历史 · 共 — 条</div></div>
+    </section>
+
+    <section class="mod" data-mod="07" id="mod-07">
+      <div class="sec-head">
+        <div class="sec-left"><span class="sec-no">07</span><span class="sec-title">产业事件</span></div>
         <span class="sec-count">加载中…</span>
       </div>
       <div class="row-head"><div>时间</div><div>标题</div><div>摘要</div><div>来源</div><div>关键字</div><div>动作</div></div>
@@ -331,7 +341,7 @@
   const DATA_URL = 'data/items.json';
   const SECTIONS = [
     ['01','今日信息流'], ['02','今日泰国锁机'], ['03','小米锁机'], ['04','监管与合规'],
-    ['05','区域市场'], ['06','技术与产品'], ['08','三星专档'], ['09','电动车锁机']
+    ['05','区域市场'], ['06','技术与产品'], ['07','产业事件'], ['08','三星专档'], ['09','电动车锁机']
   ];
 
   let ALL = [];          // 全部条目
@@ -390,7 +400,7 @@
     </div>`;
   }
 
-  // ============== 渲染 8 栏 ==============
+  // ============== 渲染 9 栏 ==============
   function renderSections(){
     const items = shownItems();
     SECTIONS.forEach(([sid]) => {

@@ -18,8 +18,8 @@
 | 组件 | 状态 | 说明 |
 |---|---|---|
 | `configs/sources.yaml` | ✅ 已定义 | 73 个源站（RSS / HTML / Search）|
-| `configs/keywords.yaml` | ✅ 已定义 | 6 品牌 × 7 语种 + 玩家词 + 黑产词 |
-| `configs/pipeline_rules.yaml` | ✅ 已定义 | 去重 / 入库门槛 / 8 栏映射 |
+| `configs/keywords.yaml` | ✅ 已定义 | 7 品牌（含 Apple）× 7 语种 + 玩家词 + 黑产词 |
+| `configs/pipeline_rules.yaml` | ✅ 已定义 | 去重 / 入库门槛 / 9 栏映射 |
 | 抓取器 fetcher | ❌ 不存在 | — |
 | 匹配器 matcher | ❌ 不存在 | — |
 | 入库器 pipeline | ❌ 不存在 | — |
@@ -142,7 +142,7 @@
 }
 ```
 
-### 3.3 8 栏映射（沿用现有 `pipeline_rules.yaml`）
+### 3.3 9 栏映射（沿用现有 `pipeline_rules.yaml`）
 
 | ID | 名称 | 判定要点 |
 |---|---|---|
@@ -152,6 +152,7 @@
 | 04 | 监管与合规 | 央行/MOF/BOT/RBI 等监管主体 |
 | 05 | 区域市场 | 国名/区域词命中且非 TH |
 | 06 | 技术与产品 | Knox / Device Lock / 技术栈关键词 |
+| 07 | 产业事件 | 重大并购/融资/上市/合作 |
 | 08 | 三星专档 | 三星 brand keyword 命中 |
 | 09 | 电动车锁机条线 | EV + lock 关键词 |
 
@@ -172,7 +173,7 @@
 - [ ] `fetcher/html_fetcher.py`：按 `sources.yaml` 的 CSS 选择器抓文章列表页
 - [ ] `matcher/keyword_match.py`：按 `keywords.yaml` 命中，输出 `matched/{date}.jsonl`
 - [ ] `pipeline/dedupe.py`：48h 窗口 + canonical_url + title_hash
-- [ ] `pipeline/section_map.py`：按 `pipeline_rules.yaml` 分到 8 栏
+- [ ] `pipeline/section_map.py`：按 `pipeline_rules.yaml` 分到 9 栏
 - [ ] 本地跑一轮，产出 `data/candidates.json`
 - [ ] 人工 check：命中率 ≥60%、误报率 ≤20%
 
@@ -318,3 +319,14 @@ D:\work\lockwatch-pipeline\
 | 08 三星专档 | 23 | 09 电动车锁机条线 | 9 |
 
 时间覆盖：2026-06-22 ~ 2026-11-23，10 月共 15 条分 6 栏。
+
+---
+
+## 附录 C：变更记录
+
+### 2026-12-08 周报 1–16 期内容回填（MiCo）
+
+- **数据**：从飞书 wiki 16 期周报（2026-06-22 ~ 2026-10-12 窗口）逐篇提取业务动态/竞品动作/合规事件共 **369 条**入库 `data/items.json`（423 → 792 条），每条含事件日期、栏目、摘要、关键词、来源，133 条带原文链接。跨期同事件合并去重共收敛 19 条（原始提取 388 → 369）；PayJoy 巴西 5G 一稿被第 4/7/9/10/11/12/13 期反复引用，合并为 1 条并按源文日期 2025-04-11 归位。
+- **看板**：按分类 + 事件日期渲染；新增「07 产业事件」栏（重大并购/融资/上市/合作），修复 4 条既有 backfill 条目（含 Apple Managed Financing）此前因缺该栏目而不渲染的问题；`pipeline_rules.yaml` 的 `board_section_mapping` 同步补 07，栏目数 8 → 9。
+- **导入**：`scripts/import_weekly_items.py` 去重改为跳过隐藏行（legacy_mock / smoke_test / fetcher_noise 不再拦截正式入库）；「M-KOPA 收购 KilpiTek」与既有背景条目去重合并后提升为可见。
+- **分布**（新增 369 条）：01×141、02×7、03×11、04×71、05×86、06×15、08×33、09×5。

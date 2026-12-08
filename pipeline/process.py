@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 """
-MVP pipeline：读 matched/{date}.jsonl → 去重 + 门槛 + 8 栏映射 → candidates/{date}.json。
+MVP pipeline：读 matched/{date}.jsonl → 去重 + 门槛 + 9 栏映射 → candidates/{date}.json。
 
 MVP 实现：
   - 去重：48h 窗口 + canonical_url + title_hash（SHA1 前 12 位）
   - must_have_numbers：title+summary 里没有数字（金额/比例/时间/数量）→ downgrade（打标，不丢）
   - exclusions：命中"内容农场/无出处"关键词 → 丢弃
-  - 8 栏映射：按 brand + 命中词启发式分到 01/02/03/04/05/06/08/09
+  - 9 栏映射：按 brand + 命中词启发式分到 01/02/03/04/05/06/08/09（07 产业事件由人工/backfill 判定）
 """
 import datetime as dt
 import hashlib
@@ -51,7 +51,7 @@ def has_numbers(text):
 
 
 def section_from(it):
-    """8 栏映射启发式。"""
+    """栏映射启发式（9 栏，07 产业事件由人工/backfill 判定）。"""
     match = it.get("match", {})
     text = f"{it.get('title','')} {it.get('summary','')}".lower()
     region = (it.get("source_region") or "").lower()
