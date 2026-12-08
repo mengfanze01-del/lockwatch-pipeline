@@ -44,7 +44,7 @@ def load_keywords():
     # keywords.yaml 里 topics 的层级可能更深，尽力扫
     topic_terms = _walk_strings(cfg.get("topics"))
 
-    security_terms = _walk_strings(cfg.get("security_terms")) + _walk_strings(cfg.get("threat_intel"))
+    security_terms = _walk_strings(cfg.get("security")) + _walk_strings(cfg.get("threat_intel"))
     players_terms = _walk_strings(cfg.get("players"))
     return {
         "brands": brand_terms,

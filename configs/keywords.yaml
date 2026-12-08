@@ -1,5 +1,5 @@
 # LockWatch 关键词矩阵配置
-# 维护口径：6 品牌（含传音系合并）× 7 语种
+# 维护口径：7 品牌（含传音系合并）× 7 语种
 # 命中规则：brand_term AND (topic_term OR any security_term) 入库
 # 语种：en 英 / zh 中 / hi 印地 / th 泰 / ar 阿 / ru 俄 / es 西
 
@@ -89,6 +89,17 @@ brands:
       ru: [TECNO, "Текно", Infinix, "Инфиникс", itel, "Айтел", Camon, Spark]
       es: [TECNO, Infinix, itel, Camon, Spark, Phantom]
 
+  - id: apple
+    display: 苹果
+    terms:
+      en: [Apple, iPhone, iOS, "Apple Account"]
+      zh: [苹果, iPhone, iOS, "苹果手机"]
+      hi: [Apple, iPhone, "एप्पल"]
+      th: [Apple, iPhone, "แอปเปิล"]
+      ar: [Apple, iPhone, "آبل"]
+      ru: [Apple, iPhone, "Эпл", "Эппл"]
+      es: [Apple, iPhone, iOS]
+
 # ========================================
 # 议题词 topic_term
 # 品牌词 AND 议题词 高相关
@@ -172,6 +183,7 @@ topics:
 security:
   label: 锁机 / 安全风控
   en:
+    - "managed financing"
     - "device lock"
     - "lock device"
     - "anti-theft"
@@ -264,6 +276,8 @@ business_relevance:
       - IMEI blacklist
       - blacklisted IMEI
       - IMEI block
+      - managed financing
+      - iphone financing
       - device financing
       - phone financing
       - handset financing
