@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T23:57:46+00:00",
-  "count": 793,
+  "generated_at": "2026-12-09T00:06:53+00:00",
+  "count": 796,
   "items": [
     {
       "id": "d538d54538",
@@ -225,6 +225,25 @@
       ],
       "is_core": true,
       "origin": "legacy_mock"
+    },
+    {
+      "id": "414747f06e",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-12-09",
+      "time_raw": "12-08",
+      "title": "Apple Managed Financing 南非上线：逾期付款贷款方可限制 iPhone 应用，核心应用保留",
+      "summary": "Apple 12月7-8日在南非等市场推出 Managed Financing 分期购机模式（iPhone 15 及更新机型），购机时经销商将设备注册进 Managed Financing；逾期还款后贷款方可将设备置入 Restricted Mode 限制部分应用与功能，Phone、Messages、Settings、Wallet 等约 11 个核心应用保留，还清贷款后移除限制。媒体将其与 Android 侧 Samsung Knox Guard / Google DMAPI 对比，视为 iOS 生态首次官方支持分期锁机，后续将扩展至更多市场。",
+      "url": "https://cybernews.com/tech/apple-iphone-financing-option-locked-apps/",
+      "source": "Cybernews",
+      "tags": [
+        "Apple",
+        "Managed Financing",
+        "南非"
+      ],
+      "is_core": true,
+      "origin": "llm",
+      "has_numbers": true
     },
     {
       "id": "1c8878be26",
@@ -10379,6 +10398,44 @@
       ],
       "is_core": false,
       "origin": "fetcher_noise",
+      "has_numbers": true
+    },
+    {
+      "id": "48b97e974d",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-09",
+      "time_raw": "12-08",
+      "title": "M-KOPA 发布南非女性创业者调研：智能手机+移动贷款助推小微经营",
+      "summary": "M-KOPA 官方博客 12 月 8 日发布南非女性创业者案例调研，展示其智能设备融资用户借助 M-KOPA 智能手机与配套移动贷款扩展业务；M-KOPA 此前披露客户数达 1000 万、营收约 6 亿美元，南非是其重点市场之一。",
+      "url": "https://www.m-kopa.com/blog/how-female-entrepreneurs-in-south-africa-are-m-kopa-smartphones-to-grow-their-businesses-and-access-mobile-loans",
+      "source": "M-KOPA Blog",
+      "tags": [
+        "M-KOPA",
+        "非洲",
+        "南非"
+      ],
+      "is_core": false,
+      "origin": "llm",
+      "has_numbers": true
+    },
+    {
+      "id": "b0136207fc",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-09",
+      "time_raw": "12-08",
+      "title": "PayJoy 联手南非零售连锁 Chatz Connect 推夏季促销：首付立减 10%",
+      "summary": "PayJoy 南非官方渠道 12 月 8 日公布与 Chatz Connect 的 12 月夏日促销：在参与活动的 Chatz 门店注册 PayJoy 分期可享首付 10% 折扣；此前 PayJoy 已在南非 Shoprite、Cellucity 等零售体系铺开分期渠道，持续加码线下获客。",
+      "url": "https://www.facebook.com/ChatzConnectZA/posts/1622734913231061/",
+      "source": "Chatz Connect (Facebook)",
+      "tags": [
+        "PayJoy",
+        "非洲",
+        "南非"
+      ],
+      "is_core": false,
+      "origin": "llm",
       "has_numbers": true
     },
     {
