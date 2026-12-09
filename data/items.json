@@ -3785,6 +3785,20 @@
       "has_numbers": true
     },
     {
+      "id": "2bb64d51fb",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-12-07",
+      "time_raw": "12-07",
+      "title": "Buy a new iPhone with Managed Financing",
+      "summary": "苹果官方支持文档披露 Managed Financing 设备融资锁机机制：南非参与经销商与合作放贷方为分期购 iPhone 15 及以上机型提供融资，逾期付款将进入 Restricted Mode，仅保留电话、信息、设置等基础应用；合约期内擦除设备后，必须输入放贷方提供的一次性 6 位码才能重新激活。与 Samsung Finance+/Knox Guard、M-KOPA、PayJoy 同属设备分期锁机赛道的 tier1 一手信号。",
+      "url": "https://support.apple.com/en-us/127036",
+      "source": "Apple Support",
+      "tags": [],
+      "is_core": false,
+      "origin": "backfill"
+    },
+    {
       "id": "82ef9236bc",
       "section_id": "02",
       "section": "02 今日泰国锁机",
@@ -11433,20 +11447,6 @@
       "summary": "M-KOPA CEO Jesse Moore 向 Semafor 披露 2027 年目标出货 500 万台融资手机，手机业务同比增长约 50%，肯尼亚自有工厂月产 15 万台，核心仍依赖远程锁机软件管控拖欠。",
       "url": "https://urgent.news/2026/11/27/african-fintech-company-m-kopa-aims-to-boost-smartphone-sales",
       "source": "urgent.news",
-      "tags": [],
-      "is_core": false,
-      "origin": "backfill"
-    },
-    {
-      "id": "2bb64d51fb",
-      "section_id": "07",
-      "section": "07 产业事件",
-      "date": "2026-12-07",
-      "time_raw": "12-07",
-      "title": "Buy a new iPhone with Managed Financing",
-      "summary": "苹果官方支持文档披露 Managed Financing 设备融资锁机机制：南非参与经销商与合作放贷方为分期购 iPhone 15 及以上机型提供融资，逾期付款将进入 Restricted Mode，仅保留电话、信息、设置等基础应用；合约期内擦除设备后，必须输入放贷方提供的一次性 6 位码才能重新激活。与 Samsung Finance+/Knox Guard、M-KOPA、PayJoy 同属设备分期锁机赛道的 tier1 一手信号。",
-      "url": "https://support.apple.com/en-us/127036",
-      "source": "Apple Support",
       "tags": [],
       "is_core": false,
       "origin": "backfill"
