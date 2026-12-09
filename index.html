@@ -350,6 +350,8 @@
   let viewMode = 'all';  // 'today' | 'all'
   let dateFilter = '';
   let showBackground = false;  // 是否显示周报引用的窗口外背景资料
+  const PAGE_SIZE = 10;        // 每栏每页条目数
+  const pageState = {};        // sid -> 当前页码(随筛选重置)
 
   function esc(s){
     return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -419,25 +421,72 @@
     });
   }
 
-  // ============== 视图切换 / 日期筛选 ==============
+  // ============== 视图切换 / 日期筛选 / 分页 ==============
+  function pagerHTML(page, maxPage){
+    const el = n => n === page ? `<span class="cur">${n}</span>` : `<a data-pg="${n}">${n}</a>`;
+    const nums = [];
+    if(maxPage <= 7){
+      for(let i = 1; i <= maxPage; i++) nums.push(el(i));
+    } else {
+      nums.push(el(1));
+      const from = Math.max(2, page - 1), to = Math.min(maxPage - 1, page + 1);
+      if(from > 2) nums.push('<span class="dots">…</span>');
+      for(let i = from; i <= to; i++) nums.push(el(i));
+      if(to < maxPage - 1) nums.push('<span class="dots">…</span>');
+      nums.push(el(maxPage));
+    }
+    const nav = (dir, label) => {
+      const disabled = (dir === 'prev' && page <= 1) || (dir === 'next' && page >= maxPage);
+      return `<a class="nav${disabled ? ' disabled' : ''}" data-pg="${dir}">${label}</a>`;
+    };
+    return nav('prev', '‹ 上一页') + nums.join('') + nav('next', '下一页 ›');
+  }
+
   function applyFilter(){
     let todayCount = 0;
     document.querySelectorAll('section.mod[data-mod]').forEach(section => {
-      const rows = section.querySelectorAll('.rows > .row');
-      let visible = 0;
-      rows.forEach(row => {
+      const sid = section.dataset.mod;
+      const paged = [];  // 参与分页的行(占位行不参与,过筛时常显)
+      let placeholderShown = false;
+      section.querySelectorAll('.rows > .row').forEach(row => {
         const d = row.dataset.date || '';
         row.classList.remove('today', 'hidden');
         if(d === TODAY) row.classList.add('today');
         let show = true;
         if(dateFilter) show = (d === dateFilter);
         else if(viewMode === 'today') show = (d === TODAY);
-        if(!show) row.classList.add('hidden');
-        else { visible++; if(d === TODAY) todayCount++; }
+        if(show && d === TODAY) todayCount++;
+        if(row.classList.contains('placeholder')){
+          if(!show) row.classList.add('hidden');
+          else placeholderShown = true;
+          return;
+        }
+        if(show) paged.push(row);
+        else row.classList.add('hidden');
       });
 
-      let empty = section.querySelector('.mod-empty');
-      if(visible === 0){
+      const total = paged.length;
+      const maxPage = Math.max(1, Math.ceil(total / PAGE_SIZE));
+      const page = Math.min(Math.max(1, pageState[sid] || 1), maxPage);
+      pageState[sid] = page;
+      const start = (page - 1) * PAGE_SIZE;
+      paged.forEach((row, i) => {
+        if(i < start || i >= start + PAGE_SIZE) row.classList.add('hidden');
+      });
+
+      const foot = section.querySelector('.mod-foot');
+      let pager = foot.querySelector('.pager');
+      if(!pager){
+        pager = document.createElement('div');
+        pager.className = 'pager';
+        pager.dataset.sid = sid;
+        foot.appendChild(pager);
+      }
+      pager.innerHTML = pagerHTML(page, maxPage);
+
+      const visible = placeholderShown ? 1 : 0;
+      const empty = section.querySelector('.mod-empty');
+      if(visible + Math.min(PAGE_SIZE, total - start) === 0){
         if(!empty){
           empty = document.createElement('div');
           empty.className = 'mod-empty';
@@ -449,6 +498,10 @@
     });
     const c = document.getElementById('meta-today-count');
     if(c) c.textContent = String(todayCount);
+  }
+
+  function resetPages(){
+    Object.keys(pageState).forEach(k => { pageState[k] = 1; });
   }
 
   // ============== KPI 与报头 ==============
@@ -522,6 +575,18 @@
   document.addEventListener('keydown', e => { if(e.key === 'Escape') closeDrawer(); });
 
   document.body.addEventListener('click', e => {
+    const pg = e.target.closest('.pager [data-pg]');
+    if(pg){
+      if(pg.classList.contains('disabled') || pg.classList.contains('cur')) return;
+      const sid = pg.closest('.pager').dataset.sid;
+      const v = pg.dataset.pg;
+      const cur = pageState[sid] || 1;
+      pageState[sid] = v === 'prev' ? cur - 1 : v === 'next' ? cur + 1 : parseInt(v, 10);
+      applyFilter();
+      const sec = document.getElementById('mod-' + sid);
+      if(sec) sec.querySelector('.sec-head').scrollIntoView({ block: 'start' });
+      return;
+    }
     const origBtn = e.target.closest('[data-act="orig"]');
     if(origBtn){
       const row = origBtn.closest('.row');
@@ -543,16 +608,19 @@
       viewMode = tab.dataset.view;
       dateFilter = '';
       document.getElementById('dateFilter').value = '';
+      resetPages();
       applyFilter();
     });
   });
   document.getElementById('dateFilter').addEventListener('change', e => {
     dateFilter = e.target.value || '';
+    resetPages();
     applyFilter();
   });
   document.getElementById('dateReset').addEventListener('click', () => {
     dateFilter = '';
     document.getElementById('dateFilter').value = '';
+    resetPages();
     applyFilter();
   });
   const bgToggle = document.getElementById('bgToggle');
@@ -560,6 +628,7 @@
     bgToggle.addEventListener('change', () => {
       showBackground = bgToggle.checked;
       renderSections();
+      resetPages();
       applyFilter();
     });
   }
