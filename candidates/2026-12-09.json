@@ -1,60 +1,12 @@
 {
   "date": "2026-12-09",
-  "input": 1,
+  "input": 0,
   "dropped_duplicate": 0,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
   "downgraded_no_numbers": 0,
-  "accepted": 1,
-  "accepted_hit_in": {
-    "body": 1
-  },
-  "by_section": {
-    "06": 1
-  },
-  "items": [
-    {
-      "id": "2465530d40",
-      "section_id": "06",
-      "date": "2026-12-09",
-      "time_raw": "12-09",
-      "title": "Кредиторы смогут ограничивать функции iPhone при пропуске платежа",
-      "summary": "<p>В программе Managed Financing участвуют iPhone 15 и более поздние модели. После погашения долга со смартфона удалят средства, позволяющие включить ограниченный режим.</p><p>Apple запустила в&nbsp;ЮАР программу Managed Financing, которая позволяет купить новый iPhone с&nbsp;оплатой по частям. Если покупатель пропустит платеж, кредитор может ограничить доступ к&nbsp;некоторым приложениям и&nbsp;функциям смартфона. Как <a href=\"https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/\">сообщает</a> 9to5Mac, в&nbsp;ближайшие месяцы ожидается запуск программы и&nbsp;на других рынках.</p><p>Программа распространяется на новые iPhone 15 и&nbsp;более поздние модели. Финансирование оформляют у&nbsp;продавцов, которые участвуют в&nbsp;программе и&nbsp;сотрудничают с&nbsp;одобренными кредиторами. Если кредитор одобрит заявку, продавец подключит смартфон к&nbsp;Managed Financing еще до того, как покупатель начнет его настраивать. Устройство останется в&nbsp;программе на весь срок договора.</p><p>Для ограничения доступа предусмотрен программный режим Restricted Mode. Даже если кредитор его включит, на iPhone по-прежнему будут доступны &laquo;Телефон&raquo;, &laquo;Сообщения&raquo;, &laquo;Настройки&raquo;, App Store, приложение &laquo;Поддержка Apple&raquo;, &laquo;Часы&raquo;, &laquo;Здоровье&raquo;, &laquo;Дом&raquo;, &laquo;Лупа&raquo;, &laquo;Пароли&raquo; и&nbsp;Wallet.</p><p>После того как покупатель выполнит обязательства по договору, со смартфона удалят программные средства, которые позволяют включить Restricted Mode.</p><p>Еще один вариант приобретения техники с&nbsp;ежемесячными платежами&nbsp;&mdash; <a href=\"https://hi-tech.mail.ru/news/151705-apple-zapustit-podpisku-na-iphone/\">программа Apple Upgrade</a>, о&nbsp;подготовке которой сообщал Hi-Tech Mail со ссылкой на Bloomberg: для iPhone предусматривался договор на 24 месяца с&nbsp;возможностью выкупа или замены устройства.</p>",
-      "url": "https://hi-tech.mail.ru/news/162867-apple-ogranichit-funktsii-iphone-pri-propuske-platezha-v-yuar/",
-      "source": "Hi-Tech Mail.ru",
-      "source_tier": null,
-      "region": "ru",
-      "lang": "ru",
-      "brand_hits": {
-        "apple": [
-          "Apple",
-          "iPhone",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone"
-        ]
-      },
-      "relevance_hit_in": {
-        "hit_in": [
-          "body"
-        ],
-        "title_hits": [],
-        "body_hits": [
-          "managed financing",
-          "restricted mode"
-        ],
-        "comment_hits": []
-      },
-      "has_numbers": true,
-      "origin": "fetcher"
-    }
-  ]
+  "accepted": 0,
+  "accepted_hit_in": {},
+  "by_section": {},
+  "items": []
 }
