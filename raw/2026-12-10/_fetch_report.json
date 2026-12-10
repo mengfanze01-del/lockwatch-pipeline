@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-10",
+  "ok": 20,
+  "total": 33,
+  "items": 540,
+  "report": [
+    {
+      "source_id": "xiaomi-global-blog",
+      "ok": false,
+      "items": 0,
+      "err": "http: <urlopen error [Errno -2] Name or service not known>",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "samsung-newsroom-global",
+      "ok": true,
+      "items": 50,
+      "err": null,
+      "elapsed_ms": 286
+    },
+    {
+      "source_id": "gsmarena-news",
+      "ok": true,
+      "items": 20,
+      "err": null,
+      "elapsed_ms": 1128
+    },
+    {
+      "source_id": "androidauthority",
+      "ok": true,
+      "items": 80,
+      "err": null,
+      "elapsed_ms": 94
+    },
+    {
+      "source_id": "androidpolice",
+      "ok": true,
+      "items": 10,
+      "err": null,
+      "elapsed_ms": 334
+    },
+    {
+      "source_id": "9to5google",
+      "ok": true,
+      "items": 80,
+      "err": null,
+      "elapsed_ms": 250
+    },
+    {
+      "source_id": "xda-developers",
+      "ok": true,
+      "items": 10,
+      "err": null,
+      "elapsed_ms": 346
+    },
+    {
+      "source_id": "theverge-mobile",
+      "ok": true,
+      "items": 10,
+      "err": null,
+      "elapsed_ms": 79
+    },
+    {
+      "source_id": "engadget-mobile",
+      "ok": true,
+      "items": 20,
+      "err": null,
+      "elapsed_ms": 95
+    },
+    {
+      "source_id": "techcrunch-mobile",
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 404: Not Found",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "91mobiles",
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 404: Not Found",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "gadgets360",
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 403: Forbidden",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "mysmartprice",
+      "ok": true,
+      "items": 0,
+      "err": null,
+      "elapsed_ms": 84
+    },
+    {
+      "source_id": "beartai",
+      "ok": true,
+      "items": 20,
+      "err": null,
+      "elapsed_ms": 3069
+    },
+    {
+      "source_id": "gizmochina",
+      "ok": true,
+      "items": 40,
+      "err": null,
+      "elapsed_ms": 115
+    },
+    {
+      "source_id": "hitech-mail-ru",
+      "ok": true,
+      "items": 50,
+      "err": null,
+      "elapsed_ms": 1483
+    },
+    {
+      "source_id": "4pda",
+      "ok": true,
+      "items": 30,
+      "err": null,
+      "elapsed_ms": 53
+    },
+    {
+      "source_id": "trashbox",
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 404: Not Found",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "xataka-movil",
+      "ok": true,
+      "items": 30,
+      "err": null,
+      "elapsed_ms": 382
+    },
+    {
+      "source_id": "andro4all",
+      "ok": true,
+      "items": 15,
+      "err": null,
+      "elapsed_ms": 684
+    },
+    {
+      "source_id": "gizmodo-es",
+      "ok": true,
+      "items": 20,
+      "err": null,
+      "elapsed_ms": 278
+    },
+    {
+      "source_id": "aitnews",
+      "ok": true,
+      "items": 10,
+      "err": null,
+      "elapsed_ms": 525
+    },
+    {
+      "source_id": "reddit-android",
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 404: Not Found",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "reddit-xiaomi",
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 429: Too Many Requests",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "reddit-samsung",
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 429: Too Many Requests",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "reddit-oppo",
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 429: Too Many Requests",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "reddit-vivo",
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 429: Too Many Requests",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "reddit-honor",
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 429: Too Many Requests",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "reddit-tecno",
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 429: Too Many Requests",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "mkbhd-channel",
+      "ok": true,
+      "items": 15,
+      "err": null,
+      "elapsed_ms": 223
+    },
+    {
+      "source_id": "mrwhosetheboss",
+      "ok": true,
+      "items": 15,
+      "err": null,
+      "elapsed_ms": 55
+    },
+    {
+      "source_id": "geekyranjit",
+      "ok": true,
+      "items": 15,
+      "err": null,
+      "elapsed_ms": 165
+    },
+    {
+      "source_id": "technical-guruji",
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 404: Not Found",
+      "elapsed_ms": null
+    }
+  ]
+}
