@@ -1,19 +1,57 @@
 {
   "date": "2026-12-11",
-  "input": 1,
+  "input": 2,
   "dropped_duplicate": 0,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
-  "downgraded_no_numbers": 0,
-  "accepted": 1,
+  "downgraded_no_numbers": 1,
+  "accepted": 2,
   "accepted_hit_in": {
-    "title": 1,
-    "body": 1
+    "title": 2,
+    "body": 2
   },
   "by_section": {
-    "06": 1
+    "06": 2
   },
   "items": [
+    {
+      "id": "bb8dc517c2",
+      "section_id": "06",
+      "date": "2026-12-11",
+      "time_raw": "12-11",
+      "title": "Apple's Managed Financing will let lenders restrict your phone if you miss payments",
+      "summary": "\"Managed Financing\" is only available from participating resellers in South Africa for now.",
+      "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
+      "source": "Engadget Mobile",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "Apple",
+          "Apple",
+          "Apple",
+          "Apple",
+          "Apple",
+          "Apple"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "managed financing"
+        ],
+        "body_hits": [
+          "managed financing"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
     {
       "id": "10b17f307b",
       "section_id": "06",
