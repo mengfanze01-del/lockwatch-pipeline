@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-11",
+  "input": 1,
+  "dropped_duplicate": 0,
+  "dropped_exclusion": 0,
+  "dropped_irrelevant": 0,
+  "downgraded_no_numbers": 0,
+  "accepted": 1,
+  "accepted_hit_in": {
+    "title": 1,
+    "body": 1
+  },
+  "by_section": {
+    "06": 1
+  },
+  "items": [
+    {
+      "id": "10b17f307b",
+      "section_id": "06",
+      "date": "2026-12-11",
+      "time_raw": "12-11",
+      "title": "Apple’s new iPhone feature can block most apps if you miss an installment payment",
+      "summary": "<img width=\"300\" height=\"169\" src=\"https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-300x169.jpg?x77172\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"iPhone home screen showing app not allowed alerts due to restricted access from financing.\" loading=\"lazy\" style=\"display: block; margin: auto; margin-bottom: 5px;max-width: 100%;\" link_thumbnail=\"\" srcset=\"https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-300x169.jpg 300w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1024x576.jpg 1024w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-768x432.jpg 768w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1536x864.jpg 1536w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-696x392.jpg 696w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1068x601.jpg 1068w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-747x420.jpg 747w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment.jpg 1920w\" sizes=\"(max-width: 300px) 100vw, 300px\" /><p>According to an Apple support document, the Managed Financing feature is available on iPhone 15 and later models running iOS 27.2 or newer.</p>\n<p>The post <a rel=\"nofollow\" href=\"https://www.gizmochina.com/2026/12/10/apples-new-iphone-feature-can-block-most-apps-if-you-miss-an-installment-payment/\">Apple&#8217;s new iPhone feature can block most apps if you miss an installment payment</a> appeared first on <a rel=\"nofollow\" href=\"https://www.gizmochina.com\">Gizmochina</a>.</p>",
+      "url": "https://www.gizmochina.com/2026/12/10/apples-new-iphone-feature-can-block-most-apps-if-you-miss-an-installment-payment/",
+      "source": "Gizmochina",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "Apple",
+          "iPhone",
+          "iOS",
+          "iPhone",
+          "iOS",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "iOS"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "installment payment"
+        ],
+        "body_hits": [
+          "managed financing",
+          "installment payment"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    }
+  ]
+}

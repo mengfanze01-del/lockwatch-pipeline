@@ -8,6 +8,7 @@ MVP 用 stdlib xml.etree 解析 RSS/Atom，不依赖 feedparser，轻量快。
 """
 import datetime as dt
 import hashlib
+import http.client
 import json
 import re
 import ssl
@@ -108,7 +109,8 @@ def fetch_one(src):
     t0 = time.time()
     try:
         body = http_get(url)
-    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, ssl.SSLError) as e:
+    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, ssl.SSLError,
+            http.client.HTTPException, ConnectionError) as e:
         return {"source_id": sid, "ok": False, "err": f"http: {e}", "items": []}
     try:
         items = parse_feed(body)
