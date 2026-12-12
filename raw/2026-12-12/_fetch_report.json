@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
-  "ok": 19,
+  "ok": 17,
   "total": 33,
-  "items": 520,
+  "items": 495,
   "report": [
     {
       "source_id": "xiaomi-global-blog",
@@ -16,56 +16,56 @@
       "ok": true,
       "items": 50,
       "err": null,
-      "elapsed_ms": 285
+      "elapsed_ms": 252
     },
     {
       "source_id": "gsmarena-news",
       "ok": true,
       "items": 20,
       "err": null,
-      "elapsed_ms": 724
+      "elapsed_ms": 1172
     },
     {
       "source_id": "androidauthority",
       "ok": true,
       "items": 80,
       "err": null,
-      "elapsed_ms": 106
+      "elapsed_ms": 94
     },
     {
       "source_id": "androidpolice",
       "ok": true,
       "items": 10,
       "err": null,
-      "elapsed_ms": 142
+      "elapsed_ms": 370
     },
     {
       "source_id": "9to5google",
       "ok": true,
       "items": 80,
       "err": null,
-      "elapsed_ms": 55
+      "elapsed_ms": 240
     },
     {
       "source_id": "xda-developers",
       "ok": true,
       "items": 10,
       "err": null,
-      "elapsed_ms": 172
+      "elapsed_ms": 352
     },
     {
       "source_id": "theverge-mobile",
       "ok": true,
       "items": 10,
       "err": null,
-      "elapsed_ms": 103
+      "elapsed_ms": 146
     },
     {
       "source_id": "engadget-mobile",
       "ok": true,
       "items": 20,
       "err": null,
-      "elapsed_ms": 56
+      "elapsed_ms": 107
     },
     {
       "source_id": "techcrunch-mobile",
@@ -93,14 +93,14 @@
       "ok": true,
       "items": 0,
       "err": null,
-      "elapsed_ms": 71
+      "elapsed_ms": 99
     },
     {
       "source_id": "beartai",
       "ok": true,
       "items": 20,
       "err": null,
-      "elapsed_ms": 2808
+      "elapsed_ms": 1970
     },
     {
       "source_id": "gizmochina",
@@ -114,14 +114,14 @@
       "ok": true,
       "items": 50,
       "err": null,
-      "elapsed_ms": 1457
+      "elapsed_ms": 1978
     },
     {
       "source_id": "4pda",
       "ok": true,
       "items": 30,
       "err": null,
-      "elapsed_ms": 93
+      "elapsed_ms": 66
     },
     {
       "source_id": "trashbox",
@@ -135,28 +135,28 @@
       "ok": true,
       "items": 30,
       "err": null,
-      "elapsed_ms": 867
+      "elapsed_ms": 1851
     },
     {
       "source_id": "andro4all",
       "ok": true,
       "items": 15,
       "err": null,
-      "elapsed_ms": 370
+      "elapsed_ms": 526
     },
     {
       "source_id": "gizmodo-es",
-      "ok": false,
-      "items": 0,
-      "err": "http: HTTP Error 403: Forbidden",
-      "elapsed_ms": null
+      "ok": true,
+      "items": 20,
+      "err": null,
+      "elapsed_ms": 427
     },
     {
       "source_id": "aitnews",
       "ok": true,
       "items": 10,
       "err": null,
-      "elapsed_ms": 886
+      "elapsed_ms": 595
     },
     {
       "source_id": "reddit-android",
@@ -209,30 +209,30 @@
     },
     {
       "source_id": "mkbhd-channel",
-      "ok": true,
-      "items": 15,
-      "err": null,
-      "elapsed_ms": 165
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 503: Service Unavailable",
+      "elapsed_ms": null
     },
     {
       "source_id": "mrwhosetheboss",
-      "ok": true,
-      "items": 15,
-      "err": null,
-      "elapsed_ms": 193
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 503: Service Unavailable",
+      "elapsed_ms": null
     },
     {
       "source_id": "geekyranjit",
-      "ok": true,
-      "items": 15,
-      "err": null,
-      "elapsed_ms": 192
+      "ok": false,
+      "items": 0,
+      "err": "http: HTTP Error 503: Service Unavailable",
+      "elapsed_ms": null
     },
     {
       "source_id": "technical-guruji",
       "ok": false,
       "items": 0,
-      "err": "http: HTTP Error 404: Not Found",
+      "err": "http: HTTP Error 503: Service Unavailable",
       "elapsed_ms": null
     }
   ]
