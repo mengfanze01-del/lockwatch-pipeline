@@ -1,20 +1,66 @@
 {
   "date": "2026-11-30",
-  "count": 1,
+  "count": 2,
   "items": [
     {
-      "id": "8d26a3029b",
+      "id": "406388c084",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-11-30",
+      "time_raw": "11-30",
+      "title": "马来西亚 | Consumer Credit Commission牌照制 | 申请截止11月30日 | 从\"无监管\"走向\"强制授权\"",
+      "summary": "Consumer Credit Commission牌照制 | 申请截止11月30日 | 从\"无监管\"走向\"强制授权\"",
+      "url": "",
+      "source": "—",
+      "tags": [],
+      "is_core": false,
+      "origin": "legacy_mock"
+    },
+    {
+      "id": "5267b9edda",
       "section_id": "05",
       "section": "05 区域市场",
       "date": "2026-11-30",
       "time_raw": "11-30",
-      "title": "Africa Smartphone Shipments Q3 2026: Costs Reshape Upgrades",
-      "summary": "TechAfricaNews 指出内存涨价将非洲均价推至十年高位，依赖分期锁机的 M-KOPA、Mogo、Sun King、PayJoy 在低价机萎缩背景下将承受更高违约敞口。",
-      "url": "https://techafricanews.com/2026/11/30/higher-memory-and-component-costs-are-reshaping-how-africans-upgrade-their-phones/",
-      "source": "TechAfricaNews",
+      "title": "Smartphone shipments plunge across Africa as manufacturers struggle with rising costs",
+      "summary": "TechTrends KE 解读 Omdia 报告：非洲均价升至十年新高 222 美元，肯尼亚出货量跌 35%，分期与 PAYGO 模式（M-KOPA、Vodacom、vivo-Credit Direct）成为厂商下沉主要渠道。",
+      "url": "https://techtrendske.co.ke/2026/11/25/african-smartphone-shipments-decline-q3-2026/",
+      "source": "TechTrends KE",
       "tags": [],
       "is_core": false,
-      "origin": "backfill"
+      "origin": "backfill",
+      "first_seen": "2026-11-24",
+      "also_reported": [
+        {
+          "id": "60d3e58bdb",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-11-24",
+          "time_raw": "11-24",
+          "title": "Africa's Smartphone Shipments Plunge 40% as Rising Prices Hit Demand (Omdia)",
+          "summary": "Omdia 数据：非洲 Q3 2026 智能手机出货量同比骤降 40% 至 1370 万台，尼日利亚暴跌 47%；低端机萎缩推动 M-KOPA、vivo/Credit Direct、Vodacom 等分期融资模式加速渗透。",
+          "url": "https://www.ecofinagency.com/news/2411-61117-africa-s-smartphone-shipments-plunge-40-as-rising-prices-hit-demand-omdia",
+          "source": "Ecofin Agency",
+          "tags": [],
+          "is_core": false,
+          "origin": "backfill"
+        },
+        {
+          "id": "8d26a3029b",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-11-30",
+          "time_raw": "11-30",
+          "title": "Africa Smartphone Shipments Q3 2026: Costs Reshape Upgrades",
+          "summary": "TechAfricaNews 指出内存涨价将非洲均价推至十年高位，依赖分期锁机的 M-KOPA、Mogo、Sun King、PayJoy 在低价机萎缩背景下将承受更高违约敞口。",
+          "url": "https://techafricanews.com/2026/11/30/higher-memory-and-component-costs-are-reshaping-how-africans-upgrade-their-phones/",
+          "source": "TechAfricaNews",
+          "tags": [],
+          "is_core": false,
+          "origin": "backfill"
+        }
+      ],
+      "report_count": 3
     }
   ]
 }

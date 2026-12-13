@@ -71,11 +71,12 @@ def section_from(it):
     # 04 监管与合规
     if any(w in text for w in ["regulator", "fcc", "监管", "合规", "ban", "sanction", "fine", "lawsuit", "antitrust"]):
         return "04"
-    # 06 技术与产品
-    if sec_hits or any(w in text for w in ["tee", "trustzone", "knox", "bootloader", "unlock", "root", "exploit", "cve"]):
+    # 06 技术与产品：看锁机制/破解技术本身，不按泛业务词分流
+    # （此前用 security_hits 一刀切，导致只要命中 managed financing 之类业务词就全部塞进 06）
+    if re.search(r"\btee\b|trustzone|knox|bootloader|\bfrp\b|exploit|\bcve\b|bypass|unlock|root\b|刷机|破解|安全芯片|tee 级", text):
         return "06"
-    # 09 电动车
-    if any(w in text for w in ["e-bike", "ev", "electric motorcycle", "motor lock", "moto", "scooter"]):
+    # 09 电动车锁机：必须词边界，此前 "ev" 会命中 device、"moto" 会命中 Motorola
+    if re.search(r"e-bike|electric (motorcycle|vehicle|scooter|bike)|\bev\b|motor lock|scooter|电动车|电动摩托|两轮车", text):
         return "09"
     # 05 区域市场
     if region in ("in", "id", "ph", "vn", "mea", "latam", "ru", "eu"):

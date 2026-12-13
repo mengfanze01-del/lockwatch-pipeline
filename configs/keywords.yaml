@@ -305,7 +305,8 @@ business_relevance:
       - mogo
       - payjoy
       - trustonic
-      - watu
+      - "watu credit"
+      - "watu africa"
     zh:
       - 锁机
       - 远程锁机

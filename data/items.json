@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T06:34:41+00:00",
-  "count": 808,
+  "generated_at": "2026-12-13T08:48:29+00:00",
+  "count": 791,
   "items": [
     {
       "id": "d538d54538",
@@ -225,25 +225,6 @@
       ],
       "is_core": true,
       "origin": "legacy_mock"
-    },
-    {
-      "id": "414747f06e",
-      "section_id": "01",
-      "section": "01 今日信息流",
-      "date": "2026-12-09",
-      "time_raw": "12-08",
-      "title": "Apple Managed Financing 南非上线：逾期付款贷款方可限制 iPhone 应用，核心应用保留",
-      "summary": "Apple 12月7-8日在南非等市场推出 Managed Financing 分期购机模式（iPhone 15 及更新机型），购机时经销商将设备注册进 Managed Financing；逾期还款后贷款方可将设备置入 Restricted Mode 限制部分应用与功能，Phone、Messages、Settings、Wallet 等约 11 个核心应用保留，还清贷款后移除限制。媒体将其与 Android 侧 Samsung Knox Guard / Google DMAPI 对比，视为 iOS 生态首次官方支持分期锁机，后续将扩展至更多市场。",
-      "url": "https://cybernews.com/tech/apple-iphone-financing-option-locked-apps/",
-      "source": "Cybernews",
-      "tags": [
-        "Apple",
-        "Managed Financing",
-        "南非"
-      ],
-      "is_core": true,
-      "origin": "llm",
-      "has_numbers": true
     },
     {
       "id": "1c8878be26",
@@ -3785,93 +3766,1024 @@
       "has_numbers": true
     },
     {
-      "id": "2bb64d51fb",
+      "id": "10b17f307b",
       "section_id": "01",
       "section": "01 今日信息流",
-      "date": "2026-12-07",
-      "time_raw": "12-07",
-      "title": "Buy a new iPhone with Managed Financing",
-      "summary": "苹果官方支持文档披露 Managed Financing 设备融资锁机机制：南非参与经销商与合作放贷方为分期购 iPhone 15 及以上机型提供融资，逾期付款将进入 Restricted Mode，仅保留电话、信息、设置等基础应用；合约期内擦除设备后，必须输入放贷方提供的一次性 6 位码才能重新激活。与 Samsung Finance+/Knox Guard、M-KOPA、PayJoy 同属设备分期锁机赛道的 tier1 一手信号。",
-      "url": "https://support.apple.com/en-us/127036",
-      "source": "Apple Support",
-      "tags": [],
+      "date": "2026-12-13",
+      "time_raw": "12-13",
+      "title": "Apple’s new iPhone feature can block most apps if you miss an installment payment",
+      "summary": "<img width=\"300\" height=\"169\" src=\"https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-300x169.jpg?x77172\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"iPhone home screen showing app not allowed alerts due to restricted access from financing.\" loading=\"lazy\" style=\"display: block; margin: auto; margin-bottom: 5px;max-width: 100%;\" link_thumbnail=\"\" srcset=\"https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-300x169.jpg 300w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1024x576.jpg 1024w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-768x432.jpg 768w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1536x864.jpg 1536w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-696x392.jpg 696w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1068x601.jpg 1068w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-747x420.jpg 747w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment.jpg 1920w\" sizes=\"(max-width: 300px) 100vw, 300px\" /><p>According to an Apple support document, the Managed Financing feature is available on iPhone 15 and later models running iOS 27.2 or newer.</p>\n<p>The post <a rel=\"nofollow\" href=\"https://www.gizmochina.com/2026/12/10/apples-new-iphone-feature-can-block-most-apps-if-you-miss-an-installment-payment/\">Apple&#8217;s new iPhone feature can block most apps if you miss an installment payment</a> appeared first on <a rel=\"nofollow\" href=\"https://www.gizmochina.com\">Gizmochina</a>.</p>",
+      "url": "https://www.gizmochina.com/2026/12/10/apples-new-iphone-feature-can-block-most-apps-if-you-miss-an-installment-payment/",
+      "source": "Gizmochina",
+      "tags": [
+        "global"
+      ],
       "is_core": false,
-      "origin": "backfill"
+      "origin": "fetcher",
+      "has_numbers": true,
+      "first_seen": "2026-12-07",
+      "also_reported": [
+        {
+          "id": "2465530d40",
+          "section_id": "06",
+          "section": "06 技术与产品",
+          "date": "2026-12-09",
+          "time_raw": "12-09",
+          "title": "Кредиторы смогут ограничивать функции iPhone при пропуске платежа",
+          "summary": "<p>В программе Managed Financing участвуют iPhone 15 и более поздние модели. После погашения долга со смартфона удалят средства, позволяющие включить ограниченный режим.</p><p>Apple запустила в&nbsp;ЮАР программу Managed Financing, которая позволяет купить новый iPhone с&nbsp;оплатой по частям. Если покупатель пропустит платеж, кредитор может ограничить доступ к&nbsp;некоторым приложениям и&nbsp;функциям смартфона. Как <a href=\"https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/\">сообщает</a> 9to5Mac, в&nbsp;ближайшие месяцы ожидается запуск программы и&nbsp;на других рынках.</p><p>Программа распространяется на новые iPhone 15 и&nbsp;более поздние модели. Финансирование оформляют у&nbsp;продавцов, которые участвуют в&nbsp;программе и&nbsp;сотрудничают с&nbsp;одобренными кредиторами. Если кредитор одобрит заявку, продавец подключит смартфон к&nbsp;Managed Financing еще до того, как покупатель начнет его настраивать. Устройство останется в&nbsp;программе на весь срок договора.</p><p>Для ограничения доступа предусмотрен программный режим Restricted Mode. Даже если кредитор его включит, на iPhone по-прежнему будут доступны &laquo;Телефон&raquo;, &laquo;Сообщения&raquo;, &laquo;Настройки&raquo;, App Store, приложение &laquo;Поддержка Apple&raquo;, &laquo;Часы&raquo;, &laquo;Здоровье&raquo;, &laquo;Дом&raquo;, &laquo;Лупа&raquo;, &laquo;Пароли&raquo; и&nbsp;Wallet.</p><p>После того как покупатель выполнит обязательства по договору, со смартфона удалят программные средства, которые позволяют включить Restricted Mode.</p><p>Еще один вариант приобретения техники с&nbsp;ежемесячными платежами&nbsp;&mdash; <a href=\"https://hi-tech.mail.ru/news/151705-apple-zapustit-podpisku-na-iphone/\">программа Apple Upgrade</a>, о&nbsp;подготовке которой сообщал Hi-Tech Mail со ссылкой на Bloomberg: для iPhone предусматривался договор на 24 месяца с&nbsp;возможностью выкупа или замены устройства.</p>",
+          "url": "https://hi-tech.mail.ru/news/162867-apple-ogranichit-funktsii-iphone-pri-propuske-platezha-v-yuar/",
+          "source": "Hi-Tech Mail.ru",
+          "tags": [
+            "ru"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": true
+        },
+        {
+          "id": "414747f06e",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-09",
+          "time_raw": "12-08",
+          "title": "Apple Managed Financing 南非上线：逾期付款贷款方可限制 iPhone 应用，核心应用保留",
+          "summary": "Apple 12月7-8日在南非等市场推出 Managed Financing 分期购机模式（iPhone 15 及更新机型），购机时经销商将设备注册进 Managed Financing；逾期还款后贷款方可将设备置入 Restricted Mode 限制部分应用与功能，Phone、Messages、Settings、Wallet 等约 11 个核心应用保留，还清贷款后移除限制。媒体将其与 Android 侧 Samsung Knox Guard / Google DMAPI 对比，视为 iOS 生态首次官方支持分期锁机，后续将扩展至更多市场。",
+          "url": "https://cybernews.com/tech/apple-iphone-financing-option-locked-apps/",
+          "source": "Cybernews",
+          "tags": [
+            "Apple",
+            "Managed Financing",
+            "南非"
+          ],
+          "is_core": true,
+          "origin": "llm",
+          "has_numbers": true
+        },
+        {
+          "id": "2bb64d51fb",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-07",
+          "time_raw": "12-07",
+          "title": "Buy a new iPhone with Managed Financing",
+          "summary": "苹果官方支持文档披露 Managed Financing 设备融资锁机机制：南非参与经销商与合作放贷方为分期购 iPhone 15 及以上机型提供融资，逾期付款将进入 Restricted Mode，仅保留电话、信息、设置等基础应用；合约期内擦除设备后，必须输入放贷方提供的一次性 6 位码才能重新激活。与 Samsung Finance+/Knox Guard、M-KOPA、PayJoy 同属设备分期锁机赛道的 tier1 一手信号。",
+          "url": "https://support.apple.com/en-us/127036",
+          "source": "Apple Support",
+          "tags": [],
+          "is_core": false,
+          "origin": "backfill"
+        },
+        {
+          "id": "18dbf2c48c",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple has announced 'Managed Financing,' a service that allows users to purchase iPhones on installment plans, but defaulting on payments could result in apps being blocked. - GIGAZINE",
+          "summary": "Apple has announced 'Managed Financing,' a service that allows users to purchase iPhones on installment plans, but defaulting on payments could result in apps being blocked. GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82c1ZrQnZHRkx5NVB0ZVlzUkFrLUpCdFdYNlk1ZG16LThpZUJROXFyZ1VVYkQ1MU1KSEoydmphaG5KOG94NjlsMXh2bGdUTG41N01ScEJiSmJ2X1JuLWFhVzFHM2tvd2hqWUc2R0t4N21PQ0xw?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "0bee488c7a",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "iPhone locks apps when installment payments are late: How does the Managed Financing trial in South Africa work? - Vietnam.vn",
+          "summary": "iPhone locks apps when installment payments are late: How does the Managed Financing trial in South Africa work? Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTHVBWWdIUVpDZ3dlVmdiU1hsdmdRRWxBaFBoYkxsQy00cFlKUWY5RGp2S1M3eHFWRW9HSG81WVRQd3ZfbWtpNlQ2WG9vSkU4REtzVHdTVkdMbjBnRThjM1NDQzFicHYyNVVsM3RnRV9YUHZyQkJYOER2NkZHMWFzdTRaN2cyalFHd3VjNEZYSTl2cWhQY1laM2FibUF4dzdBdDFIVVViaFV4U2Vtc240ekw4M0lNdmFRVkFZRHR3?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "4b3f7f4c8f",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "iPhone Users Alert! 'Restricted Mode’ May Lock Apps If Payments Are Delayed. Here’s What Report Says - شبكة تواصل الإخبارية",
+          "summary": "iPhone Users Alert! 'Restricted Mode’ May Lock Apps If Payments Are Delayed. Here’s What Report Says شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45dHVQNE55elI3eEstMTBGeWpnZS10RG5QMGZBN1UxR0ZRazRjMDZ2RDNvS1ltT0thN2RnVVlCQVE2TTV2ZzRfRVJLbDZqVjhIcENB?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "69a9b7560f",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple introduces Managed Financing for iPhone with app access restrictions following missed device payments - KarloBag.eu",
+          "summary": "Apple introduces Managed Financing for iPhone with app access restrictions following missed device payments KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkNkQjVGWnVLY0ZuM3RhVGwwTzMyLVdscnNud21xaVpRQ2htc0lZVlFZQS1JN2o1Uy1ISlFoZWtKZm1rRHJxM2ZzdHI0cU9DS2F2NFJ4TGRiWnZjZjFkQzcwX2V2UmpjYXJXaUpQR1hTek5WSjBxbWRDeFZfaTIwcm5VR3FBWDFVdWdrWDRfNV9zNXo3SV9nMF85dlFUeUNPLS1WbktfVmNHczZZVVJwMi10V1huVGg1Wi1PaXpB?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "996d8a9e47",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple’s new ‘Managed Financing’ locks down your phone if you miss monthly payments — what you need to know - Tom's Guide",
+          "summary": "Apple’s new ‘Managed Financing’ locks down your phone if you miss monthly payments — what you need to know Tom's Guide",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZFUzYm9HQWk0U2FSNzNKcWROUnY5Y2hzQjVuS0tqYk1CRl9KclM4Q0tZV2o1VURfeklyYVFOemlDdVhheThldmlJNE55NUdDTmoyRFF3V2kxUDBPOEI1blZoOFhwM3ZONFFJclp6Y1VTckExVEtsNWkwZ1daZTBIYnZ5dFMyWmttVTNkUVotLW5MTldPRWpkX1FNV0p0UU9xWjBLMWtrbDVMZHNmSFgtRWsxeVlKYVo2Sl91MEU1ZElSd1BrTzM0a0N5NWVzOGNXTllWQS1VY2Fodw?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "3d20b5219b",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Launches Managed Financing for iPhone in South Africa, With Restricted Mode for Missed Payments - Appleosophy",
+          "summary": "Apple Launches Managed Financing for iPhone in South Africa, With Restricted Mode for Missed Payments Appleosophy",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sLVJ5QnhEODFxUHBWSDYtNGswYUhNdU53eWtOZW5tVG1KeGl1WjB1SVFpbWI0b09XUW1yd2x4MVdUSjBiX3k2Q1hzR3JtUQ?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "11ada4d9cc",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-11",
+          "time_raw": "12-11",
+          "title": "苹果推出托管式分期购iPhone机制，逾期未还款手机将受限",
+          "summary": "界面新闻：苹果 Managed Financing 把还款履约与设备系统权限绑定，现阶段仅南非合作经销商落地（iPhone 15 及更新机型）；苹果销售人员回应国内是否推出尚无计划，并提示远程锁机后手机内数字资产访问受影响。",
+          "url": "https://www.jiemian.com/article/15434996.html",
+          "source": "界面新闻",
+          "tags": [],
+          "is_core": false,
+          "origin": "search_backfill",
+          "has_numbers": false
+        },
+        {
+          "id": "3f76650e6f",
+          "section_id": "06",
+          "section": "06 技术与产品",
+          "date": "2026-12-11",
+          "time_raw": "12-11",
+          "title": "Forgot To Pay Your iPhone's Monthly Installment? Apple Can Lock You Out Of Apps",
+          "summary": "BGR 详解 Managed Financing 的锁定逻辑：逾期后贷款方可远程禁用大部分应用（电话/短信等核心功能保留），该计划与 Apple Card 分期、iPhone Upgrade Program 并行、互不替代。",
+          "url": "https://www.bgr.com/2344123/forgot-to-pay-iphone-installment-apple-managed-financing-lock-apps/",
+          "source": "BGR",
+          "tags": [],
+          "is_core": false,
+          "origin": "search_backfill",
+          "has_numbers": false
+        },
+        {
+          "id": "767199840d",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "What is Apple Managed Financing? An iPhone loan that lets lenders block apps, starting in South Africa - Nacionale",
+          "summary": "What is Apple Managed Financing? An iPhone loan that lets lenders block apps, starting in South Africa Nacionale",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQzh4S2JsWXpOWC1IbGhRaE4xNTVRdlViRkdpSzhvblUxckZPTjZJMUk5LXpycWFJLWI2UVdUZGpmNk9iUHhvZWZVa2lkNGM4LUNKcjZjWXAxUEdQZjltTVp4SnRVMW01RUF5MlloZkp5dENtYWExdGR6dUk4eTZxYmpTeWVPTlBBQ3hzSVFGVXRfdFo3dTlRSzlFTWdXQVlQLVlHZzhHZmtpTHpBWkhR?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "2003ef889b",
+          "section_id": "06",
+          "section": "06 技术与产品",
+          "date": "2026-12-09",
+          "time_raw": "12-09",
+          "title": "Apple's iPhone Managed Financing: What a Missed Payment Can Restrict",
+          "summary": "TechRepublic 解读苹果 Managed Financing：分期购机的还款履约与设备权限绑定，逾期后贷款方可将 iPhone 切入受限模式、限制应用与功能；目前仅南非合作经销商落地，苹果暂未公布其他市场时间表。",
+          "url": "https://www.techrepublic.com/article/news-apple-iphone-managed-financing-restricted-mode/",
+          "source": "TechRepublic",
+          "tags": [],
+          "is_core": false,
+          "origin": "search_backfill",
+          "has_numbers": false
+        },
+        {
+          "id": "bb6fe68eae",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple's New iPhone Financing Scheme Lets Lenders Lock You Out of Apps if You Miss a Payment - www.techtimes.co.uk",
+          "summary": "Apple's New iPhone Financing Scheme Lets Lenders Lock You Out of Apps if You Miss a Payment www.techtimes.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRVRfWUYwcVpneVgycGdoanhDQU9ocXVVTk5XZWhhQXNqZ203ZU5uZkVUYjR4Vm9GM2RXSG9wS1prZmE4bW5iYVBYdGNESTA2MHRyRTBISUtMSkhveDlhYy1NbE9BVzJZNDRWN19fQVVaakNPVGNGVWVXUXhrRzg1T0xVU1lZdzFaUnIzTU5zQXJaQQ?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "f7d8cba356",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple rolls out 'managed financing' for iPhones that could disable devices if payments are late - Yahoo Tech",
+          "summary": "Apple rolls out 'managed financing' for iPhones that could disable devices if payments are late Yahoo Tech",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQ2JNVGdRRVhoMEtMRVE1TFhJd0FRZ1RPdWpqY3pQVnVKUV9SbkRVbVFHZnRaS2ZtZmxXX2sxUm9PWW1oRkVyX2FWeFVQMXp6U0lnWlNndHNxOW8wbHpnUGVqWGh0TW1ObTRiWm1aYmVvTTFWN09JTk1qZ2tPbUVpamNuM0ZCelg5VURZaEY1T3VFVkQ5TTBvQmVHZUtyTHpiNGduYm5LUUt2c184cU1lLVZlYnFyeGl5VlZLT0psUC1iNDdxeHh3SlByY1ZPejRLZjNxWW94X0s1UERnVktHU1B3dzlTMGFLWGc0cmNwOGdmZw?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "baf352a707",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "You now can finance the purchase of a new iPhone with Managed Financing in some places - Apple World Today",
+          "summary": "You now can finance the purchase of a new iPhone with Managed Financing in some places Apple World Today",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTUFzS0FnMHVyN0g0Q2E1TmRiUFRJTkFScEVkSFVPUldxZ0lpSFZvcm9TYVVsazgwejA0VVQ0b0NpNHNkaE1CY3VEZWFId1RCb3pGZUc3ZE4xcEJodGMxSlNiUVc1WlhxT3BkUFA5TkU5SnhfdDFWcjd6T0hWTnVIN3dYSDR5NHd4UUQtUUdHT0ZkYlBZMWRzNmJ6aDdWNjQ4ZWRTUmk4Yzd4M1pZOXppT1QzRFNwSDhsZVN2OQ?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "d48de1d6cf",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-11",
+          "time_raw": "12-11",
+          "title": "苹果推出托管式融资iPhone分期机制：逾期不还款手机部分功能将受限",
+          "summary": "凤凰网科技（据 The Verge、MacRumors）：苹果推出 Managed Financing 全新 iPhone 分期购机机制，逾期未还款手机部分功能将受限，与传统分期购机的设备权限控制方式不同。",
+          "url": "https://tech.ifeng.com/c/8yl6xkEhIzI",
+          "source": "凤凰网科技",
+          "tags": [],
+          "is_core": false,
+          "origin": "search_backfill",
+          "has_numbers": false
+        },
+        {
+          "id": "a0f1fe5e3b",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple’s Managed Financing could make iPhones easier to buy, with one big string attached - Digital Trends",
+          "summary": "Apple’s Managed Financing could make iPhones easier to buy, with one big string attached Digital Trends",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWjFGekV6R3N5QWRaeTFwSWN1YUJDUWdoWURqbm9JWU05OEZ2M0dFQWF6NlE1ZUF1SDJEUzQycGxGdDdCT2hOZ09IUEwwZ0daRFJWb1F2cUY2c1pQajBmV2xVWF9TbWJPYUlUd0xPTnk0d25SQVd5VDJGUHVJbFRSdGxRaDlfM3JsVFlaeXlyQnllelZLc2t6NDdISmNIZUpBaGNTNVNHb3lvNEFOUG50Y1J4MlM3WVJmeDNJSWhRN1hUQQ?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "db919da83e",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-11",
+          "time_raw": "12-11",
+          "title": "Apple's new 'managed financing' will disable iPhone apps if you don't pay on time",
+          "summary": "The Verge：通过 Managed Financing 购买的 iPhone 在逾期后可能进入 Restricted Mode，大量应用被禁用；该计划不取代现有分期渠道，南非先上线、拟拓展更多市场。",
+          "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
+          "source": "The Verge",
+          "tags": [],
+          "is_core": false,
+          "origin": "search_backfill",
+          "has_numbers": false
+        },
+        {
+          "id": "8dacfae046",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple launches iPhone financing program that can restrict devices over missed payments - The Apple Post",
+          "summary": "Apple launches iPhone financing program that can restrict devices over missed payments The Apple Post",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUVE1ZjU5TDNFUmNSbHpVRHRGRmZFcGxkTnpFRGFxSFQ4Y0JlMWoyUEV6ejJJSHFORGpDR2pkaFBTbkZzS3FUT3BQcTFGdzhjWXlUX1Q3Mmc3cGRuMTVONmgtVnJUcmhHTGkzYUZZazdzR1VZMUY4NHpPTWllT0F4MEhCSERaN0wtWTNVNmRZZ0FYYkdnWUVpX1hFemJ3TzliU1c4MUVFZlNiemJOVldZbWYxVU9GSTNzSmI1MjBPN2lIdlIwazYtRm1RWkI4d9IB0wFBVV95cUxPQ3ZYSTYzbmJQSEVGYUJzc3lpQ2pfSHZveEs4ckFiLTUwenRHTm5yVllTOVhlNktXaFdzMUhPX0szZ1hhVXh4eDBqY1VxTjdqX2pYUFJGbWFVMVFRS3dPRVdkMXNiVklta2E1NXp0bEdZXzVMR2ZPWHlYYmZEajlYTkhyQ2NCNlFvbl80aGYwNnpVVE5IbnhtN0RmdG9mNF8xWkoxN1M4Y1QzZzFOcXBYbGRROHEtcU9KRFJKMTdOWnY4SDZnMzVucWZrV0ZpMnBUZ0NJ?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "6335b63588",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple показала, как блокирует iPhone за просроченный платеж в рассрочке Managed Financing - Andro-News",
+          "summary": "Apple показала, как блокирует iPhone за просроченный платеж в рассрочке Managed Financing Andro-News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQWQwM3RSZGtvNGEydTBONXdTa2YyZFV3dzBXeHFTQ2pkUnBROVFsYkJKSHphM3U4cU9HMTBoa0RBc0dmUk5wYzA1TVJLWnBITVM1ZzlzRDNaUk90Vl9MX1pyOXRxOHlSRXVqbkNfYlNOaTVWYjBGREQwNEQwdXNMTWktcnhCMnZGZXIxNkJ2WTZVa1M3RmllSjU1NWFwNUIzbEo0Q25vMTlKcE1ycU8zYjNWcmN4alczeHc?oc=5",
+          "source": "Google News - рассрочка смартфон",
+          "tags": [
+            "ru"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "0d6e15583a",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple’s new ‘Managed Financing’ puts iPhones into Restricted Mode over missed payments - MacDailyNews",
+          "summary": "Apple’s new ‘Managed Financing’ puts iPhones into Restricted Mode over missed payments MacDailyNews",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT2REVTJOVklUYUV3S2NxUzJUdDJYRkd4ZFZqS1BsUE1FRmJqMGhKX1FkczUxOW5kWE9UT1JBcFo5cEtSNkFCSmJMLXdscVhvWkFiWUo3dVhNNi11ZElJWUNPbXJXYjBkZzRsXzhqcGhwUWlmckExWVVDbEZxQm50YklLRHJzcU5IaWhWWkN4Mnp6TXV0dU92NXkwdXFBek52U1llckRwQ28tanZLX1QyaDVRMUlkNEdxS296TdIBwgFBVV95cUxNS185M3dPdjFULUQ1MVpRbmJ2MG05YVJUWk5aTDI1MWpWQ1VJc1pJOTZ1MTUwQzQ2bW5aY0ljeE8yRnlld1g1Nm9Kc3RLT28tMTVzSjFtVjB1ZXVhOTZ0U3VtdzM1eklYMkNIVUNrdFV1VTc0cktyRzZUbDl3ZWJEWUM3MkFnTFZtVTF4ODlEQ2ZkTWFJTHoyWDVpU2xpZW84OEItYk5zbGQ2NUhoandiamRmNmFYVlZJTmw1XzFEdUlnUQ?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "47db28134a",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Miss an iPhone EMI, Lose Your Apps: Apple’s New Restricted Mode and What It Means for India - Geekman",
+          "summary": "Miss an iPhone EMI, Lose Your Apps: Apple’s New Restricted Mode and What It Means for India Geekman",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4teERSbG9laWhEenFlbFQ5ZEhMZHdKZTFnZ2tnQl85RTlpeUFjQkxYNmxUVmdBaHNhZFBSaGZ0MGswUGtsSU1DMG9wc0VnRW9rRUZyUmRFcFJEVk1vYTBFanhMSEtHd3llWnVGMDZCTU4?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "c5c3db44a8",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Debuts iPhone Financing in South Africa That Lets Lenders Restrict Phones - The Eastern Herald",
+          "summary": "Apple Debuts iPhone Financing in South Africa That Lets Lenders Restrict Phones The Eastern Herald",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUUJQTHRFSnl3TXd1YW1pckdmV1NDS1JGNno4VEk4TDRhSk53WW1RQVkzZmdQSl9tMFEwZ3hpVkJteWtjOEVqRkxQMzIyMlI3OGpNQ21xLW9JWExpV2VyQ2g4S3ZyelFlTXpFMnlyNktZRlVCc2NoYjFpOGQwNFk0SlAtTzV1ajdjWGpOOVpyRnZVeW5UUnBrcFVqaXpPc2RfbUxiZjJuX2txNWdKcE9Gc1UxWk1HdU1o?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "7b404799e9",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "New Apple Managed Financing option lets lenders restrict iPhones over missed payments - Cult of Mac",
+          "summary": "New Apple Managed Financing option lets lenders restrict iPhones over missed payments Cult of Mac",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Kc20tbGNIVTE5Y2t0QWtleFV4UUFQN3ZXNDBWY0NybmkyeVRuSHdReGhDNmZ5dDZmU1Zqd1laNXZLeWR5bnhiR0pkdE03RENtckVhV1JfQmRGRmdPeUFvS0VtOEpEZlZKVEkyRw?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "3284480552",
+          "section_id": "06",
+          "section": "06 技术与产品",
+          "date": "2026-12-10",
+          "time_raw": "12-10",
+          "title": "Apple Managed Financing lets lenders lock iPhone apps over missed payments",
+          "summary": "MLQ.ai 分析：苹果推出设备级分期管控框架 Managed Financing，授权经销商联合贷款机构供货，逾期即远程锁定部分应用，核心应用保留；被视为苹果切入新兴市场设备融资的基础设施。",
+          "url": "https://mlq.ai/news/apple-managed-financing-lets-lenders-lock-iphone-apps-over-missed-payments/",
+          "source": "MLQ.ai",
+          "tags": [],
+          "is_core": false,
+          "origin": "search_backfill",
+          "has_numbers": false
+        },
+        {
+          "id": "4189f863c1",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Managed Financing, iPhone on installments with app lock if you miss a payment - Meteora Web",
+          "summary": "Apple Managed Financing, iPhone on installments with app lock if you miss a payment Meteora Web",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemFfU080VGtoZ2VCUE9GZFhtV0VDWXFjNVZHb2R3VFQ4NDVpZktIcWUzZGJ0bDF4Xy1aQnp5ODRPbTZBRFJ0ZnZfTWNqUjlwZ2Jfa0JjZFpVUW1oZkZ6TjlULWRTN0RqRE9SZXpUOVB5Q3dzbi1oUE5jdDZLTTV2WmV2TWhJdFJuV0JKcENMamtDbDhx?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "30e7b39808",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-12",
+          "time_raw": "12-12",
+          "title": "苹果推托管式融资方案，逾期可远程限制iPhone应用",
+          "summary": "新浪财经：苹果托管式融资（Managed Financing）方案已在南非部分授权经销商上线，逾期后贷款方可远程限制 iPhone 应用；产品价格上涨背景下苹果以融资工具降低新机购买门槛。",
+          "url": "https://t.cj.sina.cn/articles/view/1887344341/707e96d504001yv74",
+          "source": "新浪财经",
+          "tags": [],
+          "is_core": false,
+          "origin": "search_backfill",
+          "has_numbers": false
+        },
+        {
+          "id": "775088cf1f",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Shows How Its Managed Financing Locks Down Your iPhone After a Missed Payment - Andro-News",
+          "summary": "Apple Shows How Its Managed Financing Locks Down Your iPhone After a Missed Payment Andro-News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWjFGUHhhUVhaVjNMSmI2V0lnVXpfdzlVSnpwVFFQTFA5QW5UU24xX0VqYWlyekxrT3lvbnNDelo5WW5tUUpvYlNuZ3h2VTQ4bzE2UG81TG5nSl9MUDJUT00zU2pBVnRCcTd2SHRMZC1EZWpWRGhiaHN6OUcwVUw4MmRDaHpnRGdXNy1heVZHb09nSy1tXzBIeVBOOUNhaVRwQzRmZmJRUEhxQ2JGc0ZF?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "54c42fc782",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Managed Financing блокирует приложения iPhone при просрочке платежа - Pasquale Pillitteri",
+          "summary": "Apple Managed Financing блокирует приложения iPhone при просрочке платежа Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFRqekl6VEtZMnRId05YOVg4WDM5VUNRRGVWbUd0azllak1ZUElqY2JCRGR1ZmhRbVNPSEE0MHVaNG9VMzIwcFJlaWgwel9yOFpsMGVwaFBKUnBkMThnN09PTHd5MWlMVk5sZVZDZnJXQ24tOWNhb0xJdm9YRVZGSEJmQnFsOEJSczZmMEZKcWc3TktZaTdnT0ZIeGZLdw?oc=5",
+          "source": "Google News - рассрочка смартфон",
+          "tags": [
+            "ru"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "5281bf7d0d",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple's Managed Financing Will Let Lenders Restrict Your Phone If You Miss Payments - Engadget",
+          "summary": "Apple's Managed Financing Will Let Lenders Restrict Your Phone If You Miss Payments Engadget",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUVnaU1EekJWUjIyOXEyVEt3eGZRbkxPMmZlem1HZmdWSDFiVUk0bHNpdUZPVWNIUEZaaXVVTG1LSlZlb1l6QktjZUM5WE5LX2NMR24xaHN3ak12Sm1LdzJzUXlQaWRfSEgyeEEwWW9LcnJBUmE4bVE1aVpvaTNEZUx1WEYxUGFKYWJqa1BFYTJ5ay05eHZQbTQ1QUlSTkVCSzJhank3aGluOVpwS3lmSm5PbTByd0E?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "a7fdf2c001",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple's 'Managed Financing' Locks Down iPhone Apps When Installments Go Unpaid - BigGo Finance",
+          "summary": "Apple's 'Managed Financing' Locks Down iPhone Apps When Installments Go Unpaid BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wcENxUkJyaTlMT3MzeU9QeGVVdklSTFlXUXAwZWpxVXRaTHpEUlRWQUIxWC1MY1FlcUxGT3d0MEhYcU0teWgwOE5YV0J0b2NkOXdxSERqRDZvZkV1R19aSlMzYTRmc0dnYVFGNnhGQTBDNFl1V1E?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "bb8dc517c2",
+          "section_id": "06",
+          "section": "06 技术与产品",
+          "date": "2026-12-11",
+          "time_raw": "12-11",
+          "title": "Apple's Managed Financing will let lenders restrict your phone if you miss payments",
+          "summary": "\"Managed Financing\" is only available from participating resellers in South Africa for now.",
+          "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
+          "source": "Engadget Mobile",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "04d8f27068",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time - The Verge",
+          "summary": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time The Verge",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdE5QSlBPM3gtVUNOYll3eEM0cE9JM3NZREJmVGtLV1RBZFA4TUVCaURoTEFyTHZieUpod3d3cFVfcnNteENhajRCQ2FVMDZCZmNaWEJDTHY2aTFpbllyVlE2ajVoblNjRWpySkhzWURwYlk5QjNpT1BZUXg2M2R5bUZ0NWhtWnhV?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "a137bb90cf",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Rolls Out Managed Financing for iPhones with A New Restricted Mode - Analytics Insight",
+          "summary": "Apple Rolls Out Managed Financing for iPhones with A New Restricted Mode Analytics Insight",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNmdtTS1tWHEySE5mWlhNeU9mbDJOaERmOWd1NzBuNmN2bEVEa2xYVERPTTNoSXlGcHh6a1lCcjZPOW9IMm12YzZKTkV0VElmSXNWNUNHbk5KS2hNWTdoTWVLRDZFUzlVQTFWREF3Y0hrU1hVbkthRlJlNDJBazAxSUFHNDFmU3VwSEt2UXlfOGUtUm81bVNwVFNXUTNzdzdaZUhnbWFCcDREb3NITzY00gG8AUFVX3lxTE82cDRVVkRpdVhtU0dTalh1VUg4QjA4aDJFZko3R1o0MEhuTk5kcFRhRXY3ZDdyWHFkNnZWdGJXalNqSnk3c2o1d2NCY0ZYZkFQRVZCQkNCUGxYUlV3VmhfbTNIMnB0MUw4Y0lrTkctZGFqWFVTQjhXZnNhcXhCR3ZIaHM3ekNvT1BnN1FyYWVZLWxqMTE2T1l5cFJ6VWtvYmVXbjZOc0lJMGpHRDNFX3JzelZGXzUxbWQ3Z2tD?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "ca1c02b41c",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple's Managed Financing lets lenders lock iPhone apps after missed payments - Gagadget.com",
+          "summary": "Apple's Managed Financing lets lenders lock iPhone apps after missed payments Gagadget.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2pnY0l4emNwWDFCMWdlc1dSWWRlODJieVRhZG1RT19lOFo4ZFJPdkVLbkI4UFhrcG1BZlF4akREOUpJSUNTSFJXdU1EeDNzV1ZHVkk3TUtPdnpNcFgydy15b3Z2TWZBLUFIVHZ6WE44S0RQQmRVVE9BTWh3eVVvaEZQNzBxYjFTcDl0RnU1VW9nX1dyMk9DcVp5UEZEcklrYUgxcElTVmk5U1Js0gGyAUFVX3lxTE1Wb3g3UDZXX2p4bUR5OEM2VjROMmVxZDEzdnNuVUtEZDNoZnhWODFXazVIS3ZOcDdZU1FnOWMwcE9IVWJRN2xkeldySHZDV1Nwa2JfbFotWU9QanVtWG5HeXZIVjRqanU2alNvTkRIbWh3U1pjLU9xTThMY3czdjNXcGlWZVVRWGF5MGxybzQ2U1pSOFRJdEotRlpwdTJZbUVHSTVsSVdnSVp2X2VpY3AwLWc?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "94535709f1",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-11",
+          "time_raw": "12-11",
+          "title": "分期逾期将锁定应用！苹果推出托管融资，iPhone开启受限模式",
+          "summary": "环球网科技（据 Engadget）：苹果官方文档披露托管式融资（Managed Financing）分期购机功能，用户还款逾期后合作贷款机构可远程限制 iPhone 部分应用。",
+          "url": "https://www.163.com/dy/article/LDSAQAI10514R9OJ.html",
+          "source": "环球网（网易）",
+          "tags": [],
+          "is_core": false,
+          "origin": "search_backfill",
+          "has_numbers": false
+        },
+        {
+          "id": "611c762f11",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Managed Financing Block WhatsApp Instagram; iPhone EMI Rules 2026 - Bhaskar English",
+          "summary": "Apple Managed Financing Block WhatsApp Instagram; iPhone EMI Rules 2026 Bhaskar English",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUFJNaks4cW5OYm5uRklpelZ3Ri1CSzVKdjVYWUdkX2tJWlkyeG93YVhiS05HNVlvZFYzRGZKY2pSbllSb2MwaEFBbTNudWF3Q0tkSTdreFVWNGZsMko3MWFDOFR1YzMzQmp4dTZWcll5Sml3VS1xVlRGZmpWc0FzVUxjOEdJV0V1ZWlsUEh1Mmx5T0FYU3J5QlJsc2xOSGI1cGE1aV9vc2J0eVhNcDdiRENqOHNvd3pfNXdSeTl1c29sVDRRQktV?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": true
+        },
+        {
+          "id": "80c1b7089c",
+          "section_id": "06",
+          "section": "06 技术与产品",
+          "date": "2026-12-11",
+          "time_raw": "12-11",
+          "title": "苹果iPhone推出分期\"受限模式\"：逾期可锁App 恢复出厂也无法解除",
+          "summary": "快科技：苹果官方支持文档介绍托管分期方案，逾期后 iPhone 置入受限模式禁用部分 App 和功能；受限模式与设备绑定，恢复出厂设置也无法解除，需还清欠款由贷款方解锁。",
+          "url": "https://www.163.com/dy/article/LDS78BN50511CPVM.html",
+          "source": "快科技（网易）",
+          "tags": [],
+          "is_core": false,
+          "origin": "search_backfill",
+          "has_numbers": false
+        },
+        {
+          "id": "0efaa11d70",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Managed Financing blocks iPhone apps after a missed payment - Pasquale Pillitteri",
+          "summary": "Apple Managed Financing blocks iPhone apps after a missed payment Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa25RX2daNFV1b0lrTEZGR1Rsc3ZQVi11N3k4cHd6TnNNS25zYmZ4eHBNaXlkR1FIRkZmanU3N2FZY21kZ3VMb29qLU9VemRRaV9xQmZ3OWotNkRjeHo4NnlsWHgwNE5qaWFHVklWZ1RIME9iOFEzRkEzRXhsZERTX29kWEJLUk9LR0FJajFvZFFHbDhtcDNhMkdUS1pRWS1SNmtj?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "e59450de36",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple’s Managed Financing Can Block iPhone Apps When Buyers Miss a Payment - Technobezz",
+          "summary": "Apple’s Managed Financing Can Block iPhone Apps When Buyers Miss a Payment Technobezz",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTmVlWGs1Q194clFxU2pnMUcyaUVFcEhKNllfQkFsVzlrSHB5aVl5U01CZUdnMUFzeC1UWGlJdW05TUlCM21pajBzRWhHRURqZTVGTWtpSzdPQjBTa3djZFViaXVyRXRLQzJGOXhuRUtIUkxBaE9PM0dTSlBXQWRTdWhVVQ?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "1234d18390",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple’s Managed Financing Can Disable iPhone Apps if Payments Are Missed - SSBCrack",
+          "summary": "Apple’s Managed Financing Can Disable iPhone Apps if Payments Are Missed SSBCrack",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNDh6dTdwN3BSWmh4R014UnZrNnJwaklvWlpJZU53Yl9LY3dXOGt6Wk14UHB3TWNZdGVidGlSNHRfUHFHc3hDbktGM3pzM09EQlFpanRleFg4ZHNmMWZTbE1yV21OdmxqUGt3WC11b2lEU05FSktlaGN0dmduRU4yR0pOR0xPQjFjLUkxNHptZTlJWFk3aTdsUnNrVE9xaVE?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "20fca4e5d2",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple’s iPhone Managed Financing: What a Missed Payment Can Restrict - TechRepublic",
+          "summary": "Apple’s iPhone Managed Financing: What a Missed Payment Can Restrict TechRepublic",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX0NGeE9qTENjYmhYVmR4amRidXUxRWRIejdMY0NGNFNYYWxSbUFwQlZaTEhLNlNaellVY19YNkJPbEk5NkpnRi1BcGswM0hNYWZoODdUclN1ZERPbVhVYS1tcWJlanFub1V2NU9KU3I1OUdpejRpMGxHYXVEdTVBNFJzV2hXUU1OdGUwSEtlempNM0E?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "68881d5da9",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Managed Financing lets lenders lock iPhone apps over missed payments - MLQ.ai",
+          "summary": "Apple Managed Financing lets lenders lock iPhone apps over missed payments MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUG80WGhoR1BfWFlSNmFPaEtlXzduSVN3X0RuS2VzOXVKc2RtRnBoZ2FPTzJxa2xHU3JwbW8wUjd0aGRtNzFBM3RJQ2w2eV83VmFsQ1NSMG1UYjNMNVM1NjVNTVFkY3duX3EyWHN5Q3lNNmtuTmNFMS0ybmcyMDg2MnRHblpFejdqdkVyaHAzR0xEVTZFTGt0eU1CQQ?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "04c8c86643",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Managed Financing Can Restrict Your iPhone Over a Missed Payment - Techaeris",
+          "summary": "Apple Managed Financing Can Restrict Your iPhone Over a Missed Payment Techaeris",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXdEeEZubG1kRTBYVXFmenpwUnJ4Q0E0bWdpQ1AyNkc2dGtjb093X1c3TEs0NXBiSzhxRi1oXzhSemJHM3RtSFVCMW1TMjJzbkY5UXAzMUI4V1MyNlBWSHZQaVFrQ2N3YjNibVh0VjFvazE1ZnJ2WGQwU1I5aUJ2Tg?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "f9074c1138",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-10",
+          "time_raw": "12-10",
+          "title": "苹果在南非治不还款：分期逾期就能锁应用，德国也要跟进？",
+          "summary": "据德国媒体 BR24（12-10）报道，苹果为分期购 iPhone 引入逾期远程锁应用机制，南非为首个落地市场；德国等欧洲市场是否跟进引发讨论。今日头条转载。",
+          "url": "https://www.toutiao.com/article/7717677088597213747/",
+          "source": "今日头条（转 BR24）",
+          "tags": [],
+          "is_core": false,
+          "origin": "search_backfill",
+          "has_numbers": false
+        },
+        {
+          "id": "b6959c66b8",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "New 'Managed Financing' can shut down your iPhone if you don't pay - AppleInsider",
+          "summary": "New 'Managed Financing' can shut down your iPhone if you don't pay AppleInsider",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWs3TEpnbnVwOHEzWUU5dVE0dGRkZTFfSEhYYTVnZVZqeHZKNnhTR2lqalc1ODN5djlCQWdjVnJ0c0ZYLTdWR25hX0REdWdFNG5oa0ZWU2xlUTgtVjBYU09HNXNfaXltcU8yc1hZdTlPcl9MU1RYQWdJRTdsempILTA0ekN0eE9xdkxySUpRMy1jZDJmS2Q4RU1meDJyOVZFMGNmbzNkTmVBUQ?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "363d9ce084",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Introduces ‘Managed Financing’ for iPhones With Restricted Mode - Azat TV",
+          "summary": "Apple Introduces ‘Managed Financing’ for iPhones With Restricted Mode Azat TV",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GUFpJc2pvQ2RTbGtnQmR3cHRXV3ZpS3plcUJSaFNqT0I5bXJ2SktUQlhhOTl4a1oxV3o2UkZqUXl2LW13d0lqY3ZEOEZBa1VzblJhZm1VdlE0NjdDMUdtdVVpejlyMjdQS3Bn?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "9d3070c62b",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "iPhone's New 'Restricted Mode' Can Block Apps If You Miss a Payment - MacRumors",
+          "summary": "iPhone's New 'Restricted Mode' Can Block Apps If You Miss a Payment MacRumors",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbDZVdGZ0dlJHcGw1VFZmcXpHUVpZR012RjhzM0lFWnBEakkyUWlOLWx6S1RlY1FveEZNenZERi10WmxfdlpTcnFzUGxCTFMtWVI4UU10RjhUWDAxc1BSbEtOd25lZDdDWHpONEtWc0xkYnA1Ty1BMUtEUTFObjBmZ3d5Vjk?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "0160e4351a",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "iPhone Managed Financing: What Happens If You Miss a Payment - Digital Boom",
+          "summary": "iPhone Managed Financing: What Happens If You Miss a Payment Digital Boom",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92NlFoMDV3VkJMcDR5eGlPWXRpSjRhNlBSM2VLZzRjbG55LXB6Wnd1Uk9HMUdIcWk2ZGM1TjhReGhPSDA4RzB5UzI3NnlveHpFb2VoN0VHWHRGd0UwdVFfOGNoV2h0SmFDVnJsemdXUTR6TkpESmxhNm91RQ?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "98e188281f",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple adds restricted mode to managed‑financing iPhones - TechTimes Vietnam",
+          "summary": "Apple adds restricted mode to managed‑financing iPhones TechTimes Vietnam",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS045WlJsU0lCX2kwek05VHNDMUNzOVNDeDRrSkl5blFLY1BBaW5VU0h4QmdwU3RkZlI4YzcxcWNtSGE2VVlkYm5mN0pBZlF5Uzdpd2NpelJvbEtZb2kzeVMzbnd0VVJiTVk2LTh5OXNLWHFaYy0zdVJUc3ZibExKTGg3YXNudjNjaFR6WQ?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "0dcb1e0a71",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Launches Managed Financing for Buying a New iPhone - iThinkDifferent",
+          "summary": "Apple Launches Managed Financing for Buying a New iPhone iThinkDifferent",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xcU05UlByb0J0dWRzMUI4aW9FWVZrelI3REVLQlJ1RV9Edlc0dVhEZFBHTXRLanpzcTJyLU5IUWdyNjcwNXM5SkpyM1JzTHl5R0ZiUjJuVlRRUE0tanF4aXd1OFZpVFE?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "7be232efe6",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple launches Managed Financing for iPhone purchases - TechTimes Vietnam",
+          "summary": "Apple launches Managed Financing for iPhone purchases TechTimes Vietnam",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLVRHdUNxTUR0bi03dXpWQU1EUXVicV9uVV9ILXdQQUFZM1ozaDREWU5NS1Q1Nmd3TksyOUU0MTBScGpFUXpzOThEeEhTaVozc280RmdKUE44bk5uQjNTcDRHanliSkRRLWc0RDltTzJaTEtkNFY0OEZMOVhrNHpMLUFpR1NNR1pVSHFxd1VUOXZpMmtuSnNtT2NEWWlIN0NkLUlXNEZkRFdvUQ?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "a3154624f2",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "iPhone Restricted Mode: what a missed payment locks - www.techcityng.com",
+          "summary": "iPhone Restricted Mode: what a missed payment locks www.techcityng.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jUkVqOGRCMm9iVU5VejVIdm1tMWtiR3BuVVhRVjR1Tmg0Y1FPeW1MY1o0RktMM3JtOTAwWUpERUFVOHpvLWpEU2huZXZaUTFFX1lsVThYOGhobGdsaHRuRzVlTm9La3FickVRMnlmYXdFMV9sQUVV?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "a9d017bc5f",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Managed Financing: 11 Apps Survive a Missed Payment - shattered.io",
+          "summary": "Apple Managed Financing: 11 Apps Survive a Missed Payment shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkRsVmlCMmg2dmliZk5UbFJvZVN2ZUxHbGZ3NjlsQzVKWUphSldrVVVaZ2lWOG15bk5OeFhxVDFmOU9BT1ROSFZJN05lQ2N1cC0tR3U1TVdPUXg5NjlyaktqM3JwaDlNZ1JPRHVCUmJPU0wzVGRaUlNMdkZFX3Bka2NOZFJkazNvTXJZMXJhNTRvVThSaVE?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": true
+        },
+        {
+          "id": "fb1426416d",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple launches new way to buy iPhone with ‘Managed Financing’ - 9to5Mac",
+          "summary": "Apple launches new way to buy iPhone with ‘Managed Financing’ 9to5Mac",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeExFSjNlbkY5YXduOHpES3g0VTZhR1dGSGtEODlCTHZWb3g4akJ1TmM2a29BWGc2OU01ZXZfVzZJdDZvTW1yLWR6SlhVanZydk9RSmxXbUE2cGk5VG9UT3F0X21Xb0p0TXdzN0JST2pvbENRWVlkWXcwS0Noc3ZRaElMaDRLRE5lTC1jbVhyMlJaLUwzbkE?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": true
+        },
+        {
+          "id": "4765ae85f7",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Managed Financing, iPhone в рассрочку и блокировка - Meteora Web",
+          "summary": "Apple Managed Financing, iPhone в рассрочку и блокировка Meteora Web",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmFGQWFKa3NGaUMyY1hWazJpZkxkRGpNLUpKTl95Z0JmU1JObDRfb2Q0Q2xnd2d3Rkx0V3pYS1ZYVVZ2TEtxQTItaG1KMV9KbEJCWHV5MjRPUWdEYTY3V1lLbHJuYkhjRnh2cnFjUDhLd2w4YU5ITjhJWnpYczctaUtiaWUzVVB6dWtydDdXcmZwLTMxRUtCZUE5dzk4QQ?oc=5",
+          "source": "Google News - рассрочка смартфон",
+          "tags": [
+            "ru"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "c5f133e477",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "Apple Managed Financing Lets Lenders Restrict an iPhone - AndroidPure",
+          "summary": "Apple Managed Financing Lets Lenders Restrict an iPhone AndroidPure",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGpJSFJYUUFqMUtUdEtUalFsREtLQjlZMlJlVndBSVNmUVV0LUdwbUpMWEoxQ2ZwTWxBMW9HRFhfY1UyNmFLYXRwS2wtS3pWY09kekJNV1Y0V3JtamluN2NkakI4eXU5YlVOSVRqMFJwM0F0YlA4N1UxaTk1blZPQw?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "8211bfc66d",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-13",
+          "time_raw": "12-13",
+          "title": "苹果托管分期逾期锁机 恢复出厂无法解锁 - 微博",
+          "summary": "苹果托管分期逾期锁机 恢复出厂无法解锁 微博",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJQzROa3E4YmUxcUlqVlBleHVHYU9IREJ5aGlrNHRkLXpRSjNQc1ZNVEpMQkxhekRNNUg2c29hdnlfTmNTWnZoQlAyWm9RWUhkMjN3OUVrZ0VWcHJGQXF6VWl6N1BaRjd3UWQtR05NUQ?oc=5",
+          "source": "Google News - 手机分期 / 锁机",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        }
+      ],
+      "report_count": 60
     },
     {
-      "id": "db919da83e",
+      "id": "47edd83cf5",
       "section_id": "01",
       "section": "01 今日信息流",
-      "date": "2026-12-11",
-      "time_raw": "12-11",
-      "title": "Apple's new 'managed financing' will disable iPhone apps if you don't pay on time",
-      "summary": "The Verge：通过 Managed Financing 购买的 iPhone 在逾期后可能进入 Restricted Mode，大量应用被禁用；该计划不取代现有分期渠道，南非先上线、拟拓展更多市场。",
-      "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
-      "source": "The Verge",
-      "tags": [],
+      "date": "2026-12-13",
+      "time_raw": "12-13",
+      "title": "PayJoy - 2026 Funding Rounds & List of Investors - Tracxn",
+      "summary": "PayJoy - 2026 Funding Rounds & List of Investors Tracxn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS1hVWDRWaHpMelVsTkt3dDVpOFpTcTN4Mm5YSWp4QlVYSEY1S3BENldxM25QYmtSNnR4SHVnQXBxRUNXMkhHUDRMc1lCVGtseFlIQmxOVHNUV25XUWNubnlsSjNGOGlfUkZYOHJNd0VXYU05U2xrQ1h1aTBxVGVZd2U2YVZvN0s4RGdkV0ZLck5rSzJ3NGt3S3NIR1RKR21SeVIxZ3p3LVY?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "tags": [
+        "global"
+      ],
       "is_core": false,
-      "origin": "search_backfill",
-      "has_numbers": false
-    },
-    {
-      "id": "11ada4d9cc",
-      "section_id": "01",
-      "section": "01 今日信息流",
-      "date": "2026-12-11",
-      "time_raw": "12-11",
-      "title": "苹果推出托管式分期购iPhone机制，逾期未还款手机将受限",
-      "summary": "界面新闻：苹果 Managed Financing 把还款履约与设备系统权限绑定，现阶段仅南非合作经销商落地（iPhone 15 及更新机型）；苹果销售人员回应国内是否推出尚无计划，并提示远程锁机后手机内数字资产访问受影响。",
-      "url": "https://www.jiemian.com/article/15434996.html",
-      "source": "界面新闻",
-      "tags": [],
-      "is_core": false,
-      "origin": "search_backfill",
-      "has_numbers": false
-    },
-    {
-      "id": "94535709f1",
-      "section_id": "01",
-      "section": "01 今日信息流",
-      "date": "2026-12-11",
-      "time_raw": "12-11",
-      "title": "分期逾期将锁定应用！苹果推出托管融资，iPhone开启受限模式",
-      "summary": "环球网科技（据 Engadget）：苹果官方文档披露托管式融资（Managed Financing）分期购机功能，用户还款逾期后合作贷款机构可远程限制 iPhone 部分应用。",
-      "url": "https://www.163.com/dy/article/LDSAQAI10514R9OJ.html",
-      "source": "环球网（网易）",
-      "tags": [],
-      "is_core": false,
-      "origin": "search_backfill",
-      "has_numbers": false
-    },
-    {
-      "id": "d48de1d6cf",
-      "section_id": "01",
-      "section": "01 今日信息流",
-      "date": "2026-12-11",
-      "time_raw": "12-11",
-      "title": "苹果推出托管式融资iPhone分期机制：逾期不还款手机部分功能将受限",
-      "summary": "凤凰网科技（据 The Verge、MacRumors）：苹果推出 Managed Financing 全新 iPhone 分期购机机制，逾期未还款手机部分功能将受限，与传统分期购机的设备权限控制方式不同。",
-      "url": "https://tech.ifeng.com/c/8yl6xkEhIzI",
-      "source": "凤凰网科技",
-      "tags": [],
-      "is_core": false,
-      "origin": "search_backfill",
-      "has_numbers": false
-    },
-    {
-      "id": "30e7b39808",
-      "section_id": "01",
-      "section": "01 今日信息流",
-      "date": "2026-12-12",
-      "time_raw": "12-12",
-      "title": "苹果推托管式融资方案，逾期可远程限制iPhone应用",
-      "summary": "新浪财经：苹果托管式融资（Managed Financing）方案已在南非部分授权经销商上线，逾期后贷款方可远程限制 iPhone 应用；产品价格上涨背景下苹果以融资工具降低新机购买门槛。",
-      "url": "https://t.cj.sina.cn/articles/view/1887344341/707e96d504001yv74",
-      "source": "新浪财经",
-      "tags": [],
-      "is_core": false,
-      "origin": "search_backfill",
-      "has_numbers": false
+      "origin": "fetcher",
+      "has_numbers": true
     },
     {
       "id": "82ef9236bc",
@@ -7840,20 +8752,6 @@
       "source_issue": "21"
     },
     {
-      "id": "1e2ce96ae9",
-      "section_id": "04",
-      "section": "04 监管与合规",
-      "date": "2026-11-27",
-      "time_raw": "11-27",
-      "title": "Uganda: BOU Backs MTN-Mogo Smartphone Financing Drive",
-      "summary": "乌干达央行 IT 执行总监 Collins Babirukamu 为 MTN-Mogo 锁机式手机分期合作公开背书，定调设备融资是推进数字普惠的政策方向，降低锁机模式在东非的监管不确定性。",
-      "url": "https://allafrica.com/stories/202611270340.html",
-      "source": "allAfrica",
-      "tags": [],
-      "is_core": false,
-      "origin": "backfill"
-    },
-    {
       "id": "406388c084",
       "section_id": "04",
       "section": "04 监管与合规",
@@ -7868,18 +8766,50 @@
       "origin": "legacy_mock"
     },
     {
-      "id": "44bc65145f",
+      "id": "53b5c6a590",
       "section_id": "04",
       "section": "04 监管与合规",
       "date": "2026-12-01",
       "time_raw": "12-01",
-      "title": "BoU backs MTN-MOGO partnership to expand smartphone ownership",
-      "summary": "The Independent（乌干达）详述乌干达央行对 MTN-Mogo 锁机分期合作的支持，央行强调智能手机已是数字金融基础设施，官方立场明朗将带动区域内更多央行跟进。",
-      "url": "https://www.independent.co.ug/bou-backs-mtn-mogo-partnership-to-expand-smartphone-ownership/",
-      "source": "The Independent (Uganda)",
+      "title": "MTN Uganda partners with Mogo to offer smartphone financing",
+      "summary": "MTN 乌干达与 Mogo 在 Kampala Sheraton 酒店正式启动合作，覆盖 TECNO、Infinix、itel 等品牌，支持日/周/月分期最长 52 周；Mogo 自 2025 年 4 月已在乌干达锁机式融资 30 万台手机。",
+      "url": "https://developingtelecoms.com/telecom-business/operator-news/21202-mtn-uganda-partners-with-mogo-to-offer-smartphone-financing.html",
+      "source": "Developing Telecoms",
       "tags": [],
       "is_core": false,
-      "origin": "backfill"
+      "origin": "backfill",
+      "first_seen": "2026-11-27",
+      "also_reported": [
+        {
+          "id": "1e2ce96ae9",
+          "section_id": "04",
+          "section": "04 监管与合规",
+          "date": "2026-11-27",
+          "time_raw": "11-27",
+          "title": "Uganda: BOU Backs MTN-Mogo Smartphone Financing Drive",
+          "summary": "乌干达央行 IT 执行总监 Collins Babirukamu 为 MTN-Mogo 锁机式手机分期合作公开背书，定调设备融资是推进数字普惠的政策方向，降低锁机模式在东非的监管不确定性。",
+          "url": "https://allafrica.com/stories/202611270340.html",
+          "source": "allAfrica",
+          "tags": [],
+          "is_core": false,
+          "origin": "backfill"
+        },
+        {
+          "id": "44bc65145f",
+          "section_id": "04",
+          "section": "04 监管与合规",
+          "date": "2026-12-01",
+          "time_raw": "12-01",
+          "title": "BoU backs MTN-MOGO partnership to expand smartphone ownership",
+          "summary": "The Independent（乌干达）详述乌干达央行对 MTN-Mogo 锁机分期合作的支持，央行强调智能手机已是数字金融基础设施，官方立场明朗将带动区域内更多央行跟进。",
+          "url": "https://www.independent.co.ug/bou-backs-mtn-mogo-partnership-to-expand-smartphone-ownership/",
+          "source": "The Independent (Uganda)",
+          "tags": [],
+          "is_core": false,
+          "origin": "backfill"
+        }
+      ],
+      "report_count": 3
     },
     {
       "id": "ef7f11efda",
@@ -10288,20 +11218,6 @@
       "source_issue": "21"
     },
     {
-      "id": "60d3e58bdb",
-      "section_id": "05",
-      "section": "05 区域市场",
-      "date": "2026-11-24",
-      "time_raw": "11-24",
-      "title": "Africa's Smartphone Shipments Plunge 40% as Rising Prices Hit Demand (Omdia)",
-      "summary": "Omdia 数据：非洲 Q3 2026 智能手机出货量同比骤降 40% 至 1370 万台，尼日利亚暴跌 47%；低端机萎缩推动 M-KOPA、vivo/Credit Direct、Vodacom 等分期融资模式加速渗透。",
-      "url": "https://www.ecofinagency.com/news/2411-61117-africa-s-smartphone-shipments-plunge-40-as-rising-prices-hit-demand-omdia",
-      "source": "Ecofin Agency",
-      "tags": [],
-      "is_core": false,
-      "origin": "backfill"
-    },
-    {
       "id": "34e9a45f20",
       "section_id": "05",
       "section": "05 区域市场",
@@ -10322,20 +11238,6 @@
       "source_issue": "21"
     },
     {
-      "id": "5267b9edda",
-      "section_id": "05",
-      "section": "05 区域市场",
-      "date": "2026-11-25",
-      "time_raw": "11-25",
-      "title": "Smartphone shipments plunge across Africa as manufacturers struggle with rising costs",
-      "summary": "TechTrends KE 解读 Omdia 报告：非洲均价升至十年新高 222 美元，肯尼亚出货量跌 35%，分期与 PAYGO 模式（M-KOPA、Vodacom、vivo-Credit Direct）成为厂商下沉主要渠道。",
-      "url": "https://techtrendske.co.ke/2026/11/25/african-smartphone-shipments-decline-q3-2026/",
-      "source": "TechTrends KE",
-      "tags": [],
-      "is_core": false,
-      "origin": "backfill"
-    },
-    {
       "id": "c5efba5b7a",
       "section_id": "05",
       "section": "05 区域市场",
@@ -10345,20 +11247,6 @@
       "summary": "肯尼亚 Q3 2026 智能机出货量同比下跌 35%，低于 150 美元机型骤降 44%；M-KOPA、Mogo、Sun King 等锁机分期玩家进一步占据首次购机群体。",
       "url": "https://gadgets-africa.com/2026/11/26/kenya-smartphone-shipments-fall-35-percent-2026/",
       "source": "Gadgets Africa",
-      "tags": [],
-      "is_core": false,
-      "origin": "backfill"
-    },
-    {
-      "id": "53b5c6a590",
-      "section_id": "05",
-      "section": "05 区域市场",
-      "date": "2026-11-26",
-      "time_raw": "11-26",
-      "title": "MTN Uganda partners with Mogo to offer smartphone financing",
-      "summary": "MTN 乌干达与 Mogo 在 Kampala Sheraton 酒店正式启动合作，覆盖 TECNO、Infinix、itel 等品牌，支持日/周/月分期最长 52 周；Mogo 自 2025 年 4 月已在乌干达锁机式融资 30 万台手机。",
-      "url": "https://developingtelecoms.com/telecom-business/operator-news/21202-mtn-uganda-partners-with-mogo-to-offer-smartphone-financing.html",
-      "source": "Developing Telecoms",
       "tags": [],
       "is_core": false,
       "origin": "backfill"
@@ -10424,18 +11312,67 @@
       "source_issue": "21"
     },
     {
-      "id": "8d26a3029b",
+      "id": "5267b9edda",
       "section_id": "05",
       "section": "05 区域市场",
       "date": "2026-11-30",
       "time_raw": "11-30",
-      "title": "Africa Smartphone Shipments Q3 2026: Costs Reshape Upgrades",
-      "summary": "TechAfricaNews 指出内存涨价将非洲均价推至十年高位，依赖分期锁机的 M-KOPA、Mogo、Sun King、PayJoy 在低价机萎缩背景下将承受更高违约敞口。",
-      "url": "https://techafricanews.com/2026/11/30/higher-memory-and-component-costs-are-reshaping-how-africans-upgrade-their-phones/",
-      "source": "TechAfricaNews",
+      "title": "Smartphone shipments plunge across Africa as manufacturers struggle with rising costs",
+      "summary": "TechTrends KE 解读 Omdia 报告：非洲均价升至十年新高 222 美元，肯尼亚出货量跌 35%，分期与 PAYGO 模式（M-KOPA、Vodacom、vivo-Credit Direct）成为厂商下沉主要渠道。",
+      "url": "https://techtrendske.co.ke/2026/11/25/african-smartphone-shipments-decline-q3-2026/",
+      "source": "TechTrends KE",
       "tags": [],
       "is_core": false,
-      "origin": "backfill"
+      "origin": "backfill",
+      "first_seen": "2026-11-24",
+      "also_reported": [
+        {
+          "id": "60d3e58bdb",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-11-24",
+          "time_raw": "11-24",
+          "title": "Africa's Smartphone Shipments Plunge 40% as Rising Prices Hit Demand (Omdia)",
+          "summary": "Omdia 数据：非洲 Q3 2026 智能手机出货量同比骤降 40% 至 1370 万台，尼日利亚暴跌 47%；低端机萎缩推动 M-KOPA、vivo/Credit Direct、Vodacom 等分期融资模式加速渗透。",
+          "url": "https://www.ecofinagency.com/news/2411-61117-africa-s-smartphone-shipments-plunge-40-as-rising-prices-hit-demand-omdia",
+          "source": "Ecofin Agency",
+          "tags": [],
+          "is_core": false,
+          "origin": "backfill"
+        },
+        {
+          "id": "8d26a3029b",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-11-30",
+          "time_raw": "11-30",
+          "title": "Africa Smartphone Shipments Q3 2026: Costs Reshape Upgrades",
+          "summary": "TechAfricaNews 指出内存涨价将非洲均价推至十年高位，依赖分期锁机的 M-KOPA、Mogo、Sun King、PayJoy 在低价机萎缩背景下将承受更高违约敞口。",
+          "url": "https://techafricanews.com/2026/11/30/higher-memory-and-component-costs-are-reshaping-how-africans-upgrade-their-phones/",
+          "source": "TechAfricaNews",
+          "tags": [],
+          "is_core": false,
+          "origin": "backfill"
+        }
+      ],
+      "report_count": 3
+    },
+    {
+      "id": "170c7391db",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-03",
+      "time_raw": "12-03",
+      "title": "Apple podrá verificar tu edad analizando tu rostro, pero asegura que no conservará las imágenes",
+      "summary": "La compañía introduce una tecnología capaz de estimar la edad de los usuarios mediante el análisis facial. La herramienta busca reforzar la protección de menores y, según Apple, elimina las imágenes una vez completada la verificación.",
+      "url": "https://es.gizmodo.com/apple-podra-verificar-tu-edad-analizando-tu-rostro-pero-asegura-que-no-conservara-las-imagenes-2000276075",
+      "source": "Gizmodo en Espanol",
+      "tags": [
+        "latam"
+      ],
+      "is_core": false,
+      "origin": "fetcher_noise",
+      "has_numbers": false
     },
     {
       "id": "71a5a1663e",
@@ -10453,23 +11390,6 @@
       ],
       "is_core": false,
       "origin": "agent",
-      "has_numbers": false
-    },
-    {
-      "id": "170c7391db",
-      "section_id": "05",
-      "section": "05 区域市场",
-      "date": "2026-12-03",
-      "time_raw": "12-03",
-      "title": "Apple podrá verificar tu edad analizando tu rostro, pero asegura que no conservará las imágenes",
-      "summary": "La compañía introduce una tecnología capaz de estimar la edad de los usuarios mediante el análisis facial. La herramienta busca reforzar la protección de menores y, según Apple, elimina las imágenes una vez completada la verificación.",
-      "url": "https://es.gizmodo.com/apple-podra-verificar-tu-edad-analizando-tu-rostro-pero-asegura-que-no-conservara-las-imagenes-2000276075",
-      "source": "Gizmodo en Espanol",
-      "tags": [
-        "latam"
-      ],
-      "is_core": false,
-      "origin": "fetcher_noise",
       "has_numbers": false
     },
     {
@@ -10528,18 +11448,20 @@
       "has_numbers": true
     },
     {
-      "id": "f9074c1138",
+      "id": "2cd37d7f09",
       "section_id": "05",
       "section": "05 区域市场",
-      "date": "2026-12-10",
-      "time_raw": "12-10",
-      "title": "苹果在南非治不还款：分期逾期就能锁应用，德国也要跟进？",
-      "summary": "据德国媒体 BR24（12-10）报道，苹果为分期购 iPhone 引入逾期远程锁应用机制，南非为首个落地市场；德国等欧洲市场是否跟进引发讨论。今日头条转载。",
-      "url": "https://www.toutiao.com/article/7717677088597213747/",
-      "source": "今日头条（转 BR24）",
-      "tags": [],
+      "date": "2026-12-13",
+      "time_raw": "12-13",
+      "title": "Can Device Financing Bridge Africa’s Digital Divide? - CIO Africa",
+      "summary": "Can Device Financing Bridge Africa’s Digital Divide? CIO Africa",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmhzSGlhSEl3OVhPM0FleG54d0E2NFYtZk8wYmRHZHF5ZDU5OFBRWmk2d3FMZ0lVMW9NRUlyZkYxZG9IRXBaNmxfbG1kaTFZUGdRMUJwVEt5RC0yOHpyemRGLVpOeEZJaXlWSlcwWVB1UGxrTjB3WkZnUGd1TS0zcUw3OVNHbW8?oc=5",
+      "source": "Google News - Africa phone installment",
+      "tags": [
+        "mea"
+      ],
       "is_core": false,
-      "origin": "search_backfill",
+      "origin": "fetcher",
       "has_numbers": false
     },
     {
@@ -11483,117 +12405,6 @@
       "has_numbers": true
     },
     {
-      "id": "2465530d40",
-      "section_id": "06",
-      "section": "06 技术与产品",
-      "date": "2026-12-09",
-      "time_raw": "12-09",
-      "title": "Кредиторы смогут ограничивать функции iPhone при пропуске платежа",
-      "summary": "<p>В программе Managed Financing участвуют iPhone 15 и более поздние модели. После погашения долга со смартфона удалят средства, позволяющие включить ограниченный режим.</p><p>Apple запустила в&nbsp;ЮАР программу Managed Financing, которая позволяет купить новый iPhone с&nbsp;оплатой по частям. Если покупатель пропустит платеж, кредитор может ограничить доступ к&nbsp;некоторым приложениям и&nbsp;функциям смартфона. Как <a href=\"https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/\">сообщает</a> 9to5Mac, в&nbsp;ближайшие месяцы ожидается запуск программы и&nbsp;на других рынках.</p><p>Программа распространяется на новые iPhone 15 и&nbsp;более поздние модели. Финансирование оформляют у&nbsp;продавцов, которые участвуют в&nbsp;программе и&nbsp;сотрудничают с&nbsp;одобренными кредиторами. Если кредитор одобрит заявку, продавец подключит смартфон к&nbsp;Managed Financing еще до того, как покупатель начнет его настраивать. Устройство останется в&nbsp;программе на весь срок договора.</p><p>Для ограничения доступа предусмотрен программный режим Restricted Mode. Даже если кредитор его включит, на iPhone по-прежнему будут доступны &laquo;Телефон&raquo;, &laquo;Сообщения&raquo;, &laquo;Настройки&raquo;, App Store, приложение &laquo;Поддержка Apple&raquo;, &laquo;Часы&raquo;, &laquo;Здоровье&raquo;, &laquo;Дом&raquo;, &laquo;Лупа&raquo;, &laquo;Пароли&raquo; и&nbsp;Wallet.</p><p>После того как покупатель выполнит обязательства по договору, со смартфона удалят программные средства, которые позволяют включить Restricted Mode.</p><p>Еще один вариант приобретения техники с&nbsp;ежемесячными платежами&nbsp;&mdash; <a href=\"https://hi-tech.mail.ru/news/151705-apple-zapustit-podpisku-na-iphone/\">программа Apple Upgrade</a>, о&nbsp;подготовке которой сообщал Hi-Tech Mail со ссылкой на Bloomberg: для iPhone предусматривался договор на 24 месяца с&nbsp;возможностью выкупа или замены устройства.</p>",
-      "url": "https://hi-tech.mail.ru/news/162867-apple-ogranichit-funktsii-iphone-pri-propuske-platezha-v-yuar/",
-      "source": "Hi-Tech Mail.ru",
-      "tags": [
-        "ru"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": true
-    },
-    {
-      "id": "2003ef889b",
-      "section_id": "06",
-      "section": "06 技术与产品",
-      "date": "2026-12-09",
-      "time_raw": "12-09",
-      "title": "Apple's iPhone Managed Financing: What a Missed Payment Can Restrict",
-      "summary": "TechRepublic 解读苹果 Managed Financing：分期购机的还款履约与设备权限绑定，逾期后贷款方可将 iPhone 切入受限模式、限制应用与功能；目前仅南非合作经销商落地，苹果暂未公布其他市场时间表。",
-      "url": "https://www.techrepublic.com/article/news-apple-iphone-managed-financing-restricted-mode/",
-      "source": "TechRepublic",
-      "tags": [],
-      "is_core": false,
-      "origin": "search_backfill",
-      "has_numbers": false
-    },
-    {
-      "id": "3284480552",
-      "section_id": "06",
-      "section": "06 技术与产品",
-      "date": "2026-12-10",
-      "time_raw": "12-10",
-      "title": "Apple Managed Financing lets lenders lock iPhone apps over missed payments",
-      "summary": "MLQ.ai 分析：苹果推出设备级分期管控框架 Managed Financing，授权经销商联合贷款机构供货，逾期即远程锁定部分应用，核心应用保留；被视为苹果切入新兴市场设备融资的基础设施。",
-      "url": "https://mlq.ai/news/apple-managed-financing-lets-lenders-lock-iphone-apps-over-missed-payments/",
-      "source": "MLQ.ai",
-      "tags": [],
-      "is_core": false,
-      "origin": "search_backfill",
-      "has_numbers": false
-    },
-    {
-      "id": "10b17f307b",
-      "section_id": "06",
-      "section": "06 技术与产品",
-      "date": "2026-12-11",
-      "time_raw": "12-11",
-      "title": "Apple’s new iPhone feature can block most apps if you miss an installment payment",
-      "summary": "<img width=\"300\" height=\"169\" src=\"https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-300x169.jpg?x77172\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"iPhone home screen showing app not allowed alerts due to restricted access from financing.\" loading=\"lazy\" style=\"display: block; margin: auto; margin-bottom: 5px;max-width: 100%;\" link_thumbnail=\"\" srcset=\"https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-300x169.jpg 300w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1024x576.jpg 1024w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-768x432.jpg 768w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1536x864.jpg 1536w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-696x392.jpg 696w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1068x601.jpg 1068w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-747x420.jpg 747w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment.jpg 1920w\" sizes=\"(max-width: 300px) 100vw, 300px\" /><p>According to an Apple support document, the Managed Financing feature is available on iPhone 15 and later models running iOS 27.2 or newer.</p>\n<p>The post <a rel=\"nofollow\" href=\"https://www.gizmochina.com/2026/12/10/apples-new-iphone-feature-can-block-most-apps-if-you-miss-an-installment-payment/\">Apple&#8217;s new iPhone feature can block most apps if you miss an installment payment</a> appeared first on <a rel=\"nofollow\" href=\"https://www.gizmochina.com\">Gizmochina</a>.</p>",
-      "url": "https://www.gizmochina.com/2026/12/10/apples-new-iphone-feature-can-block-most-apps-if-you-miss-an-installment-payment/",
-      "source": "Gizmochina",
-      "tags": [
-        "global"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": true
-    },
-    {
-      "id": "bb8dc517c2",
-      "section_id": "06",
-      "section": "06 技术与产品",
-      "date": "2026-12-11",
-      "time_raw": "12-11",
-      "title": "Apple's Managed Financing will let lenders restrict your phone if you miss payments",
-      "summary": "\"Managed Financing\" is only available from participating resellers in South Africa for now.",
-      "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
-      "source": "Engadget Mobile",
-      "tags": [
-        "global"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": false
-    },
-    {
-      "id": "3f76650e6f",
-      "section_id": "06",
-      "section": "06 技术与产品",
-      "date": "2026-12-11",
-      "time_raw": "12-11",
-      "title": "Forgot To Pay Your iPhone's Monthly Installment? Apple Can Lock You Out Of Apps",
-      "summary": "BGR 详解 Managed Financing 的锁定逻辑：逾期后贷款方可远程禁用大部分应用（电话/短信等核心功能保留），该计划与 Apple Card 分期、iPhone Upgrade Program 并行、互不替代。",
-      "url": "https://www.bgr.com/2344123/forgot-to-pay-iphone-installment-apple-managed-financing-lock-apps/",
-      "source": "BGR",
-      "tags": [],
-      "is_core": false,
-      "origin": "search_backfill",
-      "has_numbers": false
-    },
-    {
-      "id": "80c1b7089c",
-      "section_id": "06",
-      "section": "06 技术与产品",
-      "date": "2026-12-11",
-      "time_raw": "12-11",
-      "title": "苹果iPhone推出分期\"受限模式\"：逾期可锁App 恢复出厂也无法解除",
-      "summary": "快科技：苹果官方支持文档介绍托管分期方案，逾期后 iPhone 置入受限模式禁用部分 App 和功能；受限模式与设备绑定，恢复出厂设置也无法解除，需还清欠款由贷款方解锁。",
-      "url": "https://www.163.com/dy/article/LDS78BN50511CPVM.html",
-      "source": "快科技（网易）",
-      "tags": [],
-      "is_core": false,
-      "origin": "search_backfill",
-      "has_numbers": false
-    },
-    {
       "id": "ddf7a48eea",
       "section_id": "07",
       "section": "07 产业事件",
@@ -11605,21 +12416,25 @@
       "source": "Kachwanya.com",
       "tags": [],
       "is_core": false,
-      "origin": "backfill"
-    },
-    {
-      "id": "0b379393e7",
-      "section_id": "07",
-      "section": "07 产业事件",
-      "date": "2026-11-26",
-      "time_raw": "11-26",
-      "title": "What the Absa and Vodacom South Africa deal means for customers",
-      "summary": "tech-ish 解析 Absa-Vodacom 合作细节：Vodacom 带入 4630 万用户与 Easy2Own 手机分期渠道，Absa 带入 1340 万客户和银行信贷能力，手机设备金融将成为核心场景之一。",
-      "url": "https://tech-ish.com/2026/11/26/absa-vodacom-banking-mobile-partnership/",
-      "source": "tech-ish",
-      "tags": [],
-      "is_core": false,
-      "origin": "backfill"
+      "origin": "backfill",
+      "first_seen": "2026-11-26",
+      "also_reported": [
+        {
+          "id": "0b379393e7",
+          "section_id": "07",
+          "section": "07 产业事件",
+          "date": "2026-11-26",
+          "time_raw": "11-26",
+          "title": "What the Absa and Vodacom South Africa deal means for customers",
+          "summary": "tech-ish 解析 Absa-Vodacom 合作细节：Vodacom 带入 4630 万用户与 Easy2Own 手机分期渠道，Absa 带入 1340 万客户和银行信贷能力，手机设备金融将成为核心场景之一。",
+          "url": "https://tech-ish.com/2026/11/26/absa-vodacom-banking-mobile-partnership/",
+          "source": "tech-ish",
+          "tags": [],
+          "is_core": false,
+          "origin": "backfill"
+        }
+      ],
+      "report_count": 2
     },
     {
       "id": "ff003cb216",

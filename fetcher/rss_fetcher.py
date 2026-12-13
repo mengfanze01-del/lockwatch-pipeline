@@ -8,6 +8,7 @@ MVP 用 stdlib xml.etree 解析 RSS/Atom，不依赖 feedparser，轻量快。
 """
 import datetime as dt
 import hashlib
+import html
 import http.client
 import json
 import re
@@ -32,6 +33,8 @@ RAW_DIR = ROOT / "raw"
 UA = "LockWatch/0.1 (+https://github.com/mengfanze01-del/lockwatch-pipeline)"
 TIMEOUT = 20
 SSL_CTX = ssl.create_default_context()
+CST = dt.timezone(dt.timedelta(hours=8))  # 不依赖 tzdata，CI 上也可用
+MAX_AGE_DAYS = 10  # Google News 等检索源会回吐数年前的旧闻，超窗直接丢弃
 
 
 def load_rss_sources():
@@ -48,6 +51,16 @@ def http_get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.1"})
     with urllib.request.urlopen(req, timeout=TIMEOUT, context=SSL_CTX) as r:
         return r.read()
+
+
+def clean_text(s):
+    """摘要去标签：Google News 等聚合源的 description 是 HTML，直接展示会露出源码。"""
+    if not s:
+        return s
+    s = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", s)
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = html.unescape(s)
+    return re.sub(r"\s+", " ", s).strip()
 
 
 def parse_feed(body):
@@ -87,12 +100,33 @@ def parse_feed(body):
                 d["published"] = (child.text or "").strip()
             elif name in ("description", "summary", "content"):
                 if "summary" not in d:
-                    d["summary"] = (child.text or "").strip()
+                    d["summary"] = clean_text(child.text or "")
             elif name == "guid":
                 d.setdefault("guid", (child.text or "").strip())
         if d.get("title") or d.get("link"):
             items.append(d)
     return items
+
+
+def parse_published(s):
+    """解析 RSS 的 pubDate / Atom published，统一转 CST 日期；解析不了返回 None。"""
+    if not s:
+        return None
+    s = s.strip()
+    d = None
+    try:
+        from email.utils import parsedate_to_datetime
+        d = parsedate_to_datetime(s)
+    except Exception:
+        try:
+            d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except Exception:
+            return None
+    if d is None:
+        return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=dt.timezone.utc)
+    return d.astimezone(CST)
 
 
 def canonicalize(url):
@@ -103,7 +137,7 @@ def canonicalize(url):
     return url.rstrip("?&")
 
 
-def fetch_one(src):
+def fetch_one(src, ref_date=None):
     url = src["url"]
     sid = src["id"]
     t0 = time.time()
@@ -118,11 +152,15 @@ def fetch_one(src):
         return {"source_id": sid, "ok": False, "err": f"parse: {e}", "items": []}
 
     rate = src.get("rate_limit", 50)
-    if rate and len(items) > rate:
-        items = items[:rate]
-
     enriched = []
+    dropped_old = 0
     for it in items:
+        pub = parse_published(it.get("published"))
+        if pub and ref_date:
+            age = (ref_date - pub.date()).days
+            if age > MAX_AGE_DAYS or age < -1:
+                dropped_old += 1
+                continue
         link = canonicalize(it.get("link", ""))
         title = it.get("title") or ""
         enriched.append({
@@ -132,29 +170,35 @@ def fetch_one(src):
             "source_lang": src.get("lang"),
             "source_tier": src.get("tier"),
             "fetched_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+            "published_date": pub.date().isoformat() if pub else "",
             "title": title,
             "url": link,
             "published": it.get("published", ""),
             "summary": it.get("summary", ""),
             "raw_id": hashlib.sha1(f"{sid}|{link or title}".encode("utf-8")).hexdigest()[:12],
         })
-    return {"source_id": sid, "ok": True, "items": enriched, "elapsed_ms": int((time.time()-t0)*1000)}
+    return {"source_id": sid, "ok": True, "items": enriched, "dropped_old": dropped_old,
+            "elapsed_ms": int((time.time()-t0)*1000)}
 
 
-def main(limit=None, date=None):
+def main(limit=None, date=None, only=None):
     date = date or dt.date.today().isoformat()
     out_dir = RAW_DIR / date
     out_dir.mkdir(parents=True, exist_ok=True)
 
     sources = load_rss_sources()
+    if only:
+        wanted = {x.strip() for x in only.split(",") if x.strip()}
+        sources = [s for s in sources if s["id"] in wanted]
     if limit:
         sources = sources[:limit]
 
+    ref_date = dt.date.fromisoformat(date)
     total_ok = 0
     total_items = 0
     report = []
     for src in sources:
-        res = fetch_one(src)
+        res = fetch_one(src, ref_date=ref_date)
         if res["ok"]:
             total_ok += 1
             total_items += len(res["items"])
@@ -162,10 +206,10 @@ def main(limit=None, date=None):
             with path.open("w", encoding="utf-8") as f:
                 for it in res["items"]:
                     f.write(json.dumps(it, ensure_ascii=False) + "\n")
-            print(f"[ok] {res['source_id']:35s} items={len(res['items']):3d} elapsed={res['elapsed_ms']}ms")
+            print(f"[ok] {res['source_id']:35s} items={len(res['items']):3d} dropped_old={res.get('dropped_old',0):3d} elapsed={res['elapsed_ms']}ms")
         else:
             print(f"[err] {res['source_id']:35s} {res['err']}")
-        report.append({"source_id": res["source_id"], "ok": res["ok"], "items": len(res.get("items") or []), "err": res.get("err"), "elapsed_ms": res.get("elapsed_ms")})
+        report.append({"source_id": res["source_id"], "ok": res["ok"], "items": len(res.get("items") or []), "dropped_old": res.get("dropped_old", 0), "err": res.get("err"), "elapsed_ms": res.get("elapsed_ms")})
 
     (out_dir / "_fetch_report.json").write_text(
         json.dumps({"date": date, "ok": total_ok, "total": len(sources), "items": total_items, "report": report}, ensure_ascii=False, indent=2),
@@ -182,5 +226,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=None, help="limit sources (MVP smoke test)")
     ap.add_argument("--date", type=str, default=None, help="override date (YYYY-MM-DD)")
+    ap.add_argument("--only", type=str, default=None, help="comma-separated source ids (补抓单源)")
     args = ap.parse_args()
-    main(limit=args.limit, date=args.date)
+    main(limit=args.limit, date=args.date, only=args.only)

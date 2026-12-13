@@ -57,6 +57,9 @@ jobs:
       - name: Merge into data/items.json
         run: python scripts/merge_candidates.py --date ${{ steps.date.outputs.run_date }}
 
+      - name: Cluster same-event reports
+        run: python scripts/cluster_events.py
+
       - name: Commit & push
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

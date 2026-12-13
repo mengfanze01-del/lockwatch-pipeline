@@ -16,6 +16,9 @@
 #                 tier2 = 权威研究机构 / 垂媒（IDC/Omdia/Counterpoint/GSMA/区域科技媒体）
 #                 tier3 = 知名财经媒体
 #                 同一事件优先取 tier 低者；关键结论和数据必须附来源链接
+#   brand_optional : 可选，默认 false。为 true 时 matcher 不要求命中手机品牌词，
+#                 只要求通过 business_relevance 业务强词闸门（用于垂直 fintech / 厂商 / 聚合检索源，
+#                 这类信源天然围绕锁机分期议题，而非某个手机品牌的发机/评测）
 #   notes       : 备注
 
 version: 1
@@ -388,6 +391,229 @@ sources:
     url: https://www.unlockboot.com/ar/
     enabled: true
     rate_limit: 50
+
+  # ============ 垂直信源：锁机 / 分期 / 金融普惠 ============
+  # 背景：既有信源以泛手机科技媒体为主（发机、评测、价格），业务强词命中率极低，
+  #       2026-12-07 起日常管道连续多日准入 0~1 条；真正产出锁机分期新闻的
+  #       非洲 / 印度 / 拉美 fintech 媒体、厂商博客与金融普惠政策缺位，故单列一组。
+  # 约定：
+  #   * brand_optional: true —— 不要求命中手机品牌词，只过 business_relevance 闸门；
+  #   * gn-* 为 Google News RSS 检索源（URL 内已烘焙检索式），用于覆盖没有稳定 RSS 的
+  #     区域媒体与语种；条目落到 news.google.com 的跳转链接，点击可还原原文；
+  #   * 失效记录（2026-12 实测）：TechCabal / Techpoint / Entrackr / FintechFutures 返回 403，
+  #     Nairametrics / Technext / WeeTracker / Rest of World 超时，M-KOPA / PayJoy 官网无 feed，
+  #     这些站点先由 gn-* 检索源间接覆盖，待其恢复或改版后再单列。
+  - id: gn-device-financing
+    name: Google News - device / managed financing
+    category: media
+    region: global
+    lang: en
+    fetch_type: rss
+    url: "https://news.google.com/rss/search?q=%22device%20financing%22%20OR%20%22device%20lock%22%20OR%20%22managed%20financing%22%20when:10d&hl=en-US&gl=US&ceid=US:en"
+    enabled: true
+    rate_limit: 60
+    brand_optional: true
+    notes: 锁机 / 分期核心议题全网检索
+
+  - id: gn-players
+    name: Google News - PayJoy / M-KOPA / Watu / Trustonic
+    category: media
+    region: global
+    lang: en
+    fetch_type: rss
+    url: "https://news.google.com/rss/search?q=PayJoy%20OR%20%22M-KOPA%22%20OR%20%22Watu%20Credit%22%20OR%20Trustonic%20when:10d&hl=en-US&gl=US&ceid=US:en"
+    enabled: true
+    rate_limit: 60
+    brand_optional: true
+    notes: 锁机分期赛道头部玩家动态
+
+  - id: gn-africa-installment
+    name: Google News - Africa phone installment
+    category: media
+    region: mea
+    lang: en
+    fetch_type: rss
+    url: "https://news.google.com/rss/search?q=(Kenya%20OR%20Nigeria%20OR%20%22South%20Africa%22)%20(phone%20OR%20smartphone)%20(installment%20OR%20financing%20OR%20lock)%20when:10d&hl=en-GB&gl=ZA&ceid=ZA:en"
+    enabled: true
+    rate_limit: 60
+    brand_optional: true
+    notes: 非洲主要 PAYG 市场（肯尼亚 / 尼日利亚 / 南非）
+
+  - id: gn-india-emi
+    name: Google News - India smartphone EMI
+    category: media
+    region: in
+    lang: en
+    fetch_type: rss
+    url: "https://news.google.com/rss/search?q=India%20smartphone%20EMI%20installment%20when:10d&hl=en-IN&gl=IN&ceid=IN:en"
+    enabled: true
+    rate_limit: 60
+    brand_optional: true
+    notes: 印度 EMI / 零首付分期
+
+  - id: gn-latam-phone-financing
+    name: Google News - LatAm financiamiento celular
+    category: media
+    region: latam
+    lang: es
+    fetch_type: rss
+    url: "https://news.google.com/rss/search?q=celular%20(financiamiento%20OR%20cuotas%20OR%20%22bloqueo%20de%20dispositivo%22)%20when:10d&hl=es-419&gl=MX&ceid=MX:es-419"
+    enabled: true
+    rate_limit: 60
+    brand_optional: true
+    notes: 拉西西语市场分期 / 锁定动态
+
+  - id: gn-thai-installment
+    name: Google News - ผ่อนมือถือ (Thailand)
+    category: media
+    region: th
+    lang: th
+    fetch_type: rss
+    url: "https://news.google.com/rss/search?q=%E0%B8%9C%E0%B9%88%E0%B8%AD%E0%B8%99%20%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%96%E0%B8%B7%E0%B8%AD%20when:10d&hl=th&gl=TH&ceid=TH:th"
+    enabled: true
+    rate_limit: 60
+    brand_optional: true
+    notes: 泰国手机分期 / 逾期催收
+
+  - id: gn-zh-phone-installment
+    name: Google News - 手机分期 / 锁机
+    category: media
+    region: global
+    lang: zh
+    fetch_type: rss
+    url: "https://news.google.com/rss/search?q=%E6%89%8B%E6%9C%BA%20%E5%88%86%E6%9C%9F%20%E9%94%81%E6%9C%BA%20when:10d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    enabled: true
+    rate_limit: 60
+    brand_optional: true
+    notes: 中文财经 / 科技媒体分期与锁机议题
+
+  - id: gn-ru-installment
+    name: Google News - рассрочка смартфон
+    category: media
+    region: ru
+    lang: ru
+    fetch_type: rss
+    url: "https://news.google.com/rss/search?q=%D1%80%D0%B0%D1%81%D1%81%D1%80%D0%BE%D1%87%D0%BA%D0%B0%20%D1%81%D0%BC%D0%B0%D1%80%D1%82%D1%84%D0%BE%D0%BD%20%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20when:10d&hl=ru&gl=RU&ceid=RU:ru"
+    enabled: true
+    rate_limit: 60
+    brand_optional: true
+    notes: 俄语市场分期与锁定
+
+  - id: businessday-ng
+    name: BusinessDay Nigeria
+    category: media
+    region: mea
+    lang: en
+    fetch_type: rss
+    url: https://businessday.ng/feed/
+    enabled: true
+    rate_limit: 40
+    brand_optional: true
+    notes: 尼日利亚财经日报名，fintech / 消费信贷报道为主
+
+  - id: vanguard-ng
+    name: Vanguard Nigeria
+    category: media
+    region: mea
+    lang: en
+    fetch_type: rss
+    url: https://www.vanguardngr.com/feed/
+    enabled: true
+    rate_limit: 40
+    brand_optional: true
+
+  - id: tribune-ng
+    name: Nigerian Tribune
+    category: media
+    region: mea
+    lang: en
+    fetch_type: rss
+    url: https://tribuneonlineng.com/feed/
+    enabled: true
+    rate_limit: 40
+    brand_optional: true
+
+  - id: inc42
+    name: Inc42 (India startups / fintech)
+    category: media
+    region: in
+    lang: en
+    fetch_type: rss
+    url: https://inc42.com/feed/
+    enabled: true
+    rate_limit: 50
+    brand_optional: true
+
+  - id: latamlist
+    name: LatamList
+    category: media
+    region: latam
+    lang: en
+    fetch_type: rss
+    url: https://latamlist.com/feed/
+    enabled: true
+    rate_limit: 40
+    brand_optional: true
+    notes: 拉美创业 / 金融科技融资
+
+  - id: techish-kenya
+    name: Tech-ish (Kenya)
+    category: media
+    region: mea
+    lang: en
+    fetch_type: rss
+    url: https://www.tech-ish.com/feed/
+    enabled: true
+    rate_limit: 40
+    brand_optional: true
+
+
+  - id: trustonic-blog
+    name: Trustonic Blog
+    category: official
+    region: global
+    lang: en
+    fetch_type: rss
+    url: https://www.trustonic.com/feed/
+    enabled: true
+    rate_limit: 40
+    brand_optional: true
+    notes: 锁机技术供应商（device locking / secured credit）
+
+
+  - id: fintechtimes
+    name: The Fintech Times
+    category: media
+    region: global
+    lang: en
+    fetch_type: rss
+    url: https://thefintechtimes.com/feed/
+    enabled: true
+    rate_limit: 40
+    brand_optional: true
+
+  - id: pymnts
+    name: PYMNTS
+    category: media
+    region: global
+    lang: en
+    fetch_type: rss
+    url: https://www.pymnts.com/feed/
+    enabled: true
+    rate_limit: 40
+    brand_optional: true
+    notes: 支付 / 消费信贷垂直媒体
+
+  - id: techcrunch-fintech
+    name: TechCrunch Fintech
+    category: media
+    region: global
+    lang: en
+    fetch_type: rss
+    url: https://techcrunch.com/category/fintech/feed/
+    enabled: true
+    rate_limit: 40
+    brand_optional: true
 
   # ============ 社交媒体 / 短视频 ============
   - id: x-search-brand
@@ -805,6 +1031,8 @@ tier_map:
       - nbtc-th
       - anatel-br
       - rostest-ru
+      - watu-africa
+      - trustonic-blog
     external_tier1_sources:  # 非当前 sources 列表,待新增
       - "PayJoy Newsroom"
       - "Samsung Newsroom India"
@@ -844,6 +1072,23 @@ tier_map:
       - alarabiya-tech
       - aitnews
       - unlockboot-ar
+      - gn-device-financing
+      - gn-players
+      - gn-africa-installment
+      - gn-india-emi
+      - gn-latam-phone-financing
+      - gn-thai-installment
+      - gn-zh-phone-installment
+      - gn-ru-installment
+      - businessday-ng
+      - vanguard-ng
+      - tribune-ng
+      - inc42
+      - latamlist
+      - techish-kenya
+      - gsma-m4d
+      - fintechtimes
+      - pymnts
     external_tier2_sources:  # 待新增
       - "IDC"
       - "Omdia"

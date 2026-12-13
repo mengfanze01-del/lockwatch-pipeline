@@ -23,8 +23,16 @@ if str(ROOT) not in sys.path:
 from matcher import relevance_gate
 
 KW_YAML = ROOT / "configs" / "keywords.yaml"
+SOURCES_YAML = ROOT / "configs" / "sources.yaml"
 RAW_DIR = ROOT / "raw"
 MATCHED_DIR = ROOT / "matched"
+
+
+def load_brand_optional():
+    """垂直信源（fintech / 厂商 / 聚合检索）不围绕手机品牌发稿，
+    配置 brand_optional: true 后免品牌词，只过业务强词闸门。"""
+    cfg = yaml.safe_load(SOURCES_YAML.read_text(encoding="utf-8")) or {}
+    return {s["id"] for s in cfg.get("sources", []) if s.get("brand_optional")}
 
 
 def load_keywords():
@@ -90,20 +98,21 @@ def find_hits(text, terms):
     return hits
 
 
-def match_item(it, kw):
+def match_item(it, kw, brand_optional=None):
     text = f"{it.get('title','')} {it.get('summary','')}"
     brand_hits = {}
     for brand_id, meta in kw["brands"].items():
         hs = find_hits(text, meta["terms"])
         if hs:
             brand_hits[brand_id] = hs
-    if not brand_hits:
+    optional = bool(brand_optional) and it.get("source_id") in brand_optional
+    if not brand_hits and not optional:
         return None
     topic_hits = find_hits(text, kw["topics"])
     security_hits = find_hits(text, kw["security"])
     players_hits = find_hits(text, kw["players"])
-    # 规则：brand AND (topic OR security)
-    if not (topic_hits or security_hits):
+    # 规则：brand AND (topic OR security)；垂直源免品牌词，直接由业务闸门决定
+    if not optional and not (topic_hits or security_hits):
         return None
     # 第二道闸：业务相关度（标题 OR 正文 OR 评论任一命中即入库）
     rel = relevance_gate.evaluate(
@@ -131,7 +140,8 @@ def main(date=None):
     out_path = MATCHED_DIR / f"{date}.jsonl"
 
     kw = load_keywords()
-    print(f"loaded: brands={len(kw['brands'])} topics={len(kw['topics'])} security={len(kw['security'])} players={len(kw['players'])}")
+    brand_optional = load_brand_optional()
+    print(f"loaded: brands={len(kw['brands'])} topics={len(kw['topics'])} security={len(kw['security'])} players={len(kw['players'])} brand_optional_sources={len(brand_optional)}")
 
     total = 0
     matched = 0
@@ -144,7 +154,7 @@ def main(date=None):
             for line in jsonl.open("r", encoding="utf-8"):
                 it = json.loads(line)
                 total += 1
-                hit = match_item(it, kw)
+                hit = match_item(it, kw, brand_optional)
                 if not hit:
                     continue
                 matched += 1

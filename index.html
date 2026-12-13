@@ -164,6 +164,15 @@
   .mod-empty{padding:18px 0;color:var(--ink-4);font-size:12.5px;text-align:center;font-family:var(--mono);letter-spacing:.06em;text-transform:uppercase}
   .row.bgrow{opacity:.62}
   .tag-bg{background:#eee6d8;color:#8a5a00}
+  .tag-multi{background:#eef1f6;color:#3b5478;border-color:#c9d3e2}
+  .drawer-also{padding:0 26px 22px;font-family:var(--sans)}
+  .drawer-also .also-head{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-4);border-top:1px solid var(--line);padding-top:14px;margin-bottom:10px}
+  .also-row{display:grid;grid-template-columns:52px 130px 1fr 20px;gap:8px;align-items:baseline;padding:5px 0;border-bottom:1px dashed var(--line);font-size:12.5px;color:var(--ink-2)}
+  .also-date{font-family:var(--mono);color:var(--ink-4);font-size:11px}
+  .also-src{color:var(--ink-3)}
+  .also-title{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .also-row a{color:var(--accent);text-decoration:none}
+  .src-none{color:var(--ink-4);font-size:10px}
   .load-error{margin:0 0 18px;padding:12px 14px;border:1px solid #d9b3ae;background:#fdf1ef;color:#8c2214;font-size:13px;border-radius:3px}
 </style>
 </head>
@@ -328,6 +337,7 @@
   </div>
   <div class="drawer-tags" id="drawerTags"></div>
   <div class="drawer-body" id="drawerBody">—</div>
+  <div class="drawer-also" id="drawerAlso"></div>
   <div class="drawer-foot">
     <button class="btn lg" id="drawerCloseBtn">关闭</button>
     <a class="btn primary lg" id="drawerOrig" target="_blank" rel="noopener noreferrer">↗ 原文链接</a>
@@ -356,6 +366,13 @@
   function esc(s){
     return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   }
+  // RSS/聚合源摘要可能夹带 HTML（img/链接），渲染前统一转纯文本
+  function plainText(s){
+    if(!s) return '';
+    const d = document.createElement('div');
+    d.innerHTML = String(s);
+    return (d.textContent || '').replace(/\s+/g, ' ').trim();
+  }
   function mmdd(d){ return (d || '').slice(5, 10); }
   function dayNum(d){ return Date.parse((d || '') + 'T00:00:00+08:00') || 0; }
 
@@ -372,18 +389,22 @@
 
   function rowHTML(it){
     const time = /^\d{2}-\d{2}/.test(it.time_raw || '') ? it.time_raw : mmdd(it.date);
+    const title = plainText(it.title);
+    const summary = plainText(it.summary);
     const tags = (it.tags || []).slice(0, 3).map(t => `<span class="tag">${esc(t)}</span>`).join('');
     const core = it.is_core && !(it.tags || []).includes('核心要点') ? '<span class="tag">核心要点</span>' : '';
     const bg = it.origin === 'weekly_background' ? '<span class="tag tag-bg">背景资料</span>' : '';
+    const n = (it.also_reported || []).length;
+    const multi = n ? `<span class="tag tag-multi">${n + 1} 家媒体</span>` : '';
     const act = it.url ? `<button class="btn" data-act="orig" title="原文链接">↗ 原文链接</button>` : '';
     return `<div class="row${it.origin === 'weekly_background' ? ' bgrow' : ''}" data-id="${esc(it.id)}" data-date="${esc(it.date)}">
       <div class="r-time">${esc(time)}</div>
       <div class="r-body">
-        <div class="r-title" title="${esc(it.title)}">${esc(it.title)}</div>
-        <div class="r-summary" title="${esc(it.summary)}">${esc(it.summary)}</div>
+        <div class="r-title" title="${esc(title)}">${esc(title)}</div>
+        <div class="r-summary" title="${esc(summary)}">${esc(summary)}</div>
       </div>
       <div class="r-src" data-url="${esc(it.url || '')}">${esc(it.source || '—')}</div>
-      <div class="r-tags">${bg}${core}${tags}</div>
+      <div class="r-tags">${bg}${core}${multi}${tags}</div>
       <div class="r-act">${act}</div>
     </div>`;
   }
@@ -542,7 +563,7 @@
   function openDrawer(row){
     const it = BYID.get(row.dataset.id);
     if(!it) return;
-    const title = it.title || '';
+    const title = plainText(it.title || '');
     document.getElementById('drawerTitle').textContent = title;
     document.getElementById('drawerMod').textContent = (SECTIONS.find(s => s[0] === it.section_id) || [,'—'])[1];
     document.getElementById('drawerTime').textContent = it.time_raw || mmdd(it.date);
@@ -551,13 +572,37 @@
     const tags = (it.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join('') +
       (it.origin === 'weekly_background' ? '<span class="tag tag-bg">背景资料（周报引用）</span>' : '');
     document.getElementById('drawerTags').innerHTML = tags;
-    const summary = it.summary || '';
+    const summary = plainText(it.summary || '');
     document.getElementById('drawerBody').innerHTML = summary
       ? summary.split(/。\s*/).filter(Boolean).map(p => `<p style="margin:0 0 12px">${esc(p)}。</p>`).join('')
       : '<p style="color:var(--ink-4)">无摘要。</p>';
     const orig = document.getElementById('drawerOrig');
     if(it.url){ orig.href = it.url; orig.style.display = ''; }
     else { orig.removeAttribute('href'); orig.style.display = 'none'; }
+
+    // 同一事件的多家媒体报道清单
+    const also = it.also_reported || [];
+    const alsoEl = document.getElementById('drawerAlso');
+    if(alsoEl){
+      if(!also.length){
+        alsoEl.innerHTML = '';
+      }else{
+        const rows = also.map(a => {
+          const link = a.url
+            ? `<a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">↗</a>`
+            : '<span class="src-none">无链接</span>';
+          return `<div class="also-row">
+            <span class="also-date">${esc(mmdd(a.date))}</span>
+            <span class="also-src">${esc(a.source || '—')}</span>
+            <span class="also-title" title="${esc(a.title)}">${esc(a.title)}</span>
+            ${link}
+          </div>`;
+        }).join('');
+        const first = it.first_seen && it.first_seen !== it.date ? `首发 ${esc(it.first_seen)} · ` : '';
+        alsoEl.innerHTML = `<div class="also-head">同一事件共 ${also.length + 1} 家媒体报道（${first}最新 ${esc(it.date)}）</div>${rows}`;
+      }
+    }
+
     document.getElementById('drawer').classList.add('open');
     document.getElementById('drawerMask').classList.add('open');
     document.getElementById('drawer').setAttribute('aria-hidden', 'false');

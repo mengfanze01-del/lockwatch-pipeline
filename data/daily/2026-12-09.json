@@ -1,26 +1,7 @@
 {
   "date": "2026-12-09",
-  "count": 5,
+  "count": 2,
   "items": [
-    {
-      "id": "414747f06e",
-      "section_id": "01",
-      "section": "01 今日信息流",
-      "date": "2026-12-09",
-      "time_raw": "12-08",
-      "title": "Apple Managed Financing 南非上线：逾期付款贷款方可限制 iPhone 应用，核心应用保留",
-      "summary": "Apple 12月7-8日在南非等市场推出 Managed Financing 分期购机模式（iPhone 15 及更新机型），购机时经销商将设备注册进 Managed Financing；逾期还款后贷款方可将设备置入 Restricted Mode 限制部分应用与功能，Phone、Messages、Settings、Wallet 等约 11 个核心应用保留，还清贷款后移除限制。媒体将其与 Android 侧 Samsung Knox Guard / Google DMAPI 对比，视为 iOS 生态首次官方支持分期锁机，后续将扩展至更多市场。",
-      "url": "https://cybernews.com/tech/apple-iphone-financing-option-locked-apps/",
-      "source": "Cybernews",
-      "tags": [
-        "Apple",
-        "Managed Financing",
-        "南非"
-      ],
-      "is_core": true,
-      "origin": "llm",
-      "has_numbers": true
-    },
     {
       "id": "48b97e974d",
       "section_id": "05",
@@ -58,38 +39,6 @@
       "is_core": false,
       "origin": "llm",
       "has_numbers": true
-    },
-    {
-      "id": "2465530d40",
-      "section_id": "06",
-      "section": "06 技术与产品",
-      "date": "2026-12-09",
-      "time_raw": "12-09",
-      "title": "Кредиторы смогут ограничивать функции iPhone при пропуске платежа",
-      "summary": "<p>В программе Managed Financing участвуют iPhone 15 и более поздние модели. После погашения долга со смартфона удалят средства, позволяющие включить ограниченный режим.</p><p>Apple запустила в&nbsp;ЮАР программу Managed Financing, которая позволяет купить новый iPhone с&nbsp;оплатой по частям. Если покупатель пропустит платеж, кредитор может ограничить доступ к&nbsp;некоторым приложениям и&nbsp;функциям смартфона. Как <a href=\"https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/\">сообщает</a> 9to5Mac, в&nbsp;ближайшие месяцы ожидается запуск программы и&nbsp;на других рынках.</p><p>Программа распространяется на новые iPhone 15 и&nbsp;более поздние модели. Финансирование оформляют у&nbsp;продавцов, которые участвуют в&nbsp;программе и&nbsp;сотрудничают с&nbsp;одобренными кредиторами. Если кредитор одобрит заявку, продавец подключит смартфон к&nbsp;Managed Financing еще до того, как покупатель начнет его настраивать. Устройство останется в&nbsp;программе на весь срок договора.</p><p>Для ограничения доступа предусмотрен программный режим Restricted Mode. Даже если кредитор его включит, на iPhone по-прежнему будут доступны &laquo;Телефон&raquo;, &laquo;Сообщения&raquo;, &laquo;Настройки&raquo;, App Store, приложение &laquo;Поддержка Apple&raquo;, &laquo;Часы&raquo;, &laquo;Здоровье&raquo;, &laquo;Дом&raquo;, &laquo;Лупа&raquo;, &laquo;Пароли&raquo; и&nbsp;Wallet.</p><p>После того как покупатель выполнит обязательства по договору, со смартфона удалят программные средства, которые позволяют включить Restricted Mode.</p><p>Еще один вариант приобретения техники с&nbsp;ежемесячными платежами&nbsp;&mdash; <a href=\"https://hi-tech.mail.ru/news/151705-apple-zapustit-podpisku-na-iphone/\">программа Apple Upgrade</a>, о&nbsp;подготовке которой сообщал Hi-Tech Mail со ссылкой на Bloomberg: для iPhone предусматривался договор на 24 месяца с&nbsp;возможностью выкупа или замены устройства.</p>",
-      "url": "https://hi-tech.mail.ru/news/162867-apple-ogranichit-funktsii-iphone-pri-propuske-platezha-v-yuar/",
-      "source": "Hi-Tech Mail.ru",
-      "tags": [
-        "ru"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": true
-    },
-    {
-      "id": "2003ef889b",
-      "section_id": "06",
-      "section": "06 技术与产品",
-      "date": "2026-12-09",
-      "time_raw": "12-09",
-      "title": "Apple's iPhone Managed Financing: What a Missed Payment Can Restrict",
-      "summary": "TechRepublic 解读苹果 Managed Financing：分期购机的还款履约与设备权限绑定，逾期后贷款方可将 iPhone 切入受限模式、限制应用与功能；目前仅南非合作经销商落地，苹果暂未公布其他市场时间表。",
-      "url": "https://www.techrepublic.com/article/news-apple-iphone-managed-financing-restricted-mode/",
-      "source": "TechRepublic",
-      "tags": [],
-      "is_core": false,
-      "origin": "search_backfill",
-      "has_numbers": false
     }
   ]
 }
