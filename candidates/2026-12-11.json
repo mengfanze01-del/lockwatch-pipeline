@@ -1,105 +1,172 @@
 {
-  "date": "2026-12-11",
-  "input": 2,
-  "dropped_duplicate": 0,
-  "dropped_exclusion": 0,
-  "dropped_irrelevant": 0,
-  "downgraded_no_numbers": 1,
-  "accepted": 2,
-  "accepted_hit_in": {
-    "title": 2,
-    "body": 2
+ "date": "2026-12-11",
+ "input": 8,
+ "dropped_duplicate": 0,
+ "dropped_exclusion": 0,
+ "dropped_irrelevant": 0,
+ "downgraded_no_numbers": 1,
+ "accepted": 8,
+ "accepted_hit_in": {
+  "title": 2,
+  "body": 2
+ },
+ "by_section": {
+  "06": 4,
+  "01": 4
+ },
+ "items": [
+  {
+   "id": "bb8dc517c2",
+   "section_id": "06",
+   "date": "2026-12-11",
+   "time_raw": "12-11",
+   "title": "Apple's Managed Financing will let lenders restrict your phone if you miss payments",
+   "summary": "\"Managed Financing\" is only available from participating resellers in South Africa for now.",
+   "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
+   "source": "Engadget Mobile",
+   "source_tier": null,
+   "region": "global",
+   "lang": "en",
+   "brand_hits": {
+    "apple": [
+     "Apple",
+     "Apple",
+     "Apple",
+     "Apple",
+     "Apple",
+     "Apple"
+    ]
+   },
+   "relevance_hit_in": {
+    "hit_in": [
+     "title",
+     "body"
+    ],
+    "title_hits": [
+     "managed financing"
+    ],
+    "body_hits": [
+     "managed financing"
+    ],
+    "comment_hits": []
+   },
+   "has_numbers": false,
+   "origin": "fetcher"
   },
-  "by_section": {
-    "06": 2
+  {
+   "id": "10b17f307b",
+   "section_id": "06",
+   "date": "2026-12-11",
+   "time_raw": "12-11",
+   "title": "Apple’s new iPhone feature can block most apps if you miss an installment payment",
+   "summary": "<img width=\"300\" height=\"169\" src=\"https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-300x169.jpg?x77172\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"iPhone home screen showing app not allowed alerts due to restricted access from financing.\" loading=\"lazy\" style=\"display: block; margin: auto; margin-bottom: 5px;max-width: 100%;\" link_thumbnail=\"\" srcset=\"https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-300x169.jpg 300w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1024x576.jpg 1024w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-768x432.jpg 768w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1536x864.jpg 1536w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-696x392.jpg 696w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1068x601.jpg 1068w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-747x420.jpg 747w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment.jpg 1920w\" sizes=\"(max-width: 300px) 100vw, 300px\" /><p>According to an Apple support document, the Managed Financing feature is available on iPhone 15 and later models running iOS 27.2 or newer.</p>\n<p>The post <a rel=\"nofollow\" href=\"https://www.gizmochina.com/2026/12/10/apples-new-iphone-feature-can-block-most-apps-if-you-miss-an-installment-payment/\">Apple&#8217;s new iPhone feature can block most apps if you miss an installment payment</a> appeared first on <a rel=\"nofollow\" href=\"https://www.gizmochina.com\">Gizmochina</a>.</p>",
+   "url": "https://www.gizmochina.com/2026/12/10/apples-new-iphone-feature-can-block-most-apps-if-you-miss-an-installment-payment/",
+   "source": "Gizmochina",
+   "source_tier": null,
+   "region": "global",
+   "lang": "en",
+   "brand_hits": {
+    "apple": [
+     "Apple",
+     "iPhone",
+     "iOS",
+     "iPhone",
+     "iOS",
+     "Apple",
+     "iPhone",
+     "Apple",
+     "iPhone",
+     "Apple",
+     "iPhone",
+     "Apple",
+     "iPhone",
+     "Apple",
+     "iPhone",
+     "iOS"
+    ]
+   },
+   "relevance_hit_in": {
+    "hit_in": [
+     "title",
+     "body"
+    ],
+    "title_hits": [
+     "installment payment"
+    ],
+    "body_hits": [
+     "managed financing",
+     "installment payment"
+    ],
+    "comment_hits": []
+   },
+   "has_numbers": true,
+   "origin": "fetcher"
   },
-  "items": [
-    {
-      "id": "bb8dc517c2",
-      "section_id": "06",
-      "date": "2026-12-11",
-      "time_raw": "12-11",
-      "title": "Apple's Managed Financing will let lenders restrict your phone if you miss payments",
-      "summary": "\"Managed Financing\" is only available from participating resellers in South Africa for now.",
-      "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
-      "source": "Engadget Mobile",
-      "source_tier": null,
-      "region": "global",
-      "lang": "en",
-      "brand_hits": {
-        "apple": [
-          "Apple",
-          "Apple",
-          "Apple",
-          "Apple",
-          "Apple",
-          "Apple"
-        ]
-      },
-      "relevance_hit_in": {
-        "hit_in": [
-          "title",
-          "body"
-        ],
-        "title_hits": [
-          "managed financing"
-        ],
-        "body_hits": [
-          "managed financing"
-        ],
-        "comment_hits": []
-      },
-      "has_numbers": false,
-      "origin": "fetcher"
-    },
-    {
-      "id": "10b17f307b",
-      "section_id": "06",
-      "date": "2026-12-11",
-      "time_raw": "12-11",
-      "title": "Apple’s new iPhone feature can block most apps if you miss an installment payment",
-      "summary": "<img width=\"300\" height=\"169\" src=\"https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-300x169.jpg?x77172\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"iPhone home screen showing app not allowed alerts due to restricted access from financing.\" loading=\"lazy\" style=\"display: block; margin: auto; margin-bottom: 5px;max-width: 100%;\" link_thumbnail=\"\" srcset=\"https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-300x169.jpg 300w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1024x576.jpg 1024w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-768x432.jpg 768w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1536x864.jpg 1536w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-696x392.jpg 696w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1068x601.jpg 1068w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-747x420.jpg 747w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment.jpg 1920w\" sizes=\"(max-width: 300px) 100vw, 300px\" /><p>According to an Apple support document, the Managed Financing feature is available on iPhone 15 and later models running iOS 27.2 or newer.</p>\n<p>The post <a rel=\"nofollow\" href=\"https://www.gizmochina.com/2026/12/10/apples-new-iphone-feature-can-block-most-apps-if-you-miss-an-installment-payment/\">Apple&#8217;s new iPhone feature can block most apps if you miss an installment payment</a> appeared first on <a rel=\"nofollow\" href=\"https://www.gizmochina.com\">Gizmochina</a>.</p>",
-      "url": "https://www.gizmochina.com/2026/12/10/apples-new-iphone-feature-can-block-most-apps-if-you-miss-an-installment-payment/",
-      "source": "Gizmochina",
-      "source_tier": null,
-      "region": "global",
-      "lang": "en",
-      "brand_hits": {
-        "apple": [
-          "Apple",
-          "iPhone",
-          "iOS",
-          "iPhone",
-          "iOS",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "iOS"
-        ]
-      },
-      "relevance_hit_in": {
-        "hit_in": [
-          "title",
-          "body"
-        ],
-        "title_hits": [
-          "installment payment"
-        ],
-        "body_hits": [
-          "managed financing",
-          "installment payment"
-        ],
-        "comment_hits": []
-      },
-      "has_numbers": true,
-      "origin": "fetcher"
-    }
-  ]
+  {
+   "id": "db919da83e",
+   "section_id": "01",
+   "date": "2026-12-11",
+   "time_raw": "12-11",
+   "title": "Apple's new 'managed financing' will disable iPhone apps if you don't pay on time",
+   "summary": "The Verge：通过 Managed Financing 购买的 iPhone 在逾期后可能进入 Restricted Mode，大量应用被禁用；该计划不取代现有分期渠道，南非先上线、拟拓展更多市场。",
+   "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
+   "source": "The Verge",
+   "origin": "search_backfill"
+  },
+  {
+   "id": "3f76650e6f",
+   "section_id": "06",
+   "date": "2026-12-11",
+   "time_raw": "12-11",
+   "title": "Forgot To Pay Your iPhone's Monthly Installment? Apple Can Lock You Out Of Apps",
+   "summary": "BGR 详解 Managed Financing 的锁定逻辑：逾期后贷款方可远程禁用大部分应用（电话/短信等核心功能保留），该计划与 Apple Card 分期、iPhone Upgrade Program 并行、互不替代。",
+   "url": "https://www.bgr.com/2344123/forgot-to-pay-iphone-installment-apple-managed-financing-lock-apps/",
+   "source": "BGR",
+   "origin": "search_backfill"
+  },
+  {
+   "id": "11ada4d9cc",
+   "section_id": "01",
+   "date": "2026-12-11",
+   "time_raw": "12-11",
+   "title": "苹果推出托管式分期购iPhone机制，逾期未还款手机将受限",
+   "summary": "界面新闻：苹果 Managed Financing 把还款履约与设备系统权限绑定，现阶段仅南非合作经销商落地（iPhone 15 及更新机型）；苹果销售人员回应国内是否推出尚无计划，并提示远程锁机后手机内数字资产访问受影响。",
+   "url": "https://www.jiemian.com/article/15434996.html",
+   "source": "界面新闻",
+   "origin": "search_backfill"
+  },
+  {
+   "id": "94535709f1",
+   "section_id": "01",
+   "date": "2026-12-11",
+   "time_raw": "12-11",
+   "title": "分期逾期将锁定应用！苹果推出托管融资，iPhone开启受限模式",
+   "summary": "环球网科技（据 Engadget）：苹果官方文档披露托管式融资（Managed Financing）分期购机功能，用户还款逾期后合作贷款机构可远程限制 iPhone 部分应用。",
+   "url": "https://www.163.com/dy/article/LDSAQAI10514R9OJ.html",
+   "source": "环球网（网易）",
+   "origin": "search_backfill"
+  },
+  {
+   "id": "80c1b7089c",
+   "section_id": "06",
+   "date": "2026-12-11",
+   "time_raw": "12-11",
+   "title": "苹果iPhone推出分期\"受限模式\"：逾期可锁App 恢复出厂也无法解除",
+   "summary": "快科技：苹果官方支持文档介绍托管分期方案，逾期后 iPhone 置入受限模式禁用部分 App 和功能；受限模式与设备绑定，恢复出厂设置也无法解除，需还清欠款由贷款方解锁。",
+   "url": "https://www.163.com/dy/article/LDS78BN50511CPVM.html",
+   "source": "快科技（网易）",
+   "origin": "search_backfill"
+  },
+  {
+   "id": "d48de1d6cf",
+   "section_id": "01",
+   "date": "2026-12-11",
+   "time_raw": "12-11",
+   "title": "苹果推出托管式融资iPhone分期机制：逾期不还款手机部分功能将受限",
+   "summary": "凤凰网科技（据 The Verge、MacRumors）：苹果推出 Managed Financing 全新 iPhone 分期购机机制，逾期未还款手机部分功能将受限，与传统分期购机的设备权限控制方式不同。",
+   "url": "https://tech.ifeng.com/c/8yl6xkEhIzI",
+   "source": "凤凰网科技",
+   "origin": "search_backfill"
+  }
+ ]
 }

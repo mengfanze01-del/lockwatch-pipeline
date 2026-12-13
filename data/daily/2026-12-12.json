@@ -1,5 +1,21 @@
 {
   "date": "2026-12-12",
-  "count": 0,
-  "items": []
+  "count": 1,
+  "items": [
+    {
+      "id": "30e7b39808",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-12-12",
+      "time_raw": "12-12",
+      "title": "苹果推托管式融资方案，逾期可远程限制iPhone应用",
+      "summary": "新浪财经：苹果托管式融资（Managed Financing）方案已在南非部分授权经销商上线，逾期后贷款方可远程限制 iPhone 应用；产品价格上涨背景下苹果以融资工具降低新机购买门槛。",
+      "url": "https://t.cj.sina.cn/articles/view/1887344341/707e96d504001yv74",
+      "source": "新浪财经",
+      "tags": [],
+      "is_core": false,
+      "origin": "search_backfill",
+      "has_numbers": false
+    }
+  ]
 }

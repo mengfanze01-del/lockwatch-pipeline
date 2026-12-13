@@ -1,12 +1,26 @@
 {
-  "date": "2026-12-09",
-  "input": 0,
-  "dropped_duplicate": 0,
-  "dropped_exclusion": 0,
-  "dropped_irrelevant": 0,
-  "downgraded_no_numbers": 0,
-  "accepted": 0,
-  "accepted_hit_in": {},
-  "by_section": {},
-  "items": []
+ "date": "2026-12-09",
+ "input": 1,
+ "dropped_duplicate": 0,
+ "dropped_exclusion": 0,
+ "dropped_irrelevant": 0,
+ "downgraded_no_numbers": 0,
+ "accepted": 1,
+ "accepted_hit_in": {},
+ "by_section": {
+  "06": 1
+ },
+ "items": [
+  {
+   "id": "2003ef889b",
+   "section_id": "06",
+   "date": "2026-12-09",
+   "time_raw": "12-09",
+   "title": "Apple's iPhone Managed Financing: What a Missed Payment Can Restrict",
+   "summary": "TechRepublic 解读苹果 Managed Financing：分期购机的还款履约与设备权限绑定，逾期后贷款方可将 iPhone 切入受限模式、限制应用与功能；目前仅南非合作经销商落地，苹果暂未公布其他市场时间表。",
+   "url": "https://www.techrepublic.com/article/news-apple-iphone-managed-financing-restricted-mode/",
+   "source": "TechRepublic",
+   "origin": "search_backfill"
+  }
+ ]
 }

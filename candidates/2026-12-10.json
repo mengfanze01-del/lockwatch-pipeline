@@ -1,12 +1,38 @@
 {
-  "date": "2026-12-10",
-  "input": 0,
-  "dropped_duplicate": 0,
-  "dropped_exclusion": 0,
-  "dropped_irrelevant": 0,
-  "downgraded_no_numbers": 0,
-  "accepted": 0,
-  "accepted_hit_in": {},
-  "by_section": {},
-  "items": []
+ "date": "2026-12-10",
+ "input": 2,
+ "dropped_duplicate": 0,
+ "dropped_exclusion": 0,
+ "dropped_irrelevant": 0,
+ "downgraded_no_numbers": 0,
+ "accepted": 2,
+ "accepted_hit_in": {},
+ "by_section": {
+  "06": 1,
+  "05": 1
+ },
+ "items": [
+  {
+   "id": "3284480552",
+   "section_id": "06",
+   "date": "2026-12-10",
+   "time_raw": "12-10",
+   "title": "Apple Managed Financing lets lenders lock iPhone apps over missed payments",
+   "summary": "MLQ.ai 分析：苹果推出设备级分期管控框架 Managed Financing，授权经销商联合贷款机构供货，逾期即远程锁定部分应用，核心应用保留；被视为苹果切入新兴市场设备融资的基础设施。",
+   "url": "https://mlq.ai/news/apple-managed-financing-lets-lenders-lock-iphone-apps-over-missed-payments/",
+   "source": "MLQ.ai",
+   "origin": "search_backfill"
+  },
+  {
+   "id": "f9074c1138",
+   "section_id": "05",
+   "date": "2026-12-10",
+   "time_raw": "12-10",
+   "title": "苹果在南非治不还款：分期逾期就能锁应用，德国也要跟进？",
+   "summary": "据德国媒体 BR24（12-10）报道，苹果为分期购 iPhone 引入逾期远程锁应用机制，南非为首个落地市场；德国等欧洲市场是否跟进引发讨论。今日头条转载。",
+   "url": "https://www.toutiao.com/article/7717677088597213747/",
+   "source": "今日头条（转 BR24）",
+   "origin": "search_backfill"
+  }
+ ]
 }
