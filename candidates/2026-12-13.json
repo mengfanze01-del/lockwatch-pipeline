@@ -1,18 +1,18 @@
 {
   "date": "2026-12-13",
-  "input": 62,
-  "dropped_duplicate": 14,
+  "input": 66,
+  "dropped_duplicate": 16,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
-  "downgraded_no_numbers": 44,
-  "accepted": 48,
+  "downgraded_no_numbers": 46,
+  "accepted": 50,
   "accepted_hit_in": {
-    "title": 48,
-    "body": 48
+    "title": 50,
+    "body": 50
   },
   "by_section": {
-    "05": 16,
-    "01": 32
+    "05": 19,
+    "01": 31
   },
   "items": [
     {
@@ -90,6 +90,45 @@
       "origin": "fetcher"
     },
     {
+      "id": "a3154624f2",
+      "section_id": "05",
+      "date": "2026-12-13",
+      "time_raw": "12-13",
+      "title": "iPhone Restricted Mode: what a missed payment locks - www.techcityng.com",
+      "summary": "iPhone Restricted Mode: what a missed payment locks www.techcityng.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jUkVqOGRCMm9iVU5VejVIdm1tMWtiR3BuVVhRVjR1Tmg0Y1FPeW1MY1o0RktMM3JtOTAwWUpERUFVOHpvLWpEU2huZXZaUTFFX1lsVThYOGhobGdsaHRuRzVlTm9La3FickVRMnlmYXdFMV9sQUVV?oc=5",
+      "source": "Google News - Africa phone installment",
+      "source_tier": null,
+      "region": "mea",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "restricted mode"
+        ],
+        "body_hits": [
+          "restricted mode"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
       "id": "0efaa11d70",
       "section_id": "05",
       "date": "2026-12-13",
@@ -128,45 +167,6 @@
         ],
         "body_hits": [
           "managed financing"
-        ],
-        "comment_hits": []
-      },
-      "has_numbers": false,
-      "origin": "fetcher"
-    },
-    {
-      "id": "a3154624f2",
-      "section_id": "05",
-      "date": "2026-12-13",
-      "time_raw": "12-13",
-      "title": "iPhone Restricted Mode: what a missed payment locks - www.techcityng.com",
-      "summary": "iPhone Restricted Mode: what a missed payment locks www.techcityng.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jUkVqOGRCMm9iVU5VejVIdm1tMWtiR3BuVVhRVjR1Tmg0Y1FPeW1MY1o0RktMM3JtOTAwWUpERUFVOHpvLWpEU2huZXZaUTFFX1lsVThYOGhobGdsaHRuRzVlTm9La3FickVRMnlmYXdFMV9sQUVV?oc=5",
-      "source": "Google News - Africa phone installment",
-      "source_tier": null,
-      "region": "mea",
-      "lang": "en",
-      "brand_hits": {
-        "apple": [
-          "iPhone",
-          "iPhone",
-          "iPhone",
-          "iPhone",
-          "iPhone",
-          "iPhone",
-          "iPhone"
-        ]
-      },
-      "relevance_hit_in": {
-        "hit_in": [
-          "title",
-          "body"
-        ],
-        "title_hits": [
-          "restricted mode"
-        ],
-        "body_hits": [
-          "restricted mode"
         ],
         "comment_hits": []
       },
@@ -523,6 +523,51 @@
       "origin": "fetcher"
     },
     {
+      "id": "3d20b5219b",
+      "section_id": "05",
+      "date": "2026-12-13",
+      "time_raw": "12-13",
+      "title": "Apple Launches Managed Financing for iPhone in South Africa - Wisevoter",
+      "summary": "Apple Launches Managed Financing for iPhone in South Africa Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOVhlLTgzRTRBeGY4djA1ZHFpc25LOW83TXdHVGJQc2JSdzJEX0wxc1ptQlR6OGY5WFpMYWJXV181S19UX01mWnZYa25BSmtxOWg2WmNKSWMxN1c5Z0hDNGUwRHhNZ05Bc2hWajdsMHVUOGZXREhpaXhUbUhvelBGZTZ5N29yM051bU9lbXJn?oc=5",
+      "source": "Google News - Africa phone installment",
+      "source_tier": null,
+      "region": "mea",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "Apple",
+          "iPhone",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "managed financing"
+        ],
+        "body_hits": [
+          "managed financing"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
       "id": "bb6fe68eae",
       "section_id": "05",
       "date": "2026-12-13",
@@ -561,6 +606,92 @@
         ],
         "body_hits": [
           "iphone financing"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "46cec824f3",
+      "section_id": "05",
+      "date": "2026-12-13",
+      "time_raw": "12-13",
+      "title": "iPhone Restricted Mode: How to Check a Used iPhone - WiFi Planet",
+      "summary": "iPhone Restricted Mode: How to Check a Used iPhone WiFi Planet",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMmxSeWl5dVRXSlp1akR2MTlRNDFzX3UtLVMzbGhBNzF0b0RmNHc5aDBsdS1SampGV0VhT1hwSUZiS3FQVWJDNzNUM09zeWFKcmY2S1RESVZzYk5sQkNBU3Z0VmFteUwySHBoTmxMbUNHYTlTUjA0NDYtOHUxcnRVelMxVQ?oc=5",
+      "source": "Google News - Africa phone installment",
+      "source_tier": null,
+      "region": "mea",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "restricted mode"
+        ],
+        "body_hits": [
+          "restricted mode"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "a137bb90cf",
+      "section_id": "05",
+      "date": "2026-12-13",
+      "time_raw": "12-13",
+      "title": "Apple Rolls Out Managed Financing for iPhones with A New Restricted Mode - Analytics Insight",
+      "summary": "Apple Rolls Out Managed Financing for iPhones with A New Restricted Mode Analytics Insight",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNmdtTS1tWHEySE5mWlhNeU9mbDJOaERmOWd1NzBuNmN2bEVEa2xYVERPTTNoSXlGcHh6a1lCcjZPOW9IMm12YzZKTkV0VElmSXNWNUNHbk5KS2hNWTdoTWVLRDZFUzlVQTFWREF3Y0hrU1hVbkthRlJlNDJBazAxSUFHNDFmU3VwSEt2UXlfOGUtUm81bVNwVFNXUTNzdzdaZUhnbWFCcDREb3NITzY00gG8AUFVX3lxTE82cDRVVkRpdVhtU0dTalh1VUg4QjA4aDJFZko3R1o0MEhuTk5kcFRhRXY3ZDdyWHFkNnZWdGJXalNqSnk3c2o1d2NCY0ZYZkFQRVZCQkNCUGxYUlV3VmhfbTNIMnB0MUw4Y0lrTkctZGFqWFVTQjhXZnNhcXhCR3ZIaHM3ekNvT1BnN1FyYWVZLWxqMTE2T1l5cFJ6VWtvYmVXbjZOc0lJMGpHRDNFX3JzelZGXzUxbWQ3Z2tD?oc=5",
+      "source": "Google News - Africa phone installment",
+      "source_tier": null,
+      "region": "mea",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "Apple",
+          "iPhone",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "managed financing",
+          "restricted mode"
+        ],
+        "body_hits": [
+          "managed financing",
+          "restricted mode"
         ],
         "comment_hits": []
       },
@@ -833,6 +964,51 @@
       "origin": "fetcher"
     },
     {
+      "id": "20fca4e5d2",
+      "section_id": "01",
+      "date": "2026-12-13",
+      "time_raw": "12-13",
+      "title": "Apple’s iPhone Managed Financing: What a Missed Payment Can Restrict - TechRepublic",
+      "summary": "Apple’s iPhone Managed Financing: What a Missed Payment Can Restrict TechRepublic",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX0NGeE9qTENjYmhYVmR4amRidXUxRWRIejdMY0NGNFNYYWxSbUFwQlZaTEhLNlNaellVY19YNkJPbEk5NkpnRi1BcGswM0hNYWZoODdUclN1ZERPbVhVYS1tcWJlanFub1V2NU9KU3I1OUdpejRpMGxHYXVEdTVBNFJzV2hXUU1OdGUwSEtlempNM0E?oc=5",
+      "source": "Google News - device / managed financing",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "Apple",
+          "iPhone",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "managed financing"
+        ],
+        "body_hits": [
+          "managed financing"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
       "id": "7b404799e9",
       "section_id": "01",
       "date": "2026-12-13",
@@ -897,51 +1073,6 @@
           "Apple",
           "Apple",
           "Apple"
-        ]
-      },
-      "relevance_hit_in": {
-        "hit_in": [
-          "title",
-          "body"
-        ],
-        "title_hits": [
-          "managed financing"
-        ],
-        "body_hits": [
-          "managed financing"
-        ],
-        "comment_hits": []
-      },
-      "has_numbers": false,
-      "origin": "fetcher"
-    },
-    {
-      "id": "20fca4e5d2",
-      "section_id": "01",
-      "date": "2026-12-13",
-      "time_raw": "12-13",
-      "title": "Apple’s iPhone Managed Financing: What a Missed Payment Can Restrict - TechRepublic",
-      "summary": "Apple’s iPhone Managed Financing: What a Missed Payment Can Restrict TechRepublic",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX0NGeE9qTENjYmhYVmR4amRidXUxRWRIejdMY0NGNFNYYWxSbUFwQlZaTEhLNlNaellVY19YNkJPbEk5NkpnRi1BcGswM0hNYWZoODdUclN1ZERPbVhVYS1tcWJlanFub1V2NU9KU3I1OUdpejRpMGxHYXVEdTVBNFJzV2hXUU1OdGUwSEtlempNM0E?oc=5",
-      "source": "Google News - device / managed financing",
-      "source_tier": null,
-      "region": "global",
-      "lang": "en",
-      "brand_hits": {
-        "apple": [
-          "Apple",
-          "iPhone",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone"
         ]
       },
       "relevance_hit_in": {
@@ -1257,6 +1388,51 @@
         ],
         "body_hits": [
           "managed financing"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "da0bc90834",
+      "section_id": "01",
+      "date": "2026-12-13",
+      "time_raw": "12-13",
+      "title": "Apple’s new iPhone financing comes with an app-blocking catch - Digg",
+      "summary": "Apple’s new iPhone financing comes with an app-blocking catch Digg",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAtSTU3Nkw2VzJ1VUlHdWQxQU9hSk1Pc3Z1Ny1Wa05TdXk5d1FIUTZtQVlZRm9zMGstaTNmX0V4d2l4UGZZ?oc=5",
+      "source": "Google News - device / managed financing",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "Apple",
+          "iPhone",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "iphone financing"
+        ],
+        "body_hits": [
+          "iphone financing"
         ],
         "comment_hits": []
       },
@@ -1656,98 +1832,6 @@
         ],
         "body_hits": [
           "iphone financing"
-        ],
-        "comment_hits": []
-      },
-      "has_numbers": false,
-      "origin": "fetcher"
-    },
-    {
-      "id": "3d20b5219b",
-      "section_id": "01",
-      "date": "2026-12-13",
-      "time_raw": "12-13",
-      "title": "Apple Launches Managed Financing for iPhone in South Africa - Wisevoter",
-      "summary": "Apple Launches Managed Financing for iPhone in South Africa Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOVhlLTgzRTRBeGY4djA1ZHFpc25LOW83TXdHVGJQc2JSdzJEX0wxc1ptQlR6OGY5WFpMYWJXV181S19UX01mWnZYa25BSmtxOWg2WmNKSWMxN1c5Z0hDNGUwRHhNZ05Bc2hWajdsMHVUOGZXREhpaXhUbUhvelBGZTZ5N29yM051bU9lbXJn?oc=5",
-      "source": "Google News - device / managed financing",
-      "source_tier": null,
-      "region": "global",
-      "lang": "en",
-      "brand_hits": {
-        "apple": [
-          "Apple",
-          "iPhone",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone"
-        ]
-      },
-      "relevance_hit_in": {
-        "hit_in": [
-          "title",
-          "body"
-        ],
-        "title_hits": [
-          "managed financing"
-        ],
-        "body_hits": [
-          "managed financing"
-        ],
-        "comment_hits": []
-      },
-      "has_numbers": false,
-      "origin": "fetcher"
-    },
-    {
-      "id": "a137bb90cf",
-      "section_id": "01",
-      "date": "2026-12-13",
-      "time_raw": "12-13",
-      "title": "Apple Rolls Out Managed Financing for iPhones with A New Restricted Mode - Analytics Insight",
-      "summary": "Apple Rolls Out Managed Financing for iPhones with A New Restricted Mode Analytics Insight",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNmdtTS1tWHEySE5mWlhNeU9mbDJOaERmOWd1NzBuNmN2bEVEa2xYVERPTTNoSXlGcHh6a1lCcjZPOW9IMm12YzZKTkV0VElmSXNWNUNHbk5KS2hNWTdoTWVLRDZFUzlVQTFWREF3Y0hrU1hVbkthRlJlNDJBazAxSUFHNDFmU3VwSEt2UXlfOGUtUm81bVNwVFNXUTNzdzdaZUhnbWFCcDREb3NITzY00gG8AUFVX3lxTE82cDRVVkRpdVhtU0dTalh1VUg4QjA4aDJFZko3R1o0MEhuTk5kcFRhRXY3ZDdyWHFkNnZWdGJXalNqSnk3c2o1d2NCY0ZYZkFQRVZCQkNCUGxYUlV3VmhfbTNIMnB0MUw4Y0lrTkctZGFqWFVTQjhXZnNhcXhCR3ZIaHM3ekNvT1BnN1FyYWVZLWxqMTE2T1l5cFJ6VWtvYmVXbjZOc0lJMGpHRDNFX3JzelZGXzUxbWQ3Z2tD?oc=5",
-      "source": "Google News - device / managed financing",
-      "source_tier": null,
-      "region": "global",
-      "lang": "en",
-      "brand_hits": {
-        "apple": [
-          "Apple",
-          "iPhone",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone",
-          "Apple",
-          "iPhone"
-        ]
-      },
-      "relevance_hit_in": {
-        "hit_in": [
-          "title",
-          "body"
-        ],
-        "title_hits": [
-          "managed financing",
-          "restricted mode"
-        ],
-        "body_hits": [
-          "managed financing",
-          "restricted mode"
         ],
         "comment_hits": []
       },
