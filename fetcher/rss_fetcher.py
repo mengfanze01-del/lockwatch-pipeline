@@ -16,6 +16,7 @@ import ssl
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -30,11 +31,56 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCES_YAML = ROOT / "configs" / "sources.yaml"
 RAW_DIR = ROOT / "raw"
 
-UA = "LockWatch/0.1 (+https://github.com/mengfanze01-del/lockwatch-pipeline)"
+UA = "LockWatch/0.2 (+https://github.com/mengfanze01-del/lockwatch-pipeline)"
+BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
+ACCEPT = "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.1"
 TIMEOUT = 20
 SSL_CTX = ssl.create_default_context()
 CST = dt.timezone(dt.timedelta(hours=8))  # 不依赖 tzdata，CI 上也可用
 MAX_AGE_DAYS = 10  # Google News 等检索源会回吐数年前的旧闻，超窗直接丢弃
+HOST_MIN_INTERVAL = 2.5  # 同域请求最小间隔（秒）；reddit 等站点对连续请求直接 429
+RETRY_WAITS = (0, 3, 8)  # 各次尝试前等待；首轮用机器人 UA，之后换浏览器 UA
+RETRY_CODES = {403, 404, 429, 500, 502, 503, 504}  # 404 也重试：reddit 等站点会用 404 表示拦截
+_last_hit = {}
+
+
+def _throttle(url):
+    host = urllib.parse.urlsplit(url).hostname or ""
+    prev = _last_hit.get(host)
+    if prev is not None:
+        wait = HOST_MIN_INTERVAL - (time.time() - prev)
+        if wait > 0:
+            time.sleep(wait)
+    _last_hit[host] = time.time()
+
+
+def http_get(url, ua=UA, headers=None):
+    _throttle(url)
+    h = {"User-Agent": ua, "Accept": ACCEPT}
+    if headers:
+        h.update({str(k): str(v) for k, v in headers.items()})
+    req = urllib.request.Request(url, headers=h)
+    with urllib.request.urlopen(req, timeout=TIMEOUT, context=SSL_CTX) as r:
+        return r.read()
+
+
+def fetch_body(url, headers=None):
+    """带退避重试的抓取：403/429/5xx 与连接错误重试，后续尝试改用浏览器 UA。"""
+    last = None
+    for attempt, wait in enumerate(RETRY_WAITS):
+        if wait:
+            time.sleep(wait)
+        try:
+            return http_get(url, ua=UA if attempt == 0 else BROWSER_UA, headers=headers)
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code not in RETRY_CODES:
+                raise
+        except (urllib.error.URLError, TimeoutError, ssl.SSLError,
+                http.client.HTTPException, ConnectionError) as e:
+            last = e
+    raise last
 
 
 def load_rss_sources():
@@ -45,12 +91,6 @@ def load_rss_sources():
             continue
         out.append(s)
     return out
-
-
-def http_get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.1"})
-    with urllib.request.urlopen(req, timeout=TIMEOUT, context=SSL_CTX) as r:
-        return r.read()
 
 
 def clean_text(s):
@@ -142,7 +182,7 @@ def fetch_one(src, ref_date=None):
     sid = src["id"]
     t0 = time.time()
     try:
-        body = http_get(url)
+        body = fetch_body(url, headers=src.get("headers"))
     except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, ssl.SSLError,
             http.client.HTTPException, ConnectionError) as e:
         return {"source_id": sid, "ok": False, "err": f"http: {e}", "items": []}

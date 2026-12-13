@@ -47,8 +47,9 @@ sources:
     lang: en
     fetch_type: rss
     url: https://blog.mi.com/en/feed/
-    enabled: true
+    enabled: false
     rate_limit: 50
+    notes: 2026-12 实测域名 blog.mi.com 已 NXDOMAIN（全球博客下线），mi.com 全球站为 SPA 无公开 RSS；暂无一手替代源，先停用，别走泛媒体检索避免噪音
 
   - id: samsung-newsroom-global
     name: Samsung Global Newsroom
@@ -207,9 +208,10 @@ sources:
     region: global
     lang: en
     fetch_type: rss
-    url: https://techcrunch.com/category/mobile/feed/
+    url: https://techcrunch.com/feed/
     enabled: true
     rate_limit: 50
+    notes: category/mobile 子 feed 已下线（404），改用主 feed；fintech 垂直另有 techcrunch-fintech
 
   # ============ 区域科技媒体（印度 / 东南亚 / MEA / 俄 / 拉美）============
   - id: 91mobiles
@@ -218,9 +220,10 @@ sources:
     region: in
     lang: en
     fetch_type: rss
-    url: https://www.91mobiles.com/hub/feed/
+    url: "https://news.google.com/rss/search?q=site%3A91mobiles.com%20when%3A7d&hl=en-IN&gl=IN&ceid=IN:en"
     enabled: true
     rate_limit: 80
+    notes: 站内 RSS 对云 IP 返回 404/429，改走 Google News 站内检索（when:7d），条目仍为 91mobiles 原文
 
   - id: gadgets360
     name: Gadgets 360 (India)
@@ -228,9 +231,10 @@ sources:
     region: in
     lang: en
     fetch_type: rss
-    url: https://www.gadgets360.com/rss/news
+    url: https://feeds.feedburner.com/gadgets360-latest
     enabled: true
     rate_limit: 80
+    notes: gadgets360.com/rss/* 对云 IP 返回 403，改用官方 FeedBurner 镜像（Ndtv Gadgets 360）
 
   - id: smartprix
     name: Smartprix (India)
@@ -322,15 +326,16 @@ sources:
     enabled: true
     rate_limit: 50
 
-  - id: trashbox
-    name: Trashbox (Russia)
+  - id: ixbt-ru
+    name: iXBT.com (Russia)
     category: media
     region: ru
     lang: ru
     fetch_type: rss
-    url: https://trashbox.ru/rss
+    url: https://www.ixbt.com/export/news.rss
     enabled: true
     rate_limit: 50
+    notes: 替代原 trashbox（trashbox.ru/rss 返回 404，站点改版无稳定 feed）
 
   - id: xataka-movil
     name: Xataka Movil (ES)
@@ -616,6 +621,9 @@ sources:
     brand_optional: true
 
   # ============ 社交媒体 / 短视频 ============
+  # reddit RSS 对连续请求和机房 IP 会返回 429/404；fetcher 已加同域 2.5s 间隔、
+  # 3 次退避重试与浏览器 UA 兜底，URL 补 limit=50 减少请求次数。
+
   - id: x-search-brand
     name: X (Twitter) brand keyword search
     category: social
@@ -633,7 +641,7 @@ sources:
     region: global
     lang: en
     fetch_type: rss
-    url: https://www.reddit.com/r/Android/.rss
+    url: https://www.reddit.com/r/Android/.rss?limit=50
     enabled: true
     rate_limit: 100
 
@@ -643,7 +651,7 @@ sources:
     region: global
     lang: en
     fetch_type: rss
-    url: https://www.reddit.com/r/Xiaomi/.rss
+    url: https://www.reddit.com/r/Xiaomi/.rss?limit=50
     enabled: true
     rate_limit: 100
 
@@ -653,7 +661,7 @@ sources:
     region: global
     lang: en
     fetch_type: rss
-    url: https://www.reddit.com/r/samsung/.rss
+    url: https://www.reddit.com/r/samsung/.rss?limit=50
     enabled: true
     rate_limit: 100
 
@@ -663,7 +671,7 @@ sources:
     region: global
     lang: en
     fetch_type: rss
-    url: https://www.reddit.com/r/oppo/.rss
+    url: https://www.reddit.com/r/oppo/.rss?limit=50
     enabled: true
     rate_limit: 50
 
@@ -673,7 +681,7 @@ sources:
     region: global
     lang: en
     fetch_type: rss
-    url: https://www.reddit.com/r/vivo/.rss
+    url: https://www.reddit.com/r/vivo/.rss?limit=50
     enabled: true
     rate_limit: 50
 
@@ -683,7 +691,7 @@ sources:
     region: global
     lang: en
     fetch_type: rss
-    url: https://www.reddit.com/r/Honor/.rss
+    url: https://www.reddit.com/r/Honor/.rss?limit=50
     enabled: true
     rate_limit: 50
 
@@ -693,7 +701,7 @@ sources:
     region: global
     lang: en
     fetch_type: rss
-    url: https://www.reddit.com/r/TecnoMobile/.rss
+    url: https://www.reddit.com/r/TecnoMobile/.rss?limit=50
     enabled: true
     rate_limit: 50
 
@@ -836,9 +844,10 @@ sources:
     region: in
     lang: hi
     fetch_type: rss
-    url: https://www.youtube.com/feeds/videos.xml?user=TechnicalGurujiOfficial
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCXsXitjiT_8qPgNEFGPVfBA
     enabled: true
     rate_limit: 20
+    notes: YouTube 已废弃 user= 形式的频道 feed（404），改用 channel_id（Gaurav Chaudhary / Technical Guruji）
 
   # ============ 电商 / 价格信号 ============
   - id: amazon-in-mobile-newreleases
@@ -1065,7 +1074,7 @@ tier_map:
       - specphone
       - hitech-mail-ru
       - 4pda
-      - trashbox
+      - ixbt-ru
       - xataka-movil
       - andro4all
       - gizmodo-es
