@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-14",
+  "count": 1,
+  "items": [
+    {
+      "id": "9772bfe436",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-12-14",
+      "time_raw": "12-14",
+      "title": "What is Apple's iCloud Activation Lock and can it be removed?",
+      "summary": "Whether you've lost your iPhone or are buying a secondhand one, understanding iCloud Activation Lock can save you from a costly and frustrating mistake.",
+      "url": "https://www.engadget.com/2338824/what-is-apple-icloud-activation-lock/",
+      "source": "Engadget Mobile",
+      "tags": [
+        "global"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false
+    }
+  ]
+}
