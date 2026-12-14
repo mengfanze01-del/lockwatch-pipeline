@@ -1,18 +1,19 @@
 {
   "date": "2026-12-14",
-  "input": 71,
-  "dropped_duplicate": 66,
+  "input": 65,
+  "dropped_duplicate": 59,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
-  "downgraded_no_numbers": 4,
-  "accepted": 5,
+  "downgraded_no_numbers": 5,
+  "accepted": 6,
   "accepted_hit_in": {
-    "title": 5,
-    "body": 5
+    "title": 6,
+    "body": 6
   },
   "by_section": {
     "01": 1,
     "05": 1,
+    "04": 1,
     "08": 3
   },
   "items": [
@@ -100,6 +101,35 @@
         ],
         "body_hits": [
           "monthly installment"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "da0e8461bb",
+      "section_id": "04",
+      "date": "2026-12-14",
+      "time_raw": "12-14",
+      "title": "Standard Bank expands partnership with M-KOPA to accelerate financial inclusion across Africa - Novus Press Bulletin",
+      "summary": "Standard Bank expands partnership with M-KOPA to accelerate financial inclusion across Africa Novus Press Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMU80MDRDQzZMTXVxT3hnMTY3Mlh0ZEJhSW82Y0VhSG5YSHI0NjNDejBGYUt0TlY0QllyMGRZZXViWEc5SkpkV3pnckE0aXV4WGhyRURCdERDak1PWUZUMHJIRDd6cGIxdEl0WWlkSTlWa3ZOMkljU1lMR0JRNW1mZ2M1WThVSUNxM2JudHB4TkZ5ZTJBN0NabEVWUUk2TmhkSzlKQUN3OHZETU01cklZMzlWZHctdzI4aEFPa3BKaXRtYUpCMjlwaWhFWQ?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "m-kopa"
+        ],
+        "body_hits": [
+          "m-kopa"
         ],
         "comment_hits": []
       },
