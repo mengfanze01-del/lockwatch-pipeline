@@ -290,6 +290,16 @@ business_relevance:
       - PAYG
       - installment plan
       - installment payment
+      - "instalment plan"
+      - "instalment payment"
+      - "monthly instalment"
+      - "monthly installment"
+      - "no-cost emi"
+      - "no cost emi"
+      - "emi plan"
+      - smartplan
+      - "samsung finance+"
+      - "galaxy forever"
       - hire purchase
       - repossession
       - credit check
@@ -360,6 +370,22 @@ business_relevance:
       - financiación de dispositivos
       - pago a plazos
       - venta a crédito
+    ko:
+      - 할부
+      - 분납
+      - 무이자 할부
+      - 기기 할부
+      - 스마트플랜
+    vi:
+      - trả góp
+      - mua trả góp
+    pt:
+      - parcelamento
+      - parcelado
+      - em parcelas
+    id:
+      - cicilan
+      - cicilan 0%
   # 同名语境否决：条目文本命中任一 context 时，target 词（restricted mode）的命中作废，
   # 其他业务词命中不受影响。restricted mode 是跨生态同名泛词
   # （YouTube / Chromebook / Android Enterprise / macOS 均有同名功能），

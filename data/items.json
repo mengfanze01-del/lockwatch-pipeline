@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T04:15:24+00:00",
-  "count": 792,
+  "generated_at": "2026-12-14T13:26:17+00:00",
+  "count": 793,
   "items": [
     {
       "id": "d538d54538",
@@ -3766,11 +3766,28 @@
       "has_numbers": true
     },
     {
-      "id": "10b17f307b",
+      "id": "47edd83cf5",
       "section_id": "01",
       "section": "01 今日信息流",
       "date": "2026-12-13",
       "time_raw": "12-13",
+      "title": "PayJoy - 2026 Funding Rounds & List of Investors - Tracxn",
+      "summary": "PayJoy - 2026 Funding Rounds & List of Investors Tracxn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS1hVWDRWaHpMelVsTkt3dDVpOFpTcTN4Mm5YSWp4QlVYSEY1S3BENldxM25QYmtSNnR4SHVnQXBxRUNXMkhHUDRMc1lCVGtseFlIQmxOVHNUV25XUWNubnlsSjNGOGlfUkZYOHJNd0VXYU05U2xrQ1h1aTBxVGVZd2U2YVZvN0s4RGdkV0ZLck5rSzJ3NGt3S3NIR1RKR21SeVIxZ3p3LVY?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "tags": [
+        "global"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
+    {
+      "id": "10b17f307b",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-12-14",
+      "time_raw": "12-14",
       "title": "Apple’s new iPhone feature can block most apps if you miss an installment payment",
       "summary": "<img width=\"300\" height=\"169\" src=\"https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-300x169.jpg?x77172\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"iPhone home screen showing app not allowed alerts due to restricted access from financing.\" loading=\"lazy\" style=\"display: block; margin: auto; margin-bottom: 5px;max-width: 100%;\" link_thumbnail=\"\" srcset=\"https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-300x169.jpg 300w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1024x576.jpg 1024w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-768x432.jpg 768w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1536x864.jpg 1536w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-696x392.jpg 696w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-1068x601.jpg 1068w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment-747x420.jpg 747w, https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-new-managed-financing-will-disable-iphone-apps-if-you-miss-a-payment.jpg 1920w\" sizes=\"(max-width: 300px) 100vw, 300px\" /><p>According to an Apple support document, the Managed Financing feature is available on iPhone 15 and later models running iOS 27.2 or newer.</p>\n<p>The post <a rel=\"nofollow\" href=\"https://www.gizmochina.com/2026/12/10/apples-new-iphone-feature-can-block-most-apps-if-you-miss-an-installment-payment/\">Apple&#8217;s new iPhone feature can block most apps if you miss an installment payment</a> appeared first on <a rel=\"nofollow\" href=\"https://www.gizmochina.com\">Gizmochina</a>.</p>",
       "url": "https://www.gizmochina.com/2026/12/10/apples-new-iphone-feature-can-block-most-apps-if-you-miss-an-installment-payment/",
@@ -4938,6 +4955,23 @@
           "has_numbers": false
         },
         {
+          "id": "829bcc0221",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-14",
+          "time_raw": "12-14",
+          "title": "Forgot To Pay Your iPhone's Monthly Installment? Apple Can Lock You Out Of Apps - BGR",
+          "summary": "Forgot To Pay Your iPhone's Monthly Installment? Apple Can Lock You Out Of Apps BGR",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS05vcGthNDc1RGlaanloVVNPWG9VckRZT1drdnBsaFhydnBic2dYLWpMemVlMHJiYkxGSzJ2MnVhdnFVc05NVDZNTFY4STNrckQzblg5YndoNWg2TWU0dkUwdE92SUc0R3hKQV9VbzVGNHlfVE9uT216MkJMQmdVNGVXUFdJeVR4cEpYaHd2TF9KNnAzVE9hMFVWVQ?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
           "id": "1234d18390",
           "section_id": "01",
           "section": "01 今日信息流",
@@ -5565,24 +5599,7 @@
           "has_numbers": false
         }
       ],
-      "report_count": 107
-    },
-    {
-      "id": "47edd83cf5",
-      "section_id": "01",
-      "section": "01 今日信息流",
-      "date": "2026-12-13",
-      "time_raw": "12-13",
-      "title": "PayJoy - 2026 Funding Rounds & List of Investors - Tracxn",
-      "summary": "PayJoy - 2026 Funding Rounds & List of Investors Tracxn",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS1hVWDRWaHpMelVsTkt3dDVpOFpTcTN4Mm5YSWp4QlVYSEY1S3BENldxM25QYmtSNnR4SHVnQXBxRUNXMkhHUDRMc1lCVGtseFlIQmxOVHNUV25XUWNubnlsSjNGOGlfUkZYOHJNd0VXYU05U2xrQ1h1aTBxVGVZd2U2YVZvN0s4RGdkV0ZLck5rSzJ3NGt3S3NIR1RKR21SeVIxZ3p3LVY?oc=5",
-      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
-      "tags": [
-        "global"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": true
+      "report_count": 108
     },
     {
       "id": "9772bfe436",
@@ -15215,6 +15232,61 @@
       "is_core": false,
       "origin": "fetcher_noise",
       "has_numbers": true
+    },
+    {
+      "id": "8cffd417a6",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-12-14",
+      "time_raw": "12-14",
+      "title": "Samsung officially launches SmartPlan: Combining shopping and long-term protection services in a single solution. - Vietnam.vn",
+      "summary": "Samsung officially launches SmartPlan: Combining shopping and long-term protection services in a single solution. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblFfX0M0el9XUTkzTlI0Z2VsdmF4ZWYwYXpFZU1NZi1rQkNXSnRBdmJ3LUoxaXQ0bjlDc2ZSNlBfamlSVnhBblB3eWVBcTRybTJlemU1czlfQXF1S3gyTXBNV0l2UkJQRGFPNGhhRlV1ekdfQ21oQUN1NFJ0M0FPTzZab010anNsdEQ4Z3BiX3lISllpU0NFX3MwZWZGd1d1c3BId1dUak94OHJBdzlVNF9VbG52TkNSQjkxV0lKWGV3RHRHZHdkbG0zVkc?oc=5",
+      "source": "Google News - Samsung SmartPlan / Finance+ / financing",
+      "tags": [
+        "global"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false,
+      "first_seen": "2026-12-14",
+      "also_reported": [
+        {
+          "id": "5c1725c8f5",
+          "section_id": "08",
+          "section": "08 三星专档",
+          "date": "2026-12-14",
+          "time_raw": "12-14",
+          "title": "Samsung SmartPlan launches in Malaysia with instalments from RM29 a month - KLGadgetGuy",
+          "summary": "Samsung SmartPlan launches in Malaysia with instalments from RM29 a month KLGadgetGuy",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYXJyd1U0MVVSN3NXeXdKejlTRlBJVnVLal93ZDBLR1Q2MzFQM2NLTHVqZWJiUWY5UUdVbDE1aW9yS1FpZHdqckxxT1o1RG9NWGY1aTdsTnRkUXFxZDdVSnM3dWdpMDljUVRQOTJNUVJ3c2tYREhXQ09UMS1oWFB6U0t3?oc=5",
+          "source": "Google News - Samsung SmartPlan / Finance+ / financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": true
+        },
+        {
+          "id": "b4a0c059e6",
+          "section_id": "08",
+          "section": "08 三星专档",
+          "date": "2026-12-14",
+          "time_raw": "12-14",
+          "title": "Samsung launches SmartPlan, a combined installment and ext… - TechTimes Vietnam",
+          "summary": "Samsung launches SmartPlan, a combined installment and ext… TechTimes Vietnam",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHFId1pHMnROYUVDZ0N2bzllNUlzRHAzZ0x5TFI3YUQ0em5OTVhCYU8zRWFaUUVZRi1WQlFxM0JxMVRsd3ZIVFVvTmdYNzNsalB2RThRaWhEOUNqQ3JkTXV5aVNDRmZReXJrbG9jczBDTVFjSW9PWVlsRFY5dTZ3UU9TX0I1SUhQaV9ON3FvUTd0UEhHZ0E0ZXZLR29zQTBhOWdseldzeGtnX2UydVE?oc=5",
+          "source": "Google News - Samsung SmartPlan / Finance+ / financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        }
+      ],
+      "report_count": 3
     },
     {
       "id": "968f8ed560",

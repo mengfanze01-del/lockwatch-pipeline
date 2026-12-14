@@ -66,10 +66,132 @@ sources:
     category: official
     region: in
     lang: en
-    fetch_type: html
-    url: https://news.samsung.com/in/
+    fetch_type: rss
+    url: https://news.samsung.com/in/feed
     enabled: true
     rate_limit: 50
+
+  # 三星区域 Newsroom（RSS）：SmartPlan 等灵活分期产品的落地发布多走区域站，
+  # 全球 Newsroom 只发全球级新闻。各站 10–20 条/轮，过品牌+业务双闸后入库。
+  - id: samsung-newsroom-kr
+    name: Samsung Korea Newsroom
+    category: official
+    region: global
+    lang: ko
+    fetch_type: rss
+    url: https://news.samsung.com/kr/feed
+    enabled: true
+    rate_limit: 50
+
+  - id: samsung-newsroom-uk
+    name: Samsung UK Newsroom
+    category: official
+    region: eu
+    lang: en
+    fetch_type: rss
+    url: https://news.samsung.com/uk/feed
+    enabled: true
+    rate_limit: 30
+
+  - id: samsung-newsroom-es
+    name: Samsung Spain Newsroom
+    category: official
+    region: eu
+    lang: es
+    fetch_type: rss
+    url: https://news.samsung.com/es/feed
+    enabled: true
+    rate_limit: 30
+
+  - id: samsung-newsroom-latin
+    name: Samsung Latin America Newsroom
+    category: official
+    region: latam
+    lang: es
+    fetch_type: rss
+    url: https://news.samsung.com/latin/feed
+    enabled: true
+    rate_limit: 30
+
+  - id: samsung-newsroom-mx
+    name: Samsung Mexico Newsroom
+    category: official
+    region: latam
+    lang: es
+    fetch_type: rss
+    url: https://news.samsung.com/mx/feed
+    enabled: true
+    rate_limit: 30
+
+  - id: samsung-newsroom-br
+    name: Samsung Brazil Newsroom
+    category: official
+    region: latam
+    lang: pt
+    fetch_type: rss
+    url: https://news.samsung.com/br/feed
+    enabled: true
+    rate_limit: 30
+
+  - id: samsung-newsroom-co
+    name: Samsung Colombia Newsroom
+    category: official
+    region: latam
+    lang: es
+    fetch_type: rss
+    url: https://news.samsung.com/co/feed
+    enabled: true
+    rate_limit: 30
+
+  - id: samsung-newsroom-za
+    name: Samsung South Africa Newsroom
+    category: official
+    region: mea
+    lang: en
+    fetch_type: rss
+    url: https://news.samsung.com/za/feed
+    enabled: true
+    rate_limit: 30
+
+  - id: samsung-newsroom-ph
+    name: Samsung Philippines Newsroom
+    category: official
+    region: ph
+    lang: en
+    fetch_type: rss
+    url: https://news.samsung.com/ph/feed
+    enabled: true
+    rate_limit: 30
+
+  - id: samsung-newsroom-vn
+    name: Samsung Vietnam Newsroom
+    category: official
+    region: vn
+    lang: vi
+    fetch_type: rss
+    url: https://news.samsung.com/vn/feed
+    enabled: true
+    rate_limit: 30
+
+  - id: samsung-newsroom-th
+    name: Samsung Thailand Newsroom
+    category: official
+    region: th
+    lang: th
+    fetch_type: rss
+    url: https://news.samsung.com/th/feed
+    enabled: true
+    rate_limit: 30
+
+  - id: samsung-newsroom-id
+    name: Samsung Indonesia Newsroom
+    category: official
+    region: id
+    lang: id
+    fetch_type: rss
+    url: https://news.samsung.com/id/feed
+    enabled: true
+    rate_limit: 30
 
   - id: oppo-global-newsroom
     name: OPPO Global Newsroom
@@ -503,6 +625,52 @@ sources:
     rate_limit: 60
     brand_optional: true
     notes: 俄语市场分期与锁定
+
+  # 三星金融合作侧定向检索（08 三星专档）：SmartPlan / Finance+ / 各市场分期落地，
+  # 全球 Newsroom 只发产品，合作侧新闻分散在当地财经与科技媒体。
+  - id: gn-samsung-financing
+    name: Google News - Samsung SmartPlan / Finance+ / financing
+    category: media
+    region: global
+    lang: en
+    fetch_type: rss
+    url: "https://news.google.com/rss/search?q=Samsung%20(installment%20OR%20%22device%20financing%22%20OR%20EMI%20OR%20SmartPlan%20OR%20%22Samsung%20Finance%2B%22)%20when:14d&hl=en-US&gl=US&ceid=US:en"
+    enabled: true
+    rate_limit: 60
+    notes: 三星分期/金融服务全球检索；品牌词随查询式带入
+
+  - id: gn-samsung-kr
+    name: Google News - 삼성전자 할부 / 분납
+    category: media
+    region: global
+    lang: ko
+    fetch_type: rss
+    url: "https://news.google.com/rss/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20(%ED%95%A0%EB%B6%80%20OR%20%EB%B6%84%EB%82%A9%20OR%20%ED%8E%98%EC%9D%B4%EB%B0%B1)%20when:14d&hl=ko&gl=KR&ceid=KR:ko"
+    enabled: true
+    rate_limit: 60
+    notes: 韩语三星分期检索；排除三星卡工会等噪音靠业务闸门过滤
+
+  - id: gn-samsung-in
+    name: Google News - Samsung EMI / installment (India)
+    category: media
+    region: in
+    lang: en
+    fetch_type: rss
+    url: "https://news.google.com/rss/search?q=Samsung%20(EMI%20OR%20%22no-cost%20EMI%22%20OR%20installment%20OR%20%22Samsung%20Finance%22)%20when:14d&hl=en-IN&gl=IN&ceid=IN:en"
+    enabled: true
+    rate_limit: 60
+    notes: 印度三星 EMI/分期合作（Samsung Finance+ 主要市场）
+
+  - id: gn-samsung-latam
+    name: Google News - Samsung cuotas / financiamiento
+    category: media
+    region: latam
+    lang: es
+    fetch_type: rss
+    url: "https://news.google.com/rss/search?q=Samsung%20(cuotas%20OR%20financiamiento%20OR%20plazos)%20celular%20when:14d&hl=es-419&gl=MX&ceid=MX:es-419"
+    enabled: true
+    rate_limit: 60
+    notes: 拉美西语三星分期检索
 
   - id: businessday-ng
     name: BusinessDay Nigeria
@@ -1025,6 +1193,18 @@ tier_map:
       - xiaomi-global-blog
       - samsung-newsroom-global
       - samsung-newsroom-in
+      - samsung-newsroom-kr
+      - samsung-newsroom-uk
+      - samsung-newsroom-es
+      - samsung-newsroom-latin
+      - samsung-newsroom-mx
+      - samsung-newsroom-br
+      - samsung-newsroom-co
+      - samsung-newsroom-za
+      - samsung-newsroom-ph
+      - samsung-newsroom-vn
+      - samsung-newsroom-th
+      - samsung-newsroom-id
       - oppo-global-newsroom
       - vivo-global-news
       - honor-global-news
@@ -1089,6 +1269,10 @@ tier_map:
       - gn-thai-installment
       - gn-zh-phone-installment
       - gn-ru-installment
+      - gn-samsung-financing
+      - gn-samsung-kr
+      - gn-samsung-in
+      - gn-samsung-latam
       - businessday-ng
       - vanguard-ng
       - tribune-ng
