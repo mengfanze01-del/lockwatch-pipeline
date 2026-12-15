@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "count": 4,
+  "count": 3,
   "items": [
     {
       "id": "10b17f307b",
@@ -1083,23 +1083,6 @@
       "summary": "Whether you've lost your iPhone or are buying a secondhand one, understanding iCloud Activation Lock can save you from a costly and frustrating mistake.",
       "url": "https://www.engadget.com/2338824/what-is-apple-icloud-activation-lock/",
       "source": "Engadget Mobile",
-      "tags": [
-        "global"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": false
-    },
-    {
-      "id": "da0e8461bb",
-      "section_id": "04",
-      "section": "04 监管与合规",
-      "date": "2026-12-14",
-      "time_raw": "12-14",
-      "title": "Standard Bank expands partnership with M-KOPA to accelerate financial inclusion across Africa - Novus Press Bulletin",
-      "summary": "Standard Bank expands partnership with M-KOPA to accelerate financial inclusion across Africa Novus Press Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMU80MDRDQzZMTXVxT3hnMTY3Mlh0ZEJhSW82Y0VhSG5YSHI0NjNDejBGYUt0TlY0QllyMGRZZXViWEc5SkpkV3pnckE0aXV4WGhyRURCdERDak1PWUZUMHJIRDd6cGIxdEl0WWlkSTlWa3ZOMkljU1lMR0JRNW1mZ2M1WThVSUNxM2JudHB4TkZ5ZTJBN0NabEVWUUk2TmhkSzlKQUN3OHZETU01cklZMzlWZHctdzI4aEFPa3BKaXRtYUpCMjlwaWhFWQ?oc=5",
-      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
       "tags": [
         "global"
       ],
