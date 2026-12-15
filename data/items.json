@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T10:42:35+00:00",
-  "count": 797,
+  "generated_at": "2026-12-15T20:10:40+00:00",
+  "count": 798,
   "items": [
     {
       "id": "d538d54538",
@@ -9086,7 +9086,7 @@
       "is_core": false,
       "origin": "fetcher",
       "has_numbers": false,
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-15",
       "also_reported": [
         {
           "id": "660fb2fa94",
@@ -11671,6 +11671,23 @@
       "source": "Google News - Africa phone installment",
       "tags": [
         "mea"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
+    {
+      "id": "6e4b863efe",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-16",
+      "time_raw": "12-16",
+      "title": "Diwali Shopping 2026: Credit Card vs No Cost EMI Which Is Better? - LiveChennai",
+      "summary": "Diwali Shopping 2026: Credit Card vs No Cost EMI Which Is Better? LiveChennai",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zcmVHNU1ZaDVqVEVVaTJKMlBGR3lBemZwd2JMZ3VvUnFWTFdOc1paTlR4WWZEdnJJb0h4dkMxQjVDUFFuTmQ0ZE04MEN2dkhYZTZUWTJUVXRmS0dZcFJuZkV3QzIwdXZ1OXlWTV9GdERIOHVicmlYN1RYUQ?oc=5",
+      "source": "Google News - India smartphone EMI",
+      "tags": [
+        "in"
       ],
       "is_core": false,
       "origin": "fetcher",
