@@ -167,6 +167,16 @@ def main(dry_run=False):
         else:
             keep.append(it)
 
+    # 同一稿子在 Google News 上会有多个跳转链，URL 不同但「同源 + 同标题 + 同日」是同一条
+    seen, deduped = set(), []
+    for it in pool:
+        key = (it.get("source") or "", norm_title(it.get("title", "")).lower(), it.get("date") or "")
+        if key in seen:
+            continue
+        seen.add(key)
+        deduped.append(it)
+    pool = deduped
+
     for it in pool:
         text = f"{it.get('title','')} {it.get('summary','')}"
         it["_tok"] = title_tokens(it.get("title", ""))
