@@ -103,6 +103,24 @@ def clean_text(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
+_CDATA_SPLIT = re.compile(r"(?s)(<!\[CDATA\[.*?\]\]>)")
+_BARE_AMP = re.compile(r"&(?!#[0-9]+;|#[xX][0-9a-fA-F]+;|[A-Za-z_][\w.-]*;)")
+_XML_CTRL = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f]")
+
+
+def sanitize_xml(text):
+    """
+    修复源站的 XML 擦边写法：pymnts 在 media:content 的 url 属性里塞未转义的 &（带 query string 的
+    图片地址），expat 直接判 not well-formed，整源当天颗粒无收。这里只做两种最小修复，
+    CDATA 段原样保留（其中的 & 本就合法，不能二次转义）。
+    """
+    text = _XML_CTRL.sub("", text)
+    parts = _CDATA_SPLIT.split(text)
+    for i in range(0, len(parts), 2):  # 奇数位是 CDATA 段
+        parts[i] = _BARE_AMP.sub("&amp;", parts[i])
+    return "".join(parts)
+
+
 def parse_feed(body):
     """
     解析 RSS 2.0 / Atom。返回 [{title, link, published, summary}].
@@ -111,6 +129,7 @@ def parse_feed(body):
     text = body.decode("utf-8", errors="replace")
     # 剥掉 BOM
     text = text.lstrip("﻿")
+    text = sanitize_xml(text)
     try:
         root = ET.fromstring(text)
     except ET.ParseError as e:
