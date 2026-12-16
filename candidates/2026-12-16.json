@@ -1,19 +1,275 @@
 {
   "date": "2026-12-16",
-  "input": 56,
-  "dropped_duplicate": 55,
+  "input": 49,
+  "dropped_duplicate": 39,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
-  "downgraded_no_numbers": 0,
-  "accepted": 1,
+  "downgraded_no_numbers": 7,
+  "accepted": 10,
   "accepted_hit_in": {
-    "title": 1,
-    "body": 1
+    "title": 9,
+    "body": 10
   },
   "by_section": {
-    "05": 1
+    "01": 6,
+    "05": 2,
+    "04": 2
   },
   "items": [
+    {
+      "id": "b638cc2152",
+      "section_id": "01",
+      "date": "2026-12-16",
+      "time_raw": "12-16",
+      "title": "Apple's Installment Plan Can Hold iPhone Apps Hostage Over Late Payments - HotHardware",
+      "summary": "Apple's Installment Plan Can Hold iPhone Apps Hostage Over Late Payments HotHardware",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpNmpHc1ZXNFAzcnBYVldSVHBKVVphOU1vUTk3QndldjhZM1JrVUdLSlFncjJrX3M5NVdLT05GV3VNNUZXMm5UcDh0WFBQTXFJb0QzTUw1bkFIam83dFhqUGhfdEF0c2FIMmRNVExaa3B6QnRNUVFuUzJ4UGw?oc=5",
+      "source": "Google News - device / managed financing",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "Apple",
+          "iPhone",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "installment plan"
+        ],
+        "body_hits": [
+          "installment plan"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "45988a91e4",
+      "section_id": "01",
+      "date": "2026-12-16",
+      "time_raw": "12-16",
+      "title": "Apple’s New iPhone Financing Can Lock Your Phone if You Miss Payments - iPhone in Canada",
+      "summary": "Apple’s New iPhone Financing Can Lock Your Phone if You Miss Payments iPhone in Canada",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY2JCa3Y4NGU2d1NHc2VfS0thdnhKSWN3eUdzdk9PT3ExRUxHTWl1NDA0VmQ5TkROWDZDb2wtN21ncXFxelBxR2pscFRyUTQ2Wi1GbTc0d0JnY2FUbnhhUVhtR0tsRUtNa3ctREh1enlYNWZwZHNvQ0tqZk45QUE0TE5pLXcxUzNOc2hCNDRUQXk5dm92Y2ZqWnVFN3pjUXIxcmN4bnZDVUxOOF9vVHdz?oc=5",
+      "source": "Google News - device / managed financing",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "Apple",
+          "iPhone",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "iphone financing"
+        ],
+        "body_hits": [
+          "iphone financing"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "f5e9b35572",
+      "section_id": "01",
+      "date": "2026-12-16",
+      "time_raw": "12-16",
+      "title": "iPhone financing missed payment: Apple's terms - NeoTeo",
+      "summary": "iPhone financing missed payment: Apple's terms NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdW14d1Z1VzJxSGwwamhtR3B1ckxvMmh4ZWt2YXIwYjYzWXdRdWt4YW1ZQVhnbTM3RGpGQ3MzNVd5VXZOOUwxSk9sdE12NnVDS3NIXzg5a1NoSmtMRFpKckozdGdxZzBhOUw0UTFuSUVKaGQwUmQzSzRKVHYxN01acmkwVXJRRmcxNmhMSm55VnE?oc=5",
+      "source": "Google News - device / managed financing",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "Apple",
+          "iPhone",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "iphone financing"
+        ],
+        "body_hits": [
+          "iphone financing"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "d192e4703b",
+      "section_id": "01",
+      "date": "2026-12-16",
+      "time_raw": "12-16",
+      "title": "Apple’s new iPhone feature can block most apps if you miss an installment payment - Gizmochina",
+      "summary": "Apple’s new iPhone feature can block most apps if you miss an installment payment Gizmochina",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWVpKcU5tc09ndmFZb0xENGhVS25iRF9HY2x5V1ZvS3VMSlRDbWd6RmVIdW5vU0ZaUkV0WDZhbU5uZTRWN2x2N1NhcTI2aTFKdTVzSTN3eHZYQ2pZbkhuRFNOaHZSVGpYS3VDaWo3SUZfeTlaN0hIUlRLcEcyUkxmcFFrYW9WTURwWkhZdzdtZkY4eGdNOGdCZl9nczEzdzVJbnlfRklLYlA0M3dSVWFLcGxjNzFoLTFfMmw0?oc=5",
+      "source": "Google News - device / managed financing",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "Apple",
+          "iPhone",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "installment payment"
+        ],
+        "body_hits": [
+          "installment payment"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "3228dc2401",
+      "section_id": "01",
+      "date": "2026-12-16",
+      "time_raw": "12-16",
+      "title": "AfDB-Managed Financing Facility Backs 11 New Projects To Boost Climate Resilience - New Telegraph",
+      "summary": "AfDB-Managed Financing Facility Backs 11 New Projects To Boost Climate Resilience New Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTlRdk9ubV9uRndhcDZPbkRpQ0gzeGVjUDlfemVCcndNa2tyRU5oZGRqWDhQMTFjdFgzcFI1QVlYS1Z0SnBhaGphb3RPbHJaRUhwSDZBUkN2RGl3b252MkIyTlViTHdWdEtCelRQRWl4cHBRTW5BYkM3eGhpN3k0NHJTZUpVVjRaY1I5TlJ5RTNYYjg5ZXM0dlBTUlNpQzRrYk5Va3F3VWZRS3VEYUE?oc=5",
+      "source": "Google News - device / managed financing",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "managed financing"
+        ],
+        "body_hits": [
+          "managed financing"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "ae1b601994",
+      "section_id": "01",
+      "date": "2026-12-16",
+      "time_raw": "12-16",
+      "title": "Apple launches new installment plan for iPhones | iPhone Islam - آي-فون إسلام",
+      "summary": "Apple launches new installment plan for iPhones | iPhone Islam آي-فون إسلام",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaWhBRUE3ZC1uc1NLN0tsbEZYZ3hGdUZpVmdCMlhpNUFmNm9jYmg4RFpydVZncHNaSUxIQXlmOURGQXJJYzltZVQ5NlR2WklybUlVdTI0dl9NOUk4VjJiTjZsMlJsMDRjWTlOLU9wd3dnLU1rVEhKMFVvTDBkeUtESHdybUZCUFFJT2d6eXlITzJtZw?oc=5",
+      "source": "Google News - device / managed financing",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "Apple",
+          "iPhone",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "installment plan"
+        ],
+        "body_hits": [
+          "installment plan"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
     {
       "id": "6e4b863efe",
       "section_id": "05",
@@ -37,6 +293,90 @@
         ],
         "body_hits": [
           "no cost emi"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "8132095932",
+      "section_id": "04",
+      "date": "2026-12-16",
+      "time_raw": "12-16",
+      "title": "Standard Bank expands partnership with M-KOPA to accelerate financial inclusion across Africa - Africa Private Equity News",
+      "summary": "Standard Bank expands partnership with M-KOPA to accelerate financial inclusion across Africa Africa Private Equity News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYU5XeUxDT1cwT0lZS2dQNkdWeVB6UGlYRjRMVktJQWpaWjYtOFFxcEdDTFJDYXh4WU9MY19GeldLV2VYdnJXd2FoRmtJaHhVVzR6TXpieGJUWFJONzBMUGN2eUVBaENmZXpMZ3A4aXpRWHlMRWJIZ3hKTTFsQTVhSw?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "m-kopa"
+        ],
+        "body_hits": [
+          "m-kopa"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "cbc4d10087",
+      "section_id": "04",
+      "date": "2026-12-16",
+      "time_raw": "12-16",
+      "title": "Standard Bank, M-KOPA Deepen Financing Partnership - Nigeria Communications Week",
+      "summary": "Standard Bank, M-KOPA Deepen Financing Partnership Nigeria Communications Week",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQW5haUh6V3lKUm9Wd1dmY2k0a25nTG03SnJOaTRRdnkwUU1mMTR3Z05ObWthNmVJU3ZTZDcxb3BiTDhqb193R0ZRQTNlUGQtVjNHdG5ZNHhrOVlEcjRGeGNnd0Y2dzhNS3hkRlhscGhGZEVVeGxCRGwwTlAzSXNqZUkzRUl2WlFPZHhRX1AxQ1l4MVRzTzA3dGVZVTZnb1JhZ2NudGxlb3I?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "m-kopa"
+        ],
+        "body_hits": [
+          "m-kopa"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "a8db0eb16b",
+      "section_id": "05",
+      "date": "2026-12-16",
+      "time_raw": "12-16",
+      "title": "PhonePe’s New Tune, Flipkart’s Shopsy Faces Cut & More",
+      "summary": "PhonePe’s 2026 Credit Check A year ago, PhonePe’s over-reliance on payments looked like a problem. In 2026, it pivoted to…",
+      "url": "https://inc42.com/buzz/phonepes-new-tune-flipkarts-shopsy-faces-cut-more/",
+      "source": "Inc42 (India startups / fintech)",
+      "source_tier": null,
+      "region": "in",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "body"
+        ],
+        "title_hits": [],
+        "body_hits": [
+          "credit check"
         ],
         "comment_hits": []
       },
