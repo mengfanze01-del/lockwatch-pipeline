@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:26:50+00:00",
+  "generated_at": "2026-12-16T12:12:07+00:00",
   "count": 800,
   "items": [
     {
@@ -4940,6 +4940,23 @@
           "has_numbers": false
         },
         {
+          "id": "8d4be910de",
+          "section_id": "02",
+          "section": "02 今日泰国锁机",
+          "date": "2026-12-16",
+          "time_raw": "12-16",
+          "title": "อยากผ่อนไอโฟนมาทางนี้ Apple เปิดตัว Managed Financing ระบบสินเชื่อ iPhone ผ่อนไปใช้ไป - DroidSans",
+          "summary": "อยากผ่อนไอโฟนมาทางนี้ Apple เปิดตัว Managed Financing ระบบสินเชื่อ iPhone ผ่อนไปใช้ไป DroidSans",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYms5U2NwcGpKQ19xdWJvVTkwcE9ESTFDYW5VbFFTTEktSHpqWW9hN2Zhbmo0TkN6RFB6REluaXEyZVNaV19WdjB5WXNpN1JESm43WGJCSGVKUTVPcHpxaWk2a3B0azFIZ292c09UUkZCOVB4VzRkNWxzbGxXdkZUWjNPNVRUUQ?oc=5",
+          "source": "Google News - ผ่อนมือถือ (Thailand)",
+          "tags": [
+            "th"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
           "id": "d192e4703b",
           "section_id": "01",
           "section": "01 今日信息流",
@@ -5008,6 +5025,23 @@
           "has_numbers": false
         },
         {
+          "id": "98d223ad65",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-16",
+          "time_raw": "12-16",
+          "title": "Apple Managed Financing 逾期未付，iPhone 应用将被封锁 - Pasquale Pillitteri",
+          "summary": "Apple Managed Financing 逾期未付，iPhone 应用将被封锁 Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONDBFWnR5RFdJUU5OdGxESlh6YmE5VmU3OFVYRWhnLWtjOWdJenNNdEhaUE9YQUZjaS1sNmJ0QmljR3ZDVjkyNERSSnNNTUJTZnByMXR0Wll6N256Zk1INThZNmx3V2RtTUt5TVExblNqZklMcnNFcUhYdllZSF9SNGVhVGlLVFVTUGl4WllIZ1ZJX0JWeTBXb2h3NVE?oc=5",
+          "source": "Google News - 手机分期 / 锁机",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
           "id": "f5e9b35572",
           "section_id": "01",
           "section": "01 今日信息流",
@@ -5025,7 +5059,7 @@
           "has_numbers": false
         }
       ],
-      "report_count": 8
+      "report_count": 10
     },
     {
       "id": "3228dc2401",
