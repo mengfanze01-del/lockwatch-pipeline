@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T00:08:24+00:00",
-  "count": 804,
+  "generated_at": "2026-12-17T07:00:32+00:00",
+  "count": 803,
   "items": [
     {
       "id": "d538d54538",
@@ -5076,6 +5076,23 @@
           "has_numbers": false
         },
         {
+          "id": "e53d0f2539",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-17",
+          "time_raw": "12-17",
+          "title": "iPhone Restricted Mode: what a missed payment locks - TechCity",
+          "summary": "iPhone Restricted Mode: what a missed payment locks TechCity",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jUkVqOGRCMm9iVU5VejVIdm1tMWtiR3BuVVhRVjR1Tmg0Y1FPeW1MY1o0RktMM3JtOTAwWUpERUFVOHpvLWpEU2huZXZaUTFFX1lsVThYOGhobGdsaHRuRzVlTm9La3FickVRMnlmYXdFMV9sQUVV?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
           "id": "f5e9b35572",
           "section_id": "01",
           "section": "01 今日信息流",
@@ -5093,7 +5110,7 @@
           "has_numbers": false
         }
       ],
-      "report_count": 11
+      "report_count": 12
     },
     {
       "id": "e02f141b0c",
@@ -11930,23 +11947,6 @@
       "is_core": false,
       "origin": "fetcher",
       "has_numbers": true
-    },
-    {
-      "id": "a10744ced4",
-      "section_id": "05",
-      "section": "05 区域市场",
-      "date": "2026-12-17",
-      "time_raw": "12-17",
-      "title": "Apple Managed Financing, iPhone в рассрочку и блокировка - Meteora Web",
-      "summary": "Apple Managed Financing, iPhone в рассрочку и блокировка Meteora Web",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmFGQWFKa3NGaUMyY1hWazJpZkxkRGpNLUpKTl95Z0JmU1JObDRfb2Q0Q2xnd2d3Rkx0V3pYS1ZYVVZ2TEtxQTItaG1KMV9KbEJCWHV5MjRPUWdEYTY3V1lLbHJuYkhjRnh2cnFjUDhLd2w4YU5ITjhJWnpYczctaUtiaWUzVVB6dWtydDdXcmZwLTMxRUtCZUE5dzk4QQ?oc=5",
-      "source": "Google News - рассрочка смартфон",
-      "tags": [
-        "ru"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": false
     },
     {
       "id": "869647cf12",

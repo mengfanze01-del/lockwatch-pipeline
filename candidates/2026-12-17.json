@@ -1,20 +1,59 @@
 {
   "date": "2026-12-17",
-  "input": 49,
-  "dropped_duplicate": 47,
+  "input": 55,
+  "dropped_duplicate": 52,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
-  "downgraded_no_numbers": 2,
-  "accepted": 2,
+  "downgraded_no_numbers": 3,
+  "accepted": 3,
   "accepted_hit_in": {
-    "title": 2,
-    "body": 2
+    "title": 3,
+    "body": 3
   },
   "by_section": {
-    "05": 1,
+    "05": 2,
     "01": 1
   },
   "items": [
+    {
+      "id": "e53d0f2539",
+      "section_id": "05",
+      "date": "2026-12-17",
+      "time_raw": "12-17",
+      "title": "iPhone Restricted Mode: what a missed payment locks - TechCity",
+      "summary": "iPhone Restricted Mode: what a missed payment locks TechCity",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jUkVqOGRCMm9iVU5VejVIdm1tMWtiR3BuVVhRVjR1Tmg0Y1FPeW1MY1o0RktMM3JtOTAwWUpERUFVOHpvLWpEU2huZXZaUTFFX1lsVThYOGhobGdsaHRuRzVlTm9La3FickVRMnlmYXdFMV9sQUVV?oc=5",
+      "source": "Google News - Africa phone installment",
+      "source_tier": null,
+      "region": "mea",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "restricted mode"
+        ],
+        "body_hits": [
+          "restricted mode"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
     {
       "id": "a10744ced4",
       "section_id": "05",
