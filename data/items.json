@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T07:00:32+00:00",
-  "count": 803,
+  "generated_at": "2026-12-17T18:17:58+00:00",
+  "count": 805,
   "items": [
     {
       "id": "d538d54538",
@@ -4905,11 +4905,28 @@
       "has_numbers": true
     },
     {
-      "id": "aa8e051540",
+      "id": "e02f141b0c",
       "section_id": "01",
       "section": "01 今日信息流",
       "date": "2026-12-17",
       "time_raw": "12-17",
+      "title": "苹果推新分期付款，逾期就限用手机 - 观察者网",
+      "summary": "苹果推新分期付款，逾期就限用手机 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Pclp4MmlYaFIwc19GREpFbmcwbU9wYkxIRXJsM2gtcjhubUZlYV9vRHItYWZoQTlPV0JHd2p5dUJYbXM2dkxjelFvaHUyWnB4b0ZzWUpQR3Z6bm0zVGpKdDd0WEM?oc=5",
+      "source": "Google News - 手机分期 / 锁机",
+      "tags": [
+        "global"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false
+    },
+    {
+      "id": "aa8e051540",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-12-18",
+      "time_raw": "12-18",
       "title": "What is Apple’s ‘Restricted Mode’? Everything You Need to Know About Managed Financing - Analytics Insight",
       "summary": "What is Apple’s ‘Restricted Mode’? Everything You Need to Know About Managed Financing Analytics Insight",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTjFURGhCVzdHQ0xsRVk4QlB2Y3RIWlRVU0FZQk1yYjctU0NYWjBxYWc5RmllTjQ4M2pDNmVVbWc0WDVsWnY4RUMwVl9HeHFYZGJFTG91eWhOVHc5R1czZm5ZU0NUZXFab1dUcm8zOUg3VWw1RjhJYUN3N3NfUVczdnZjNGtXNUZ3djIwZmFmX3p2T2VZblZCRjZkQVJ1TWlfTlBCRFpLamlJNUhWbDJsZ0NmblJpTnQzc0pNNlRCSGdaSk900gHSAUFVX3lxTE5TTHJKN19YZjRrWEYzV1ppQTNJdkl5aHJKWG1GcjczZGt3TFVFRVEtYkN5aTZ1YXZNb2hMM1d5czBxU2ZER185Y2hrcHBNSENybUN1T2VQZUF5Sy1mWmFqdFVYdTdmcW1wREphSlRVdFlweHFRZzRpd2RLRmNpR0k5Z1JFZjJyclcwWE4xUmpwS2VvMklDenpFaDlabEZocWRkVGtoVEVDTVBfYkRjVTFVeVBoWkJmamg0a1NvaUQtWnVuTVhvd0tWekoyYV91VkpSZw?oc=5",
@@ -5025,6 +5042,23 @@
           "has_numbers": false
         },
         {
+          "id": "975a2fcb4f",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-18",
+          "time_raw": "12-18",
+          "title": "iPhone: New 'Restricted Mode' Can Block Apps If You Miss a Payment - SecNews.gr",
+          "summary": "iPhone: New 'Restricted Mode' Can Block Apps If You Miss a Payment SecNews.gr",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sbmRObWhkQ0ZWdU40R05GZUllSDQ0T2U0UGtjVXZSNks4bWtMcGd5UEgtTmtmQVQ3QWUxV0t0c0xoNGJ6S2xtcWx5clJzNDhhTExFaXM4YUw1YlVMeU5XVkRiTjFuVEQxaVRGVThhbjlVM2tabWRPTGh4Yw?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
           "id": "ae1b601994",
           "section_id": "01",
           "section": "01 今日信息流",
@@ -5110,24 +5144,7 @@
           "has_numbers": false
         }
       ],
-      "report_count": 12
-    },
-    {
-      "id": "e02f141b0c",
-      "section_id": "01",
-      "section": "01 今日信息流",
-      "date": "2026-12-17",
-      "time_raw": "12-17",
-      "title": "苹果推新分期付款，逾期就限用手机 - 观察者网",
-      "summary": "苹果推新分期付款，逾期就限用手机 观察者网",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Pclp4MmlYaFIwc19GREpFbmcwbU9wYkxIRXJsM2gtcjhubUZlYV9vRHItYWZoQTlPV0JHd2p5dUJYbXM2dkxjelFvaHUyWnB4b0ZzWUpQR3Z6bm0zVGpKdDd0WEM?oc=5",
-      "source": "Google News - 手机分期 / 锁机",
-      "tags": [
-        "global"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": false
+      "report_count": 13
     },
     {
       "id": "82ef9236bc",
@@ -5609,6 +5626,23 @@
       "is_core": false,
       "origin": "agent_scan",
       "has_numbers": false
+    },
+    {
+      "id": "7f80b01335",
+      "section_id": "02",
+      "section": "02 今日泰国锁机",
+      "date": "2026-12-18",
+      "time_raw": "12-18",
+      "title": "กสิกรไทยฯผ่าครัวเรือนไทย 53% เงินตึงมือ แบกภาระผ่อนท่วม คนหนี้สูงแห่พึ่ง ‘BNPL-สหกรณ์’\n.\nแม้แนวโน้มสัดส่วนหนี้ครัวเรือนต่อผลิตภัณฑ์มวลรวมในประเทศ(จีดีพี) ของไทยจะปรับลดลง แต่ตัวเลขดังกล่าวอาจยังไม่สะท้อนสถานะทางการเงินที่แท้จริงของครัวเรือน\n.\nเพราะลูกหนี้จำนวนมากยังเผชิญข้อจำกัดด้านสภาพคล่อง มีเงินออมรองรับเหตุฉุกเฉินไม่เพียงพอ และมีภาระผ่อนชำระหนี้ในระดับสูง โดยเฉพาะกลุ่มรายได้ไม่เกิน 30,000 บาทต่อเดือน ซึ่งมีความคาดหวังต่อสถานะการเงินในอนาคตต่ำกว่ากลุ่มรายได้สูงกว่า\n.\nดร.กาญจนา โชคไพศาลศิลป์ ผู้บริหารงานวิจัย ศูนย์วิจัยกสิกรไทย ประเมินว่า สัดส่วนหนี้ครัวเรือนต่อผลิตภัณฑ์มวลรวมในประเทศ(จีดีพี) ในปี 2570 มีแนวโน้มอยู่ที่ 81.0-83.0% โดยทยอยปรับลดลงต่อเนื่องจากปี 2565 เนื่องจากหนี้ครัวเรือนขยายตัวช้ากว่าจีดีพี\n.\nประกอบกับสินเชื่อรายย่อยชะลอลงจากความระมัดระวังในการปล่อยสินเชื่อของสถาบันการเงิน และข้อจำกัดในการก่อหนี้ของครัวเรือน\n.\nการลดลงของสัดส่วนหนี้ครัวเรือนต่อจีดีพีไม่ได้หมายความว่าปัญหาความเปราะบางทางการเงินของครัวเรือนได้รับการแก้ไขแล้ว โดยผลสำรวจกลุ่มตัวอย่างลูกหนี้รายย่อยพบว่า 53% - Facebook",
+      "summary": "กสิกรไทยฯผ่าครัวเรือนไทย 53% เงินตึงมือ แบกภาระผ่อนท่วม คนหนี้สูงแห่พึ่ง ‘BNPL-สหกรณ์’ . แม้แนวโน้มสัดส่วนหนี้ครัวเรือนต่อผลิตภัณฑ์มวลรวมในประเทศ(จีดีพี) ของไทยจะปรับลดลง แต่ตัวเลขดังกล่าวอาจยังไม่สะท้อนสถานะทางการเงินที่แท้จริงของครัวเรือน . เพราะลูกหนี้จำนวนมากยังเผชิญข้อจำกัดด้านสภาพคล่อง มีเงินออมรองรับเหตุฉุกเฉินไม่เพียงพอ และมีภาระผ่อนชำระหนี้ในระดับสูง โดยเฉพาะกลุ่มรายได้ไม่เกิน 30,000 บาทต่อเดือน ซึ่งมีความคาดหวังต่อสถานะการเงินในอนาคตต่ำกว่ากลุ่มรายได้สูงกว่า . ดร.กาญจนา โชคไพศาลศิลป์ ผู้บริหารงานวิจัย ศูนย์วิจัยกสิกรไทย ประเมินว่า สัดส่วนหนี้ครัวเรือนต่อผลิตภัณฑ์มวลรวมในประเทศ(จีดีพี) ในปี 2570 มีแนวโน้มอยู่ที่ 81.0-83.0% โดยทยอยปรับลดลงต่อเนื่องจากปี 2565 เนื่องจากหนี้ครัวเรือนขยายตัวช้ากว่าจีดีพี . ประกอบกับสินเชื่อรายย่อยชะลอลงจากความระมัดระวังในการปล่อยสินเชื่อของสถาบันการเงิน และข้อจำกัดในการก่อหนี้ของครัวเรือน . การลดลงของสัดส่วนหนี้ครัวเรือนต่อจีดีพีไม่ได้หมายความว่าปัญหาความเปราะบางทางการเงินของครัวเรือนได้รับการแก้ไขแล้ว โดยผลสำรวจกลุ่มตัวอย่างลูกหนี้รายย่อยพบว่า 53% Facebook",
+      "url": "https://news.google.com/rss/articles/CBMisgdBVV95cUxOTDI4RWozUk5XdnRvTE9ZR1VpcllYOERuUjZRcWtLR1FXbnUtcjZUTjBSeDBIZUI3SUp3aFhuUTl2dmFjM1cwUUlBTG94c0dtcTdUbEtMckFSQnBXNG42bGhvN3c1VnB0QnYtd1BSYTAybmpGNUVwbTZfNXl0Q0VxcFhncnB2bXMxU3BTbm9QVFJrVTVLaEQ1b1dTaU9TQWRhbDBZRG5ydFplZUVRWlFHYkZIcWotUFRJck53WUdlVDRLOXE5clJkMFBuQWxMZzNhc3I3VlBIVWZiZnUyNzk4TldaSUpaZXBLWWt1WVZJTUkwTFJXR3VFdzZXRHRmZ3I0cWxYMFM4aGNILVprVG41bGVvSjJrQmlCWEFBcndPWV9MQy1NQUNjUndobmNwLUdBbldhUFRUbVRLcjN3SWlGbWVwbVRuRjF3OEhuRlVFQlluaVJyLUdScVZ5WjVjNGFTRFNzMld1TTVxSnhZeUxsamduWkZfb0xWX3RfaW5mRGIxRGg1V0pSSWFvSG96Zm5SR3RrYkJqcC1NR2dEZGJoanBVMktla2FoRjgxanpqNDd1a0tWQmw3UUVXZG9nOG1DOWpDZ3hfQXg4d1lERjhPczA3b2F3bzRmV3R2dm5yVTEwVEtqMkpHb2JYdUt2M0NGZ3laYjA2eUVhMldkT082NldVQ18xNjY0TDdVT29ZRk1Mb2xVX0t0R1BMT0NIc01tS2hxZUN3NGM5eDVBS3RYdDUydHkzaFhhMk84a3VjeWYtUlBIZnpCQ2xqdzFSOHFsWHhjd3pxclpSX3RzS055VW5rMU5MbHJpWHFHWl9ZSm5yVzA4eUxBY3hTanhLMVByYV9vZ0tndmZ1dFRSekRsYVo2VVN3UERCanBwYkFYanpMWnNNNXdwLVYxWHkzOFBaYmJKZDlScldJTGQ3NVV2VG5LeXhhc0J0SndUQmNSYjhqSm9OMWF6Y0VkeWZ5U3p6YzhrV2s3Tm9lWmFWalJpc0xZZnpCdXlrR0dFcEl5T1o5Q1VRazYtMXRieUlNQXctamRWZXhZcXV3OEs1cFhJWktkTjMwYUtsS1VCVlZXdEhFeDBmeV9fbDhSaENpZmU3SV9QMmJNbGM0dlBieFh6aUdVMjRXZ2w2TXI5ZEJTWXRCRzdCWU1QSnJHOXBtOWxYbF9wUHExalE2OWQxbGVjTUpDTVoxcVRKT0stZUo5aUx1YXBRdy00NTVuZjVtVVVtT1Z0UHRlTkhqdWJza0IyWU9R?oc=5",
+      "source": "Google News - ผ่อนมือถือ (Thailand)",
+      "tags": [
+        "th"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
     },
     {
       "id": "915b6584ec",
@@ -11943,6 +11977,23 @@
       "source": "Inc42 (India startups / fintech)",
       "tags": [
         "in"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
+    {
+      "id": "d0f40e3a99",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-18",
+      "time_raw": "12-18",
+      "title": "Onfon Mobile seeks $100m to meet surging demand for phone financing - africabusinessplus.com",
+      "summary": "Onfon Mobile seeks $100m to meet surging demand for phone financing africabusinessplus.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEJ5WlBuc0RDZjVNZUEzYURBZnJGRGRYTk4ySkRrc0cxcXFab3lCZG5wRHMyWEJLYlNOX1lSTGZPZ0tnSkxtZkFBOXF5WHhLVGZfZHYtTE9YUGIwMnVGNk4zSWE5U3VLMjYtYzctZkJ6OGQ5X2tWczBET0ROd1hfLVZORmlfTjdVTWJvRk1YM3kxOEpyRkExUDBSVGdKTkxMVTluU3NfYWdGazE4Vm8xOVl3?oc=5",
+      "source": "Google News - Africa phone installment",
+      "tags": [
+        "mea"
       ],
       "is_core": false,
       "origin": "fetcher",

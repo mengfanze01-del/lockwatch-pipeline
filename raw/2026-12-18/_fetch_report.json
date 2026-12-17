@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-18",
+  "ok": 60,
+  "total": 67,
+  "items": 1234,
+  "report": [
+    {
+      "source_id": "samsung-newsroom-global",
+      "ok": true,
+      "items": 13,
+      "dropped_old": 37,
+      "err": null,
+      "elapsed_ms": 289
+    },
+    {
+      "source_id": "samsung-newsroom-in",
+      "ok": true,
+      "items": 6,
+      "dropped_old": 4,
+      "err": null,
+      "elapsed_ms": 2780
+    },
+    {
+      "source_id": "samsung-newsroom-kr",
+      "ok": true,
+      "items": 12,
+      "dropped_old": 8,
+      "err": null,
+      "elapsed_ms": 2646
+    },
+    {
+      "source_id": "samsung-newsroom-uk",
+      "ok": true,
+      "items": 7,
+      "dropped_old": 3,
+      "err": null,
+      "elapsed_ms": 1972
+    },
+    {
+      "source_id": "samsung-newsroom-es",
+      "ok": true,
+      "items": 6,
+      "dropped_old": 4,
+      "err": null,
+      "elapsed_ms": 2414
+    },
+    {
+      "source_id": "samsung-newsroom-latin",
+      "ok": true,
+      "items": 10,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 2506
+    },
+    {
+      "source_id": "samsung-newsroom-mx",
+      "ok": true,
+      "items": 10,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 2509
+    },
+    {
+      "source_id": "samsung-newsroom-br",
+      "ok": true,
+      "items": 10,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 2432
+    },
+    {
+      "source_id": "samsung-newsroom-co",
+      "ok": true,
+      "items": 5,
+      "dropped_old": 5,
+      "err": null,
+      "elapsed_ms": 2527
+    },
+    {
+      "source_id": "samsung-newsroom-za",
+      "ok": true,
+      "items": 6,
+      "dropped_old": 4,
+      "err": null,
+      "elapsed_ms": 3055
+    },
+    {
+      "source_id": "samsung-newsroom-ph",
+      "ok": true,
+      "items": 2,
+      "dropped_old": 8,
+      "err": null,
+      "elapsed_ms": 2026
+    },
+    {
+      "source_id": "samsung-newsroom-vn",
+      "ok": true,
+      "items": 4,
+      "dropped_old": 6,
+      "err": null,
+      "elapsed_ms": 2516
+    },
+    {
+      "source_id": "samsung-newsroom-th",
+      "ok": true,
+      "items": 10,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 2408
+    },
+    {
+      "source_id": "samsung-newsroom-id",
+      "ok": true,
+      "items": 4,
+      "dropped_old": 6,
+      "err": null,
+      "elapsed_ms": 2533
+    },
+    {
+      "source_id": "gsmarena-news",
+      "ok": true,
+      "items": 20,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 852
+    },
+    {
+      "source_id": "androidauthority",
+      "ok": true,
+      "items": 80,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 459
+    },
+    {
+      "source_id": "androidpolice",
+      "ok": true,
+      "items": 10,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 180
+    },
+    {
+      "source_id": "9to5google",
+      "ok": true,
+      "items": 100,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 59
+    },
+    {
+      "source_id": "xda-developers",
+      "ok": true,
+      "items": 10,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 183
+    },
+    {
+      "source_id": "theverge-mobile",
+      "ok": true,
+      "items": 5,
+      "dropped_old": 5,
+      "err": null,
+      "elapsed_ms": 3186
+    },
+    {
+      "source_id": "engadget-mobile",
+      "ok": true,
+      "items": 20,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 81
+    },
+    {
+      "source_id": "techcrunch-mobile",
+      "ok": true,
+      "items": 20,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 63
+    },
+    {
+      "source_id": "91mobiles",
+      "ok": true,
+      "items": 100,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 399
+    },
+    {
+      "source_id": "gadgets360",
+      "ok": true,
+      "items": 100,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 225
+    },
+    {
+      "source_id": "mysmartprice",
+      "ok": true,
+      "items": 0,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 95
+    },
+    {
+      "source_id": "beartai",
+      "ok": true,
+      "items": 0,
+      "dropped_old": 20,
+      "err": null,
+      "elapsed_ms": 4583
+    },
+    {
+      "source_id": "gizmochina",
+      "ok": true,
+      "items": 40,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 269
+    },
+    {
+      "source_id": "hitech-mail-ru",
+      "ok": true,
+      "items": 50,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 1528
+    },
+    {
+      "source_id": "4pda",
+      "ok": true,
+      "items": 30,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 164
+    },
+    {
+      "source_id": "ixbt-ru",
+      "ok": true,
+      "items": 50,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 1465
+    },
+    {
+      "source_id": "xataka-movil",
+      "ok": true,
+      "items": 30,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 385
+    },
+    {
+      "source_id": "andro4all",
+      "ok": true,
+      "items": 15,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 589
+    },
+    {
+      "source_id": "gizmodo-es",
+      "ok": true,
+      "items": 20,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 7672
+    },
+    {
+      "source_id": "aitnews",
+      "ok": true,
+      "items": 10,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 843
+    },
+    {
+      "source_id": "gn-device-financing",
+      "ok": true,
+      "items": 29,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 285
+    },
+    {
+      "source_id": "gn-players",
+      "ok": true,
+      "items": 9,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 2437
+    },
+    {
+      "source_id": "gn-africa-installment",
+      "ok": true,
+      "items": 31,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 2788
+    },
+    {
+      "source_id": "gn-india-emi",
+      "ok": true,
+      "items": 2,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 2226
+    },
+    {
+      "source_id": "gn-latam-phone-financing",
+      "ok": true,
+      "items": 61,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 2726
+    },
+    {
+      "source_id": "gn-thai-installment",
+      "ok": true,
+      "items": 21,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 2360
+    },
+    {
+      "source_id": "gn-zh-phone-installment",
+      "ok": true,
+      "items": 5,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 2409
+    },
+    {
+      "source_id": "gn-ru-installment",
+      "ok": true,
+      "items": 6,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 5887
+    },
+    {
+      "source_id": "gn-samsung-financing",
+      "ok": true,
+      "items": 40,
+      "dropped_old": 7,
+      "err": null,
+      "elapsed_ms": 2605
+    },
+    {
+      "source_id": "gn-samsung-kr",
+      "ok": true,
+      "items": 18,
+      "dropped_old": 2,
+      "err": null,
+      "elapsed_ms": 2383
+    },
+    {
+      "source_id": "gn-samsung-in",
+      "ok": true,
+      "items": 33,
+      "dropped_old": 2,
+      "err": null,
+      "elapsed_ms": 2637
+    },
+    {
+      "source_id": "gn-samsung-latam",
+      "ok": true,
+      "items": 7,
+      "dropped_old": 10,
+      "err": null,
+      "elapsed_ms": 2400
+    },
+    {
+      "source_id": "businessday-ng",
+      "ok": true,
+      "items": 5,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 510
+    },
+    {
+      "source_id": "vanguard-ng",
+      "ok": true,
+      "items": 20,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 216
+    },
+    {
+      "source_id": "tribune-ng",
+      "ok": true,
+      "items": 20,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 121
+    },
+    {
+      "source_id": "inc42",
+      "ok": true,
+      "items": 24,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 223
+    },
+    {
+      "source_id": "latamlist",
+      "ok": true,
+      "items": 10,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 113
+    },
+    {
+      "source_id": "techish-kenya",
+      "ok": true,
+      "items": 40,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 750
+    },
+    {
+      "source_id": "trustonic-blog",
+      "ok": true,
+      "items": 0,
+      "dropped_old": 15,
+      "err": null,
+      "elapsed_ms": 1074
+    },
+    {
+      "source_id": "fintechtimes",
+      "ok": true,
+      "items": 10,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 289
+    },
+    {
+      "source_id": "pymnts",
+      "ok": true,
+      "items": 10,
+      "dropped_old": 0,
+      "err": null,
+      "elapsed_ms": 65
+    },
+    {
+      "source_id": "techcrunch-fintech",
+      "ok": true,
+      "items": 3,
+      "dropped_old": 17,
+      "err": null,
+      "elapsed_ms": 31
+    },
+    {
+      "source_id": "reddit-android",
+      "ok": false,
+      "items": 0,
+      "dropped_old": 0,
+      "err": "http: HTTP Error 429: Too Many Requests",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "reddit-xiaomi",
+      "ok": false,
+      "items": 0,
+      "dropped_old": 0,
+      "err": "http: HTTP Error 429: Too Many Requests",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "reddit-samsung",
+      "ok": false,
+      "items": 0,
+      "dropped_old": 0,
+      "err": "http: HTTP Error 429: Too Many Requests",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "reddit-oppo",
+      "ok": false,
+      "items": 0,
+      "dropped_old": 0,
+      "err": "http: HTTP Error 429: Too Many Requests",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "reddit-vivo",
+      "ok": false,
+      "items": 0,
+      "dropped_old": 0,
+      "err": "http: HTTP Error 429: Too Many Requests",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "reddit-honor",
+      "ok": false,
+      "items": 0,
+      "dropped_old": 0,
+      "err": "http: HTTP Error 429: Too Many Requests",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "reddit-tecno",
+      "ok": false,
+      "items": 0,
+      "dropped_old": 0,
+      "err": "http: HTTP Error 429: Too Many Requests",
+      "elapsed_ms": null
+    },
+    {
+      "source_id": "mkbhd-channel",
+      "ok": true,
+      "items": 5,
+      "dropped_old": 10,
+      "err": null,
+      "elapsed_ms": 28
+    },
+    {
+      "source_id": "mrwhosetheboss",
+      "ok": true,
+      "items": 8,
+      "dropped_old": 7,
+      "err": null,
+      "elapsed_ms": 2525
+    },
+    {
+      "source_id": "geekyranjit",
+      "ok": true,
+      "items": 1,
+      "dropped_old": 14,
+      "err": null,
+      "elapsed_ms": 2690
+    },
+    {
+      "source_id": "technical-guruji",
+      "ok": true,
+      "items": 1,
+      "dropped_old": 14,
+      "err": null,
+      "elapsed_ms": 2508
+    }
+  ]
+}
