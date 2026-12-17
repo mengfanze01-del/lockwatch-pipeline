@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "count": 2,
+  "count": 5,
   "items": [
     {
       "id": "aa8e051540",
@@ -209,6 +209,57 @@
       "is_core": false,
       "origin": "fetcher",
       "has_numbers": false
+    },
+    {
+      "id": "1f73251116",
+      "section_id": "02",
+      "section": "02 今日泰国锁机",
+      "date": "2026-12-17",
+      "time_raw": "12-16 17:54",
+      "title": "อยากผ่อนไอโฟนมาทางนี้ Apple เปิดตัว Managed Financing ระบบสินเชื่อ iPhone ผ่อนไปใช้ไป - DroidSans",
+      "summary": "泰国垂媒 DroidSans 报道 Apple 面向 iPhone 推出 Managed Financing 分期信贷（边还款边使用），逾期未付可限制应用访问，苹果自研设备锁式风控进入泰国市场关注视野。",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYms5U2NwcGpKQ19xdWJvVTkwcE9ESTFDYW5VbFFTTEktSHpqWW9hN2Zhbmo0TkN6RFB6REluaXEyZVNaV19WdjB5WXNpN1JES",
+      "source": "DroidSans",
+      "tags": [
+        "th"
+      ],
+      "is_core": false,
+      "origin": "agent_scan",
+      "has_numbers": false
+    },
+    {
+      "id": "a10744ced4",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-17",
+      "time_raw": "12-17",
+      "title": "Apple Managed Financing, iPhone в рассрочку и блокировка - Meteora Web",
+      "summary": "Apple Managed Financing, iPhone в рассрочку и блокировка Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmFGQWFKa3NGaUMyY1hWazJpZkxkRGpNLUpKTl95Z0JmU1JObDRfb2Q0Q2xnd2d3Rkx0V3pYS1ZYVVZ2TEtxQTItaG1KMV9KbEJCWHV5MjRPUWdEYTY3V1lLbHJuYkhjRnh2cnFjUDhLd2w4YU5ITjhJWnpYczctaUtiaWUzVVB6dWtydDdXcmZwLTMxRUtCZUE5dzk4QQ?oc=5",
+      "source": "Google News - рассрочка смартфон",
+      "tags": [
+        "ru"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false
+    },
+    {
+      "id": "d0cf10877e",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-12-17",
+      "time_raw": "12-16 10:29",
+      "title": "Samsung and Home Credit to expand Galaxy installment financing - Manila Bulletin",
+      "summary": "三星菲律宾扩大 Galaxy 分期融资合作：Samsung Finance powered by Home Credit 为购机用户提供分期方案（含 0 首付档位），进一步降低 Galaxy 购机门槛。",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenpiYWpUNDdiLWNYdERpa2dFYkJLdi1KWTZIcWRhU0M1WFJUbDZ6dVhvT2JmWERXZG1LM3RhRnJQNTUwdWV0UE9jZjMtU244N",
+      "source": "Manila Bulletin",
+      "tags": [
+        "ph"
+      ],
+      "is_core": false,
+      "origin": "agent_scan",
+      "has_numbers": true
     }
   ]
 }
