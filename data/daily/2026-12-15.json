@@ -1,24 +1,7 @@
 {
   "date": "2026-12-15",
-  "count": 2,
+  "count": 1,
   "items": [
-    {
-      "id": "89408d2e45",
-      "section_id": "01",
-      "section": "01 今日信息流",
-      "date": "2026-12-15",
-      "time_raw": "12-15",
-      "title": "iPhone Users Alert! 'Restricted Mode' May Lock Apps If Payments Are Delayed. Here's What Report Says - NDTV Profit",
-      "summary": "iPhone Users Alert! 'Restricted Mode' May Lock Apps If Payments Are Delayed. Here's What Report Says NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaC1OcUhkR2JoUWdLX2VyeXdEQ1JuSGZPNWhUYnF1aThRWnB4SEdHQkppenlDaEl3dUQ1SmFUMHIxcVFPbjdUMDV1TFFwT2p0TlY4ZEtHcHdRbEJ6TnppNk9XbEQ3S1c3ZGNCdHhXYVdpMmhYdm5mVk56N1k3ajlNT3Q4OVYtSGZEYmE5bGF2LXd1aVlNZmZPRVNYZS1JbUcwT1ZxUmhJVWNGUlRzZ3BFR2Q0R2VTekZidkhacDhhZFpjVHhsTmJ3UHVmdXFSeFFKQkJOY2d1YnVjV0E?oc=5",
-      "source": "Google News - device / managed financing",
-      "tags": [
-        "global"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": false
-    },
     {
       "id": "f047d6d0d0",
       "section_id": "05",

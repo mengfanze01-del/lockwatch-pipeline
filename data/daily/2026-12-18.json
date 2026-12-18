@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "id": "aa8e051540",
@@ -191,23 +191,6 @@
           "has_numbers": false
         },
         {
-          "id": "e53d0f2539",
-          "section_id": "05",
-          "section": "05 区域市场",
-          "date": "2026-12-17",
-          "time_raw": "12-17",
-          "title": "iPhone Restricted Mode: what a missed payment locks - TechCity",
-          "summary": "iPhone Restricted Mode: what a missed payment locks TechCity",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jUkVqOGRCMm9iVU5VejVIdm1tMWtiR3BuVVhRVjR1Tmg0Y1FPeW1MY1o0RktMM3JtOTAwWUpERUFVOHpvLWpEU2huZXZaUTFFX1lsVThYOGhobGdsaHRuRzVlTm9La3FickVRMnlmYXdFMV9sQUVV?oc=5",
-          "source": "Google News - Africa phone installment",
-          "tags": [
-            "mea"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": false
-        },
-        {
           "id": "f5e9b35572",
           "section_id": "01",
           "section": "01 今日信息流",
@@ -225,18 +208,18 @@
           "has_numbers": false
         }
       ],
-      "report_count": 13
+      "report_count": 12
     },
     {
-      "id": "975a2fcb4f",
+      "id": "5028fcfbcf",
       "section_id": "01",
       "section": "01 今日信息流",
       "date": "2026-12-18",
       "time_raw": "12-18",
-      "title": "iPhone: New 'Restricted Mode' Can Block Apps If You Miss a Payment - SecNews.gr",
-      "summary": "iPhone: New 'Restricted Mode' Can Block Apps If You Miss a Payment SecNews.gr",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sbmRObWhkQ0ZWdU40R05GZUllSDQ0T2U0UGtjVXZSNks4bWtMcGd5UEgtTmtmQVQ3QWUxV0t0c0xoNGJ6S2xtcWx5clJzNDhhTExFaXM4YUw1YlVMeU5XVkRiTjFuVEQxaVRGVThhbjlVM2tabWRPTGh4Yw?oc=5",
-      "source": "Google News - device / managed financing",
+      "title": "PayJoy Introduces Blockchain Publication of Loan Records to Strengthen Transparency - PR Newswire",
+      "summary": "PayJoy Introduces Blockchain Publication of Loan Records to Strengthen Transparency PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWFJ6RGhkZkNLM0ZfSnU1dHFwMkZ4UUNJbExwYjctUnI3LWFsS2Q4dzhpVVBDckNGTVBDajZ3ZXZybjJHWW5TUDVKQXhuaUJ5cEpLVVZiRGdQN3E2bEZkSnkwUmtPRnpwZUxwYU5UelhYdlBYbHd4Z3Rkc3d2SlVLREUzZXRwRFpWUE9ZVHB2X2VlYXBiM3dFT1UwUXI0X0JyVUl0TUJfX3BjUUxEcVM2ZG9ubkVSOFBTSnVDNXdRSGJDSjEzVUVnZGo3ZXJJdEdoQW0zRnpn?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
       "tags": [
         "global"
       ],
@@ -277,6 +260,78 @@
       "is_core": false,
       "origin": "fetcher",
       "has_numbers": true
+    },
+    {
+      "id": "8cffd417a6",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-12-18",
+      "time_raw": "12-18",
+      "title": "Samsung officially launches SmartPlan: Combining shopping and long-term protection services in a single solution. - Vietnam.vn",
+      "summary": "Samsung officially launches SmartPlan: Combining shopping and long-term protection services in a single solution. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblFfX0M0el9XUTkzTlI0Z2VsdmF4ZWYwYXpFZU1NZi1rQkNXSnRBdmJ3LUoxaXQ0bjlDc2ZSNlBfamlSVnhBblB3eWVBcTRybTJlemU1czlfQXF1S3gyTXBNV0l2UkJQRGFPNGhhRlV1ekdfQ21oQUN1NFJ0M0FPTzZab010anNsdEQ4Z3BiX3lISllpU0NFX3MwZWZGd1d1c3BId1dUak94OHJBdzlVNF9VbG52TkNSQjkxV0lKWGV3RHRHZHdkbG0zVkc?oc=5",
+      "source": "Google News - Samsung SmartPlan / Finance+ / financing",
+      "tags": [
+        "global"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false,
+      "first_seen": "2026-12-14",
+      "also_reported": [
+        {
+          "id": "33d0bcfa13",
+          "section_id": "08",
+          "section": "08 三星专档",
+          "date": "2026-12-18",
+          "time_raw": "12-18",
+          "title": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว - samsung.com",
+          "summary": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว samsung.com",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNc2owZ2pFRUx0VFFhZl9sbUR3MkVlOGtfM3JwcDQ5dklkaUdLVEFBcFdzN0hGM0ZNNkdreU0xcVJ1eXJobUgwM0R4d1lTQ2RUTHYxOU1QZkF1dUJYQU1OYk1hQ0RRdXRXSktLazk0QkFJNjViS3RHbGZJRlJnT0hOTXJOVU1NR1NzVWVIU0JpTEFTc0RzNVQzOWtwN3hlLU5GbW5kbXp0bjd5YWQxX0liMGxnTDlJVDRFWHY0U21vSGlkLVlQR0lvRlZpSkpvT3k2bHM3YkR5eHBLRUF3anpWLVBMb0Z4cHk5dGZ0eU1vWk9maWRhNzhJbTdSZEIxb2hHUVNaSFVSbXhfTjBYMG5BaXk3N0MyTEN6NkJSVnBrZl9OUjAtUkxHTHhKTkxXQWxGcmVlRg?oc=5",
+          "source": "Google News - ผ่อนมือถือ (Thailand)",
+          "tags": [
+            "th"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "5c1725c8f5",
+          "section_id": "08",
+          "section": "08 三星专档",
+          "date": "2026-12-14",
+          "time_raw": "12-14",
+          "title": "Samsung SmartPlan launches in Malaysia with instalments from RM29 a month - KLGadgetGuy",
+          "summary": "Samsung SmartPlan launches in Malaysia with instalments from RM29 a month KLGadgetGuy",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYXJyd1U0MVVSN3NXeXdKejlTRlBJVnVLal93ZDBLR1Q2MzFQM2NLTHVqZWJiUWY5UUdVbDE1aW9yS1FpZHdqckxxT1o1RG9NWGY1aTdsTnRkUXFxZDdVSnM3dWdpMDljUVRQOTJNUVJ3c2tYREhXQ09UMS1oWFB6U0t3?oc=5",
+          "source": "Google News - Samsung SmartPlan / Finance+ / financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": true
+        },
+        {
+          "id": "b4a0c059e6",
+          "section_id": "08",
+          "section": "08 三星专档",
+          "date": "2026-12-14",
+          "time_raw": "12-14",
+          "title": "Samsung launches SmartPlan, a combined installment and ext… - TechTimes Vietnam",
+          "summary": "Samsung launches SmartPlan, a combined installment and ext… TechTimes Vietnam",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHFId1pHMnROYUVDZ0N2bzllNUlzRHAzZ0x5TFI3YUQ0em5OTVhCYU8zRWFaUUVZRi1WQlFxM0JxMVRsd3ZIVFVvTmdYNzNsalB2RThRaWhEOUNqQ3JkTXV5aVNDRmZReXJrbG9jczBDTVFjSW9PWVlsRFY5dTZ3UU9TX0I1SUhQaV9ON3FvUTd0UEhHZ0E0ZXZLR29zQTBhOWdseldzeGtnX2UydVE?oc=5",
+          "source": "Google News - Samsung SmartPlan / Finance+ / financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        }
+      ],
+      "report_count": 4
     }
   ]
 }

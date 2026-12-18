@@ -1,19 +1,20 @@
 {
   "date": "2026-12-18",
-  "input": 42,
-  "dropped_duplicate": 39,
+  "input": 39,
+  "dropped_duplicate": 34,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
-  "downgraded_no_numbers": 1,
-  "accepted": 3,
+  "downgraded_no_numbers": 3,
+  "accepted": 5,
   "accepted_hit_in": {
-    "title": 3,
-    "body": 3
+    "title": 5,
+    "body": 5
   },
   "by_section": {
     "05": 1,
-    "01": 1,
-    "02": 1
+    "01": 2,
+    "02": 1,
+    "08": 1
   },
   "items": [
     {
@@ -85,6 +86,35 @@
       "origin": "fetcher"
     },
     {
+      "id": "5028fcfbcf",
+      "section_id": "01",
+      "date": "2026-12-18",
+      "time_raw": "12-18",
+      "title": "PayJoy Introduces Blockchain Publication of Loan Records to Strengthen Transparency - PR Newswire",
+      "summary": "PayJoy Introduces Blockchain Publication of Loan Records to Strengthen Transparency PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWFJ6RGhkZkNLM0ZfSnU1dHFwMkZ4UUNJbExwYjctUnI3LWFsS2Q4dzhpVVBDckNGTVBDajZ3ZXZybjJHWW5TUDVKQXhuaUJ5cEpLVVZiRGdQN3E2bEZkSnkwUmtPRnpwZUxwYU5UelhYdlBYbHd4Z3Rkc3d2SlVLREUzZXRwRFpWUE9ZVHB2X2VlYXBiM3dFT1UwUXI0X0JyVUl0TUJfX3BjUUxEcVM2ZG9ubkVSOFBTSnVDNXdRSGJDSjEzVUVnZGo3ZXJJdEdoQW0zRnpn?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "payjoy"
+        ],
+        "body_hits": [
+          "payjoy"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
       "id": "7f80b01335",
       "section_id": "02",
       "date": "2026-12-18",
@@ -111,6 +141,42 @@
         "comment_hits": []
       },
       "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "33d0bcfa13",
+      "section_id": "08",
+      "date": "2026-12-18",
+      "time_raw": "12-18",
+      "title": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว - samsung.com",
+      "summary": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNc2owZ2pFRUx0VFFhZl9sbUR3MkVlOGtfM3JwcDQ5dklkaUdLVEFBcFdzN0hGM0ZNNkdreU0xcVJ1eXJobUgwM0R4d1lTQ2RUTHYxOU1QZkF1dUJYQU1OYk1hQ0RRdXRXSktLazk0QkFJNjViS3RHbGZJRlJnT0hOTXJOVU1NR1NzVWVIU0JpTEFTc0RzNVQzOWtwN3hlLU5GbW5kbXp0bjd5YWQxX0liMGxnTDlJVDRFWHY0U21vSGlkLVlQR0lvRlZpSkpvT3k2bHM3YkR5eHBLRUF3anpWLVBMb0Z4cHk5dGZ0eU1vWk9maWRhNzhJbTdSZEIxb2hHUVNaSFVSbXhfTjBYMG5BaXk3N0MyTEN6NkJSVnBrZl9OUjAtUkxHTHhKTkxXQWxGcmVlRg?oc=5",
+      "source": "Google News - ผ่อนมือถือ (Thailand)",
+      "source_tier": null,
+      "region": "th",
+      "lang": "th",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "ซัมซุง",
+          "Samsung",
+          "Samsung"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "smartplan"
+        ],
+        "body_hits": [
+          "smartplan"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
       "origin": "fetcher"
     }
   ]

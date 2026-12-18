@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "count": 3,
+  "count": 2,
   "items": [
     {
       "id": "10b17f307b",
@@ -1089,61 +1089,6 @@
       "is_core": false,
       "origin": "fetcher",
       "has_numbers": false
-    },
-    {
-      "id": "8cffd417a6",
-      "section_id": "08",
-      "section": "08 三星专档",
-      "date": "2026-12-14",
-      "time_raw": "12-14",
-      "title": "Samsung officially launches SmartPlan: Combining shopping and long-term protection services in a single solution. - Vietnam.vn",
-      "summary": "Samsung officially launches SmartPlan: Combining shopping and long-term protection services in a single solution. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblFfX0M0el9XUTkzTlI0Z2VsdmF4ZWYwYXpFZU1NZi1rQkNXSnRBdmJ3LUoxaXQ0bjlDc2ZSNlBfamlSVnhBblB3eWVBcTRybTJlemU1czlfQXF1S3gyTXBNV0l2UkJQRGFPNGhhRlV1ekdfQ21oQUN1NFJ0M0FPTzZab010anNsdEQ4Z3BiX3lISllpU0NFX3MwZWZGd1d1c3BId1dUak94OHJBdzlVNF9VbG52TkNSQjkxV0lKWGV3RHRHZHdkbG0zVkc?oc=5",
-      "source": "Google News - Samsung SmartPlan / Finance+ / financing",
-      "tags": [
-        "global"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": false,
-      "first_seen": "2026-12-14",
-      "also_reported": [
-        {
-          "id": "5c1725c8f5",
-          "section_id": "08",
-          "section": "08 三星专档",
-          "date": "2026-12-14",
-          "time_raw": "12-14",
-          "title": "Samsung SmartPlan launches in Malaysia with instalments from RM29 a month - KLGadgetGuy",
-          "summary": "Samsung SmartPlan launches in Malaysia with instalments from RM29 a month KLGadgetGuy",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYXJyd1U0MVVSN3NXeXdKejlTRlBJVnVLal93ZDBLR1Q2MzFQM2NLTHVqZWJiUWY5UUdVbDE1aW9yS1FpZHdqckxxT1o1RG9NWGY1aTdsTnRkUXFxZDdVSnM3dWdpMDljUVRQOTJNUVJ3c2tYREhXQ09UMS1oWFB6U0t3?oc=5",
-          "source": "Google News - Samsung SmartPlan / Finance+ / financing",
-          "tags": [
-            "global"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": true
-        },
-        {
-          "id": "b4a0c059e6",
-          "section_id": "08",
-          "section": "08 三星专档",
-          "date": "2026-12-14",
-          "time_raw": "12-14",
-          "title": "Samsung launches SmartPlan, a combined installment and ext… - TechTimes Vietnam",
-          "summary": "Samsung launches SmartPlan, a combined installment and ext… TechTimes Vietnam",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHFId1pHMnROYUVDZ0N2bzllNUlzRHAzZ0x5TFI3YUQ0em5OTVhCYU8zRWFaUUVZRi1WQlFxM0JxMVRsd3ZIVFVvTmdYNzNsalB2RThRaWhEOUNqQ3JkTXV5aVNDRmZReXJrbG9jczBDTVFjSW9PWVlsRFY5dTZ3UU9TX0I1SUhQaV9ON3FvUTd0UEhHZ0E0ZXZLR29zQTBhOWdseldzeGtnX2UydVE?oc=5",
-          "source": "Google News - Samsung SmartPlan / Finance+ / financing",
-          "tags": [
-            "global"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": false
-        }
-      ],
-      "report_count": 3
     }
   ]
 }
