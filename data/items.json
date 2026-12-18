@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T18:17:58+00:00",
-  "count": 805,
+  "generated_at": "2026-12-18T00:08:58+00:00",
+  "count": 806,
   "items": [
     {
       "id": "d538d54538",
@@ -5145,6 +5145,23 @@
         }
       ],
       "report_count": 13
+    },
+    {
+      "id": "975a2fcb4f",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-12-18",
+      "time_raw": "12-18",
+      "title": "iPhone: New 'Restricted Mode' Can Block Apps If You Miss a Payment - SecNews.gr",
+      "summary": "iPhone: New 'Restricted Mode' Can Block Apps If You Miss a Payment SecNews.gr",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sbmRObWhkQ0ZWdU40R05GZUllSDQ0T2U0UGtjVXZSNks4bWtMcGd5UEgtTmtmQVQ3QWUxV0t0c0xoNGJ6S2xtcWx5clJzNDhhTExFaXM4YUw1YlVMeU5XVkRiTjFuVEQxaVRGVThhbjlVM2tabWRPTGh4Yw?oc=5",
+      "source": "Google News - device / managed financing",
+      "tags": [
+        "global"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false
     },
     {
       "id": "82ef9236bc",
