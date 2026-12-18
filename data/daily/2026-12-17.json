@@ -17,28 +17,7 @@
       ],
       "is_core": false,
       "origin": "fetcher",
-      "has_numbers": false,
-      "first_seen": "2026-12-15",
-      "also_reported": [
-        {
-          "id": "e53d0f2539",
-          "section_id": "05",
-          "section": "05 区域市场",
-          "date": "2026-12-17",
-          "time_raw": "12-17",
-          "title": "iPhone Restricted Mode: what a missed payment locks - TechCity",
-          "summary": "iPhone Restricted Mode: what a missed payment locks TechCity",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jUkVqOGRCMm9iVU5VejVIdm1tMWtiR3BuVVhRVjR1Tmg0Y1FPeW1MY1o0RktMM3JtOTAwWUpERUFVOHpvLWpEU2huZXZaUTFFX1lsVThYOGhobGdsaHRuRzVlTm9La3FickVRMnlmYXdFMV9sQUVV?oc=5",
-          "source": "Google News - Africa phone installment",
-          "tags": [
-            "mea"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": false
-        }
-      ],
-      "report_count": 2
+      "has_numbers": false
     },
     {
       "id": "e02f141b0c",

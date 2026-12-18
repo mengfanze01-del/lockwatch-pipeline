@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "count": 4,
+  "count": 3,
   "items": [
     {
       "id": "3228dc2401",
@@ -18,78 +18,6 @@
       "is_core": false,
       "origin": "fetcher",
       "has_numbers": true
-    },
-    {
-      "id": "8132095932",
-      "section_id": "04",
-      "section": "04 监管与合规",
-      "date": "2026-12-16",
-      "time_raw": "12-16",
-      "title": "Standard Bank expands partnership with M-KOPA to accelerate financial inclusion across Africa - Africa Private Equity News",
-      "summary": "Standard Bank expands partnership with M-KOPA to accelerate financial inclusion across Africa Africa Private Equity News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYU5XeUxDT1cwT0lZS2dQNkdWeVB6UGlYRjRMVktJQWpaWjYtOFFxcEdDTFJDYXh4WU9MY19GeldLV2VYdnJXd2FoRmtJaHhVVzR6TXpieGJUWFJONzBMUGN2eUVBaENmZXpMZ3A4aXpRWHlMRWJIZ3hKTTFsQTVhSw?oc=5",
-      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
-      "tags": [
-        "global"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": false,
-      "first_seen": "2026-12-15",
-      "also_reported": [
-        {
-          "id": "da0e8461bb",
-          "section_id": "04",
-          "section": "04 监管与合规",
-          "date": "2026-12-15",
-          "time_raw": "12-15",
-          "title": "Standard Bank expands partnership with M-KOPA to accelerate financial inclusion across Africa - Novus Press Bulletin",
-          "summary": "Standard Bank expands partnership with M-KOPA to accelerate financial inclusion across Africa Novus Press Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMU80MDRDQzZMTXVxT3hnMTY3Mlh0ZEJhSW82Y0VhSG5YSHI0NjNDejBGYUt0TlY0QllyMGRZZXViWEc5SkpkV3pnckE0aXV4WGhyRURCdERDak1PWUZUMHJIRDd6cGIxdEl0WWlkSTlWa3ZOMkljU1lMR0JRNW1mZ2M1WThVSUNxM2JudHB4TkZ5ZTJBN0NabEVWUUk2TmhkSzlKQUN3OHZETU01cklZMzlWZHctdzI4aEFPa3BKaXRtYUpCMjlwaWhFWQ?oc=5",
-          "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
-          "tags": [
-            "global"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": false
-        },
-        {
-          "id": "cbc4d10087",
-          "section_id": "04",
-          "section": "04 监管与合规",
-          "date": "2026-12-16",
-          "time_raw": "12-16",
-          "title": "Standard Bank, M-KOPA Deepen Financing Partnership - Nigeria Communications Week",
-          "summary": "Standard Bank, M-KOPA Deepen Financing Partnership Nigeria Communications Week",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQW5haUh6V3lKUm9Wd1dmY2k0a25nTG03SnJOaTRRdnkwUU1mMTR3Z05ObWthNmVJU3ZTZDcxb3BiTDhqb193R0ZRQTNlUGQtVjNHdG5ZNHhrOVlEcjRGeGNnd0Y2dzhNS3hkRlhscGhGZEVVeGxCRGwwTlAzSXNqZUkzRUl2WlFPZHhRX1AxQ1l4MVRzTzA3dGVZVTZnb1JhZ2NudGxlb3I?oc=5",
-          "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
-          "tags": [
-            "global"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": false
-        },
-        {
-          "id": "660fb2fa94",
-          "section_id": "04",
-          "section": "04 监管与合规",
-          "date": "2026-12-15",
-          "time_raw": "12-15",
-          "title": "Standard Bank deepens M-KOPA financing partnership - ITWeb Africa",
-          "summary": "Standard Bank deepens M-KOPA financing partnership ITWeb Africa",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFllMEpxYmk0NnBsSHJBYjFBdmYyMTNZVVl3NEFLV3J1cGZrZkFGVGJXUWZzcEpaLUFHQWNoYXl5TGwwNUNMcG90aXFlOXlKM3kweWY3QTBTdjkxNFBCUUh2dTM3UDcwYWpueDBGV19ocXhmTXBCdzlySWdnWDR6NEpRU0VhcHJuZGVobTNxT2h3eUdrdmh4RHJBUVo?oc=5",
-          "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
-          "tags": [
-            "global"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": false
-        }
-      ],
-      "report_count": 4
     },
     {
       "id": "6e4b863efe",

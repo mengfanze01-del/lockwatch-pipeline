@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-19",
+  "input": 43,
+  "dropped_duplicate": 37,
+  "dropped_exclusion": 0,
+  "dropped_irrelevant": 0,
+  "downgraded_no_numbers": 5,
+  "accepted": 6,
+  "accepted_hit_in": {
+    "title": 6,
+    "body": 5
+  },
+  "by_section": {
+    "01": 2,
+    "04": 1,
+    "08": 3
+  },
+  "items": [
+    {
+      "id": "afe9cd55fe",
+      "section_id": "01",
+      "date": "2026-12-19",
+      "time_raw": "12-19",
+      "title": "Apple Managed Financing Lets Lenders Control iPhone Usage - RS Web Solutions",
+      "summary": "Apple Managed Financing Lets Lenders Control iPhone Usage RS Web Solutions",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWE9tRHFEbWUwd1hxYjh0dnRDNXFMb3U1Ri0yUTdHdmhCUmFkeXFtZGJ6RHgtZExkQ09teXNIVi1yeXJQZTY2TThkU1ptdFVIVG9peTItYXVfRDdJNTZXY3VMUGk5UWRlWkF1RGpiRW52MXlqN1VzZGN3T0pTMXBPZTJGclpKRDJqRGsyUlVJSkE4TnRjdTdDbA?oc=5",
+      "source": "Google News - device / managed financing",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "Apple",
+          "iPhone",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "managed financing"
+        ],
+        "body_hits": [
+          "managed financing"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "ad26b1abb3",
+      "section_id": "01",
+      "date": "2026-12-19",
+      "time_raw": "12-19",
+      "title": "PayJoy Launches Blockchain-Based Loan Verification to Boost Investor Transparency - FF News",
+      "summary": "PayJoy Launches Blockchain-Based Loan Verification to Boost Investor Transparency FF News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcFhIQ0ZtTjViQWRzNnViNDE5dmR3MGFNalVVUnh6Tmg1cnZlajA4TVgwN1lYSWY0U3gwWWM1QzZnQ0Npck5teGJTdlhrVFp6cFFvOEFQRXFHN2hvRTZfYWpMZmdoekNhMXR6SmVvZFBoRWRlMmtUMF9ITHF4TWZjM241WVB5dzhOcENrcnYwN2VCbGh0bU5yanBsVXE4OVhYODNDYjljMDgyTnBfd1FFQ19OZw?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "payjoy"
+        ],
+        "body_hits": [
+          "payjoy"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "f5ce0f9096",
+      "section_id": "04",
+      "date": "2026-12-19",
+      "time_raw": "12-19",
+      "title": "Standard Bank deepens M-KOPA financing partnership - ITWeb Africa",
+      "summary": "Standard Bank deepens M-KOPA financing partnership ITWeb Africa",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFllMEpxYmk0NnBsSHJBYjFBdmYyMTNZVVl3NEFLV3J1cGZrZkFGVGJXUWZzcEpaLUFHQWNoYXl5TGwwNUNMcG90aXFlOXlKM3kweWY3QTBTdjkxNFBCUUh2dTM3UDcwYWpueDBGV19ocXhmTXBCdzlySWdnWDR6NEpRU0VhcHJuZGVobTNxT2h3eUdrdmh4RHJBUVo?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "m-kopa"
+        ],
+        "body_hits": [
+          "m-kopa"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "cf923ebf34",
+      "section_id": "08",
+      "date": "2026-12-19",
+      "time_raw": "12-19",
+      "title": "Samsung SmartPlan เปิดผ่อนมือถือพร้อม Care+ สูงสุด 24 เดือน เช็กส่วนลดและดอกเบี้ย - TechOffside",
+      "summary": "Samsung SmartPlan เปิดผ่อนมือถือพร้อม Care+ สูงสุด 24 เดือน เช็กส่วนลดและดอกเบี้ย TechOffside",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CNEIxY0hlQjk5M1BvM0tqelhHRDQ4dXl5cUI2ZFoyZmNXYnpzZmY3bkd6bFItVEdQZlRNc3ZGMWZtTmtvN25iYi02VHZyMndZRFFSMzNnaDdSUzU3ZnNBUFRuZU9mejItZkhrQi1UT25xXy0wMHg5Mk9YVk15QQ?oc=5",
+      "source": "Google News - ผ่อนมือถือ (Thailand)",
+      "source_tier": null,
+      "region": "th",
+      "lang": "th",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Samsung",
+          "Samsung"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "smartplan"
+        ],
+        "body_hits": [
+          "smartplan"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "ac06f265a2",
+      "section_id": "08",
+      "date": "2026-12-19",
+      "time_raw": "12-19",
+      "title": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว - ThaiPR.NET",
+      "summary": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว ThaiPR.NET",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OcXQyRDBmMm1XalJpZG5Pd1RGbmN4a21vQ1A2bW41UWFoSkFKZ1ljRHNnNFJVNGJxS3RiREZrN2poVWs2eXJEWA?oc=5",
+      "source": "Google News - ผ่อนมือถือ (Thailand)",
+      "source_tier": null,
+      "region": "th",
+      "lang": "th",
+      "brand_hits": {
+        "samsung": [
+          "ซัมซุง"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "smartplan"
+        ],
+        "body_hits": [
+          "smartplan"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "ac06f265a2",
+      "section_id": "08",
+      "date": "2026-12-19",
+      "time_raw": "12-19",
+      "title": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว",
+      "summary": "",
+      "url": "https://news.samsung.com/th/%e0%b8%8b%e0%b8%b1%e0%b8%a1%e0%b8%8b%e0%b8%b8%e0%b8%87%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%95%e0%b8%b1%e0%b8%a7-smartplan-%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b9%80%e0%b8%a5%e0%b8%b7",
+      "source": "Samsung Thailand Newsroom",
+      "source_tier": null,
+      "region": "th",
+      "lang": "th",
+      "brand_hits": {
+        "samsung": [
+          "ซัมซุง"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title"
+        ],
+        "title_hits": [
+          "smartplan"
+        ],
+        "body_hits": [],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    }
+  ]
+}
