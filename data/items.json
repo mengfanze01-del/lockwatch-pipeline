@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:02:05+00:00",
+  "generated_at": "2026-12-19T17:34:30+00:00",
   "count": 807,
   "items": [
     {
@@ -5201,8 +5201,8 @@
       "id": "5028fcfbcf",
       "section_id": "01",
       "section": "01 今日信息流",
-      "date": "2026-12-19",
-      "time_raw": "12-19",
+      "date": "2026-12-20",
+      "time_raw": "12-20",
       "title": "PayJoy Introduces Blockchain Publication of Loan Records to Strengthen Transparency - PR Newswire",
       "summary": "PayJoy Introduces Blockchain Publication of Loan Records to Strengthen Transparency PR Newswire",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWFJ6RGhkZkNLM0ZfSnU1dHFwMkZ4UUNJbExwYjctUnI3LWFsS2Q4dzhpVVBDckNGTVBDajZ3ZXZybjJHWW5TUDVKQXhuaUJ5cEpLVVZiRGdQN3E2bEZkSnkwUmtPRnpwZUxwYU5UelhYdlBYbHd4Z3Rkc3d2SlVLREUzZXRwRFpWUE9ZVHB2X2VlYXBiM3dFT1UwUXI0X0JyVUl0TUJfX3BjUUxEcVM2ZG9ubkVSOFBTSnVDNXdRSGJDSjEzVUVnZGo3ZXJJdEdoQW0zRnpn?oc=5",
@@ -5231,9 +5231,26 @@
           "is_core": false,
           "origin": "fetcher",
           "has_numbers": false
+        },
+        {
+          "id": "3e477f9eaf",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-20",
+          "time_raw": "12-20",
+          "title": "PayJoy Uses Ethereum Blockchain to Verify Loan Records - CoinTrust",
+          "summary": "PayJoy Uses Ethereum Blockchain to Verify Loan Records CoinTrust",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVnE2SEtMamNPTkNWY1g2bjdtWWlwNUE5MFNKd2Y5NGp1V2Jrd3NoMXFTNWVZbnBjVmQ0WGhWa3JFZjlJaVlER2dYUnNMd3M4aVNoU3BxeWN5WkE4SzVXMkpJWVF6RE02UTBoOXdndTVMdmEtaE5lTFhPTDBlMlV1RVJ0YWx4Rng4TVlDZF9wdVNlTzhPTHpV0gGcAUFVX3lxTE1LUW1nOHlnVjFuaWM2QTBWVnZlZWN5N3cwSHpKLVJZcGJXbDRKRmtlWXFfUnpJeDBMMTc3R0w2eVNMb3d6QnRrR1pMMmJhU1NCYUtzdmY0a1paTEp3WTZoWnVnOTJVTExvYU4yNFNXdHpIMjluMkhqSVZlSnJnRnBlQzlodUVOOFhvZUhyNF9ubl9iaThZMUlES2V5Yw?oc=5",
+          "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
         }
       ],
-      "report_count": 2
+      "report_count": 3
     },
     {
       "id": "82ef9236bc",
@@ -15079,8 +15096,8 @@
       "id": "33d0bcfa13",
       "section_id": "08",
       "section": "08 三星专档",
-      "date": "2026-12-19",
-      "time_raw": "12-19",
+      "date": "2026-12-20",
+      "time_raw": "12-20",
       "title": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว - samsung.com",
       "summary": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว samsung.com",
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNc2owZ2pFRUx0VFFhZl9sbUR3MkVlOGtfM3JwcDQ5dklkaUdLVEFBcFdzN0hGM0ZNNkdreU0xcVJ1eXJobUgwM0R4d1lTQ2RUTHYxOU1QZkF1dUJYQU1OYk1hQ0RRdXRXSktLazk0QkFJNjViS3RHbGZJRlJnT0hOTXJOVU1NR1NzVWVIU0JpTEFTc0RzNVQzOWtwN3hlLU5GbW5kbXp0bjd5YWQxX0liMGxnTDlJVDRFWHY0U21vSGlkLVlQR0lvRlZpSkpvT3k2bHM3YkR5eHBLRUF3anpWLVBMb0Z4cHk5dGZ0eU1vWk9maWRhNzhJbTdSZEIxb2hHUVNaSFVSbXhfTjBYMG5BaXk3N0MyTEN6NkJSVnBrZl9OUjAtUkxHTHhKTkxXQWxGcmVlRg?oc=5",
@@ -15093,6 +15110,23 @@
       "has_numbers": false,
       "first_seen": "2026-12-14",
       "also_reported": [
+        {
+          "id": "d4e426cdf1",
+          "section_id": "08",
+          "section": "08 三星专档",
+          "date": "2026-12-20",
+          "time_raw": "12-20",
+          "title": "Samsung SmartPlan เปิดตัวในไทย! ผ่อนมือถือ-แท็บเล็ตสูงสุด 24 เดือน พร้อมแพ็กเกจดูแลหลังการขาย - Thaimobilecenter",
+          "summary": "Samsung SmartPlan เปิดตัวในไทย! ผ่อนมือถือ-แท็บเล็ตสูงสุด 24 เดือน พร้อมแพ็กเกจดูแลหลังการขาย Thaimobilecenter",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1scWNkdHk3ZkJKNF9UaWpMS2gtWXZFWUNWbTBDaXdSVzB6UTlfUERXLW9JaEhIMC1yd3VyZlA0M05seFBfa2RibDlKUnRXdzRsd002aGVUa2Z4b09uZFVCbGJSbTFMemlORld5aDhMd2hHZlp2czhpeUNqaw?oc=5",
+          "source": "Google News - ผ่อนมือถือ (Thailand)",
+          "tags": [
+            "th"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": true
+        },
         {
           "id": "cf923ebf34",
           "section_id": "08",
@@ -15145,7 +15179,7 @@
           "has_numbers": false
         }
       ],
-      "report_count": 4
+      "report_count": 5
     },
     {
       "id": "968f8ed560",

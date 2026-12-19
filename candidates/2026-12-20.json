@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-20",
+  "input": 36,
+  "dropped_duplicate": 34,
+  "dropped_exclusion": 0,
+  "dropped_irrelevant": 0,
+  "downgraded_no_numbers": 1,
+  "accepted": 2,
+  "accepted_hit_in": {
+    "title": 2,
+    "body": 2
+  },
+  "by_section": {
+    "01": 1,
+    "08": 1
+  },
+  "items": [
+    {
+      "id": "3e477f9eaf",
+      "section_id": "01",
+      "date": "2026-12-20",
+      "time_raw": "12-20",
+      "title": "PayJoy Uses Ethereum Blockchain to Verify Loan Records - CoinTrust",
+      "summary": "PayJoy Uses Ethereum Blockchain to Verify Loan Records CoinTrust",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVnE2SEtMamNPTkNWY1g2bjdtWWlwNUE5MFNKd2Y5NGp1V2Jrd3NoMXFTNWVZbnBjVmQ0WGhWa3JFZjlJaVlER2dYUnNMd3M4aVNoU3BxeWN5WkE4SzVXMkpJWVF6RE02UTBoOXdndTVMdmEtaE5lTFhPTDBlMlV1RVJ0YWx4Rng4TVlDZF9wdVNlTzhPTHpV0gGcAUFVX3lxTE1LUW1nOHlnVjFuaWM2QTBWVnZlZWN5N3cwSHpKLVJZcGJXbDRKRmtlWXFfUnpJeDBMMTc3R0w2eVNMb3d6QnRrR1pMMmJhU1NCYUtzdmY0a1paTEp3WTZoWnVnOTJVTExvYU4yNFNXdHpIMjluMkhqSVZlSnJnRnBlQzlodUVOOFhvZUhyNF9ubl9iaThZMUlES2V5Yw?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "payjoy"
+        ],
+        "body_hits": [
+          "payjoy"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "d4e426cdf1",
+      "section_id": "08",
+      "date": "2026-12-20",
+      "time_raw": "12-20",
+      "title": "Samsung SmartPlan เปิดตัวในไทย! ผ่อนมือถือ-แท็บเล็ตสูงสุด 24 เดือน พร้อมแพ็กเกจดูแลหลังการขาย - Thaimobilecenter",
+      "summary": "Samsung SmartPlan เปิดตัวในไทย! ผ่อนมือถือ-แท็บเล็ตสูงสุด 24 เดือน พร้อมแพ็กเกจดูแลหลังการขาย Thaimobilecenter",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1scWNkdHk3ZkJKNF9UaWpMS2gtWXZFWUNWbTBDaXdSVzB6UTlfUERXLW9JaEhIMC1yd3VyZlA0M05seFBfa2RibDlKUnRXdzRsd002aGVUa2Z4b09uZFVCbGJSbTFMemlORld5aDhMd2hHZlp2czhpeUNqaw?oc=5",
+      "source": "Google News - ผ่อนมือถือ (Thailand)",
+      "source_tier": null,
+      "region": "th",
+      "lang": "th",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Samsung",
+          "Samsung"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "smartplan"
+        ],
+        "body_hits": [
+          "smartplan"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    }
+  ]
+}

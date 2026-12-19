@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "count": 4,
+  "count": 2,
   "items": [
     {
       "id": "aa8e051540",
@@ -279,44 +279,6 @@
       "report_count": 16
     },
     {
-      "id": "5028fcfbcf",
-      "section_id": "01",
-      "section": "01 今日信息流",
-      "date": "2026-12-19",
-      "time_raw": "12-19",
-      "title": "PayJoy Introduces Blockchain Publication of Loan Records to Strengthen Transparency - PR Newswire",
-      "summary": "PayJoy Introduces Blockchain Publication of Loan Records to Strengthen Transparency PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWFJ6RGhkZkNLM0ZfSnU1dHFwMkZ4UUNJbExwYjctUnI3LWFsS2Q4dzhpVVBDckNGTVBDajZ3ZXZybjJHWW5TUDVKQXhuaUJ5cEpLVVZiRGdQN3E2bEZkSnkwUmtPRnpwZUxwYU5UelhYdlBYbHd4Z3Rkc3d2SlVLREUzZXRwRFpWUE9ZVHB2X2VlYXBiM3dFT1UwUXI0X0JyVUl0TUJfX3BjUUxEcVM2ZG9ubkVSOFBTSnVDNXdRSGJDSjEzVUVnZGo3ZXJJdEdoQW0zRnpn?oc=5",
-      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
-      "tags": [
-        "global"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": false,
-      "first_seen": "2026-12-19",
-      "also_reported": [
-        {
-          "id": "ad26b1abb3",
-          "section_id": "01",
-          "section": "01 今日信息流",
-          "date": "2026-12-19",
-          "time_raw": "12-19",
-          "title": "PayJoy Launches Blockchain-Based Loan Verification to Boost Investor Transparency - FF News",
-          "summary": "PayJoy Launches Blockchain-Based Loan Verification to Boost Investor Transparency FF News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcFhIQ0ZtTjViQWRzNnViNDE5dmR3MGFNalVVUnh6Tmg1cnZlajA4TVgwN1lYSWY0U3gwWWM1QzZnQ0Npck5teGJTdlhrVFp6cFFvOEFQRXFHN2hvRTZfYWpMZmdoekNhMXR6SmVvZFBoRWRlMmtUMF9ITHF4TWZjM241WVB5dzhOcENrcnYwN2VCbGh0bU5yanBsVXE4OVhYODNDYjljMDgyTnBfd1FFQ19OZw?oc=5",
-          "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
-          "tags": [
-            "global"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": false
-        }
-      ],
-      "report_count": 2
-    },
-    {
       "id": "8132095932",
       "section_id": "04",
       "section": "04 监管与合规",
@@ -404,78 +366,6 @@
         }
       ],
       "report_count": 5
-    },
-    {
-      "id": "33d0bcfa13",
-      "section_id": "08",
-      "section": "08 三星专档",
-      "date": "2026-12-19",
-      "time_raw": "12-19",
-      "title": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว - samsung.com",
-      "summary": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว samsung.com",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNc2owZ2pFRUx0VFFhZl9sbUR3MkVlOGtfM3JwcDQ5dklkaUdLVEFBcFdzN0hGM0ZNNkdreU0xcVJ1eXJobUgwM0R4d1lTQ2RUTHYxOU1QZkF1dUJYQU1OYk1hQ0RRdXRXSktLazk0QkFJNjViS3RHbGZJRlJnT0hOTXJOVU1NR1NzVWVIU0JpTEFTc0RzNVQzOWtwN3hlLU5GbW5kbXp0bjd5YWQxX0liMGxnTDlJVDRFWHY0U21vSGlkLVlQR0lvRlZpSkpvT3k2bHM3YkR5eHBLRUF3anpWLVBMb0Z4cHk5dGZ0eU1vWk9maWRhNzhJbTdSZEIxb2hHUVNaSFVSbXhfTjBYMG5BaXk3N0MyTEN6NkJSVnBrZl9OUjAtUkxHTHhKTkxXQWxGcmVlRg?oc=5",
-      "source": "Google News - ผ่อนมือถือ (Thailand)",
-      "tags": [
-        "th"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": false,
-      "first_seen": "2026-12-14",
-      "also_reported": [
-        {
-          "id": "cf923ebf34",
-          "section_id": "08",
-          "section": "08 三星专档",
-          "date": "2026-12-19",
-          "time_raw": "12-19",
-          "title": "Samsung SmartPlan เปิดผ่อนมือถือพร้อม Care+ สูงสุด 24 เดือน เช็กส่วนลดและดอกเบี้ย - TechOffside",
-          "summary": "Samsung SmartPlan เปิดผ่อนมือถือพร้อม Care+ สูงสุด 24 เดือน เช็กส่วนลดและดอกเบี้ย TechOffside",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CNEIxY0hlQjk5M1BvM0tqelhHRDQ4dXl5cUI2ZFoyZmNXYnpzZmY3bkd6bFItVEdQZlRNc3ZGMWZtTmtvN25iYi02VHZyMndZRFFSMzNnaDdSUzU3ZnNBUFRuZU9mejItZkhrQi1UT25xXy0wMHg5Mk9YVk15QQ?oc=5",
-          "source": "Google News - ผ่อนมือถือ (Thailand)",
-          "tags": [
-            "th"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": true
-        },
-        {
-          "id": "5c1725c8f5",
-          "section_id": "08",
-          "section": "08 三星专档",
-          "date": "2026-12-14",
-          "time_raw": "12-14",
-          "title": "Samsung SmartPlan launches in Malaysia with instalments from RM29 a month - KLGadgetGuy",
-          "summary": "Samsung SmartPlan launches in Malaysia with instalments from RM29 a month KLGadgetGuy",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYXJyd1U0MVVSN3NXeXdKejlTRlBJVnVLal93ZDBLR1Q2MzFQM2NLTHVqZWJiUWY5UUdVbDE1aW9yS1FpZHdqckxxT1o1RG9NWGY1aTdsTnRkUXFxZDdVSnM3dWdpMDljUVRQOTJNUVJ3c2tYREhXQ09UMS1oWFB6U0t3?oc=5",
-          "source": "Google News - Samsung SmartPlan / Finance+ / financing",
-          "tags": [
-            "global"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": true
-        },
-        {
-          "id": "b4a0c059e6",
-          "section_id": "08",
-          "section": "08 三星专档",
-          "date": "2026-12-14",
-          "time_raw": "12-14",
-          "title": "Samsung launches SmartPlan, a combined installment and ext… - TechTimes Vietnam",
-          "summary": "Samsung launches SmartPlan, a combined installment and ext… TechTimes Vietnam",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHFId1pHMnROYUVDZ0N2bzllNUlzRHAzZ0x5TFI3YUQ0em5OTVhCYU8zRWFaUUVZRi1WQlFxM0JxMVRsd3ZIVFVvTmdYNzNsalB2RThRaWhEOUNqQ3JkTXV5aVNDRmZReXJrbG9jczBDTVFjSW9PWVlsRFY5dTZ3UU9TX0I1SUhQaV9ON3FvUTd0UEhHZ0E0ZXZLR29zQTBhOWdseldzeGtnX2UydVE?oc=5",
-          "source": "Google News - Samsung SmartPlan / Finance+ / financing",
-          "tags": [
-            "global"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": false
-        }
-      ],
-      "report_count": 4
     }
   ]
 }
