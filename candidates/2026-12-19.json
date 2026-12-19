@@ -1,21 +1,111 @@
 {
   "date": "2026-12-19",
-  "input": 43,
-  "dropped_duplicate": 37,
+  "input": 50,
+  "dropped_duplicate": 42,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
-  "downgraded_no_numbers": 5,
-  "accepted": 6,
+  "downgraded_no_numbers": 7,
+  "accepted": 8,
   "accepted_hit_in": {
-    "title": 6,
-    "body": 5
+    "title": 8,
+    "body": 7
   },
   "by_section": {
-    "01": 2,
-    "04": 1,
+    "01": 3,
+    "04": 2,
     "08": 3
   },
   "items": [
+    {
+      "id": "b9e5985c88",
+      "section_id": "01",
+      "date": "2026-12-19",
+      "time_raw": "12-19",
+      "title": "Apple Shows How Its Managed Financing Locks Down Your iPhone After a Missed Payment - Andro-News",
+      "summary": "Apple Shows How Its Managed Financing Locks Down Your iPhone After a Missed Payment Andro-News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWjFGUHhhUVhaVjNMSmI2V0lnVXpfdzlVSnpwVFFQTFA5QW5UU24xX0VqYWlyekxrT3lvbnNDelo5WW5tUUpvYlNuZ3h2VTQ4bzE2UG81TG5nSl9MUDJUT00zU2pBVnRCcTd2SHRMZC1EZWpWRGhiaHN6OUcwVUw4MmRDaHpnRGdXNy1heVZHb09nSy1tXzBIeVBOOUNhaVRwQzRmZmJRUEhxQ2JGc0ZF?oc=5",
+      "source": "Google News - device / managed financing",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "Apple",
+          "iPhone",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "managed financing"
+        ],
+        "body_hits": [
+          "managed financing"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "8369ed3282",
+      "section_id": "04",
+      "date": "2026-12-19",
+      "time_raw": "12-19",
+      "title": "Apple launches ‘managed financing’ for iPhone instalments - Bangkok Post",
+      "summary": "Apple launches ‘managed financing’ for iPhone instalments Bangkok Post",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmNjUFFCekFPWmh4alBRREJ1Ni1NZ1Baa2xSQXJSNTl1bW9Sd0tPb010bm5oaHJINjBONTF1NWpRemxHcFJWVlJ6bnFSeFVMeGl6dTFaSHRMbi1oakVKczlYb2htdS1JREVHZHZGMGJKdEdUbzdMMmhpcXFFaVJxT2g3RXdsdVEwbURnVDUzUzFxV05oTmR2Vlgxb3Z5Z2c2a0hF?oc=5",
+      "source": "Google News - device / managed financing",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "Apple",
+          "iPhone",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone",
+          "Apple",
+          "iPhone"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "managed financing"
+        ],
+        "body_hits": [
+          "managed financing"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
     {
       "id": "afe9cd55fe",
       "section_id": "01",

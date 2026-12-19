@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:03:24+00:00",
+  "generated_at": "2026-12-19T06:02:05+00:00",
   "count": 807,
   "items": [
     {
@@ -4991,6 +4991,23 @@
           "has_numbers": false
         },
         {
+          "id": "b9e5985c88",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-19",
+          "time_raw": "12-19",
+          "title": "Apple Shows How Its Managed Financing Locks Down Your iPhone After a Missed Payment - Andro-News",
+          "summary": "Apple Shows How Its Managed Financing Locks Down Your iPhone After a Missed Payment Andro-News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWjFGUHhhUVhaVjNMSmI2V0lnVXpfdzlVSnpwVFFQTFA5QW5UU24xX0VqYWlyekxrT3lvbnNDelo5WW5tUUpvYlNuZ3h2VTQ4bzE2UG81TG5nSl9MUDJUT00zU2pBVnRCcTd2SHRMZC1EZWpWRGhiaHN6OUcwVUw4MmRDaHpnRGdXNy1heVZHb09nSy1tXzBIeVBOOUNhaVRwQzRmZmJRUEhxQ2JGc0ZF?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
           "id": "d192e4703b",
           "section_id": "01",
           "section": "01 今日信息流",
@@ -5093,6 +5110,23 @@
           "has_numbers": false
         },
         {
+          "id": "8369ed3282",
+          "section_id": "04",
+          "section": "04 监管与合规",
+          "date": "2026-12-19",
+          "time_raw": "12-19",
+          "title": "Apple launches ‘managed financing’ for iPhone instalments - Bangkok Post",
+          "summary": "Apple launches ‘managed financing’ for iPhone instalments Bangkok Post",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmNjUFFCekFPWmh4alBRREJ1Ni1NZ1Baa2xSQXJSNTl1bW9Sd0tPb010bm5oaHJINjBONTF1NWpRemxHcFJWVlJ6bnFSeFVMeGl6dTFaSHRMbi1oakVKczlYb2htdS1JREVHZHZGMGJKdEdUbzdMMmhpcXFFaVJxT2g3RXdsdVEwbURnVDUzUzFxV05oTmR2Vlgxb3Z5Z2c2a0hF?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
           "id": "a10744ced4",
           "section_id": "05",
           "section": "05 区域市场",
@@ -5161,7 +5195,7 @@
           "has_numbers": false
         }
       ],
-      "report_count": 14
+      "report_count": 16
     },
     {
       "id": "5028fcfbcf",
@@ -5179,7 +5213,7 @@
       "is_core": false,
       "origin": "fetcher",
       "has_numbers": false,
-      "first_seen": "2026-12-18",
+      "first_seen": "2026-12-19",
       "also_reported": [
         {
           "id": "ad26b1abb3",
@@ -15060,23 +15094,6 @@
       "first_seen": "2026-12-14",
       "also_reported": [
         {
-          "id": "ac06f265a2",
-          "section_id": "08",
-          "section": "08 三星专档",
-          "date": "2026-12-19",
-          "time_raw": "12-19",
-          "title": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว - ThaiPR.NET",
-          "summary": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว ThaiPR.NET",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OcXQyRDBmMm1XalJpZG5Pd1RGbmN4a21vQ1A2bW41UWFoSkFKZ1ljRHNnNFJVNGJxS3RiREZrN2poVWs2eXJEWA?oc=5",
-          "source": "Google News - ผ่อนมือถือ (Thailand)",
-          "tags": [
-            "th"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": false
-        },
-        {
           "id": "cf923ebf34",
           "section_id": "08",
           "section": "08 三星专档",
@@ -15128,7 +15145,7 @@
           "has_numbers": false
         }
       ],
-      "report_count": 5
+      "report_count": 4
     },
     {
       "id": "968f8ed560",
