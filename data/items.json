@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:01:01+00:00",
+  "generated_at": "2026-12-20T17:43:37+00:00",
   "count": 808,
   "items": [
     {
@@ -4922,11 +4922,83 @@
       "has_numbers": false
     },
     {
+      "id": "5028fcfbcf",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-12-20",
+      "time_raw": "12-20",
+      "title": "PayJoy Introduces Blockchain Publication of Loan Records to Strengthen Transparency - PR Newswire",
+      "summary": "PayJoy Introduces Blockchain Publication of Loan Records to Strengthen Transparency PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWFJ6RGhkZkNLM0ZfSnU1dHFwMkZ4UUNJbExwYjctUnI3LWFsS2Q4dzhpVVBDckNGTVBDajZ3ZXZybjJHWW5TUDVKQXhuaUJ5cEpLVVZiRGdQN3E2bEZkSnkwUmtPRnpwZUxwYU5UelhYdlBYbHd4Z3Rkc3d2SlVLREUzZXRwRFpWUE9ZVHB2X2VlYXBiM3dFT1UwUXI0X0JyVUl0TUJfX3BjUUxEcVM2ZG9ubkVSOFBTSnVDNXdRSGJDSjEzVUVnZGo3ZXJJdEdoQW0zRnpn?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "tags": [
+        "global"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false,
+      "first_seen": "2026-12-19",
+      "also_reported": [
+        {
+          "id": "ad26b1abb3",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-19",
+          "time_raw": "12-19",
+          "title": "PayJoy Launches Blockchain-Based Loan Verification to Boost Investor Transparency - FF News",
+          "summary": "PayJoy Launches Blockchain-Based Loan Verification to Boost Investor Transparency FF News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcFhIQ0ZtTjViQWRzNnViNDE5dmR3MGFNalVVUnh6Tmg1cnZlajA4TVgwN1lYSWY0U3gwWWM1QzZnQ0Npck5teGJTdlhrVFp6cFFvOEFQRXFHN2hvRTZfYWpMZmdoekNhMXR6SmVvZFBoRWRlMmtUMF9ITHF4TWZjM241WVB5dzhOcENrcnYwN2VCbGh0bU5yanBsVXE4OVhYODNDYjljMDgyTnBfd1FFQ19OZw?oc=5",
+          "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "3e477f9eaf",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-20",
+          "time_raw": "12-20",
+          "title": "PayJoy Uses Ethereum Blockchain to Verify Loan Records - CoinTrust",
+          "summary": "PayJoy Uses Ethereum Blockchain to Verify Loan Records CoinTrust",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVnE2SEtMamNPTkNWY1g2bjdtWWlwNUE5MFNKd2Y5NGp1V2Jrd3NoMXFTNWVZbnBjVmQ0WGhWa3JFZjlJaVlER2dYUnNMd3M4aVNoU3BxeWN5WkE4SzVXMkpJWVF6RE02UTBoOXdndTVMdmEtaE5lTFhPTDBlMlV1RVJ0YWx4Rng4TVlDZF9wdVNlTzhPTHpV0gGcAUFVX3lxTE1LUW1nOHlnVjFuaWM2QTBWVnZlZWN5N3cwSHpKLVJZcGJXbDRKRmtlWXFfUnpJeDBMMTc3R0w2eVNMb3d6QnRrR1pMMmJhU1NCYUtzdmY0a1paTEp3WTZoWnVnOTJVTExvYU4yNFNXdHpIMjluMkhqSVZlSnJnRnBlQzlodUVOOFhvZUhyNF9ubl9iaThZMUlES2V5Yw?oc=5",
+          "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        }
+      ],
+      "report_count": 3
+    },
+    {
+      "id": "22b862dee4",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-12-20",
+      "time_raw": "12-20",
+      "title": "苹果近日推出了一项名为“Managed Financing”的新购机方案，这套iPhone分期购机制把还款履约和设备系统权限绑定在一起。 该服务现阶段仅在南非的合作经销商处落地，适用机型为iPhone 15及更新机型，系统门槛为iOS 27.2或更高版本。用户购机时需要接入Wi‑Fi - Webull",
+      "summary": "苹果近日推出了一项名为“Managed Financing”的新购机方案，这套iPhone分期购机制把还款履约和设备系统权限绑定在一起。 该服务现阶段仅在南非的合作经销商处落地，适用机型为iPhone 15及更新机型，系统门槛为iOS 27.2或更高版本。用户购机时需要接入Wi‑Fi Webull",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ea3VpeXU4N01oVnlWMGZSWklHdE1adXVhbHpZMllUTGpxQ2gtcDdVZ0UtSmdoaDNQaVVFdGZfRzZYdllmT1lsUGxsSWtyRzZ2Q1czY2VEblg?oc=5",
+      "source": "Google News - device / managed financing",
+      "tags": [
+        "global"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
+    {
       "id": "aa8e051540",
       "section_id": "01",
       "section": "01 今日信息流",
-      "date": "2026-12-19",
-      "time_raw": "12-19",
+      "date": "2026-12-21",
+      "time_raw": "12-21",
       "title": "What is Apple’s ‘Restricted Mode’? Everything You Need to Know About Managed Financing - Analytics Insight",
       "summary": "What is Apple’s ‘Restricted Mode’? Everything You Need to Know About Managed Financing Analytics Insight",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTjFURGhCVzdHQ0xsRVk4QlB2Y3RIWlRVU0FZQk1yYjctU0NYWjBxYWc5RmllTjQ4M2pDNmVVbWc0WDVsWnY4RUMwVl9HeHFYZGJFTG91eWhOVHc5R1czZm5ZU0NUZXFab1dUcm8zOUg3VWw1RjhJYUN3N3NfUVczdnZjNGtXNUZ3djIwZmFmX3p2T2VZblZCRjZkQVJ1TWlfTlBCRFpLamlJNUhWbDJsZ0NmblJpTnQzc0pNNlRCSGdaSk900gHSAUFVX3lxTE5TTHJKN19YZjRrWEYzV1ppQTNJdkl5aHJKWG1GcjczZGt3TFVFRVEtYkN5aTZ1YXZNb2hMM1d5czBxU2ZER185Y2hrcHBNSENybUN1T2VQZUF5Sy1mWmFqdFVYdTdmcW1wREphSlRVdFlweHFRZzRpd2RLRmNpR0k5Z1JFZjJyclcwWE4xUmpwS2VvMklDenpFaDlabEZocWRkVGtoVEVDTVBfYkRjVTFVeVBoWkJmamg0a1NvaUQtWnVuTVhvd0tWekoyYV91VkpSZw?oc=5",
@@ -4999,6 +5071,23 @@
           "title": "Apple Shows How Its Managed Financing Locks Down Your iPhone After a Missed Payment - Andro-News",
           "summary": "Apple Shows How Its Managed Financing Locks Down Your iPhone After a Missed Payment Andro-News",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWjFGUHhhUVhaVjNMSmI2V0lnVXpfdzlVSnpwVFFQTFA5QW5UU24xX0VqYWlyekxrT3lvbnNDelo5WW5tUUpvYlNuZ3h2VTQ4bzE2UG81TG5nSl9MUDJUT00zU2pBVnRCcTd2SHRMZC1EZWpWRGhiaHN6OUcwVUw4MmRDaHpnRGdXNy1heVZHb09nSy1tXzBIeVBOOUNhaVRwQzRmZmJRUEhxQ2JGc0ZF?oc=5",
+          "source": "Google News - device / managed financing",
+          "tags": [
+            "global"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
+          "id": "b56a0e844f",
+          "section_id": "01",
+          "section": "01 今日信息流",
+          "date": "2026-12-21",
+          "time_raw": "12-21",
+          "title": "Apple's Managed Financing Will Let Lenders Restrict Your Phone If You Miss Payments - AOL.co.uk",
+          "summary": "Apple's Managed Financing Will Let Lenders Restrict Your Phone If You Miss Payments AOL.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMnJ6bUtOU2x4RFFXMkwwUmR3cTNBc3RBc0hQaGN0eHNXdUxSSTRZaWVqOVNyUHZEOWdTYkZhdXphMzNCNHh2R0IwRm5HTUIwZG1TdmxrMUV4U2VweGdzQkhFUjliNThGVjdNUEhDS3ctYkU2VmVBSTdlWDZZb0trTTNYX2d2UGx5c1E?oc=5",
           "source": "Google News - device / managed financing",
           "tags": [
             "global"
@@ -5195,79 +5284,7 @@
           "has_numbers": false
         }
       ],
-      "report_count": 16
-    },
-    {
-      "id": "5028fcfbcf",
-      "section_id": "01",
-      "section": "01 今日信息流",
-      "date": "2026-12-20",
-      "time_raw": "12-20",
-      "title": "PayJoy Introduces Blockchain Publication of Loan Records to Strengthen Transparency - PR Newswire",
-      "summary": "PayJoy Introduces Blockchain Publication of Loan Records to Strengthen Transparency PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWFJ6RGhkZkNLM0ZfSnU1dHFwMkZ4UUNJbExwYjctUnI3LWFsS2Q4dzhpVVBDckNGTVBDajZ3ZXZybjJHWW5TUDVKQXhuaUJ5cEpLVVZiRGdQN3E2bEZkSnkwUmtPRnpwZUxwYU5UelhYdlBYbHd4Z3Rkc3d2SlVLREUzZXRwRFpWUE9ZVHB2X2VlYXBiM3dFT1UwUXI0X0JyVUl0TUJfX3BjUUxEcVM2ZG9ubkVSOFBTSnVDNXdRSGJDSjEzVUVnZGo3ZXJJdEdoQW0zRnpn?oc=5",
-      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
-      "tags": [
-        "global"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": false,
-      "first_seen": "2026-12-19",
-      "also_reported": [
-        {
-          "id": "ad26b1abb3",
-          "section_id": "01",
-          "section": "01 今日信息流",
-          "date": "2026-12-19",
-          "time_raw": "12-19",
-          "title": "PayJoy Launches Blockchain-Based Loan Verification to Boost Investor Transparency - FF News",
-          "summary": "PayJoy Launches Blockchain-Based Loan Verification to Boost Investor Transparency FF News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcFhIQ0ZtTjViQWRzNnViNDE5dmR3MGFNalVVUnh6Tmg1cnZlajA4TVgwN1lYSWY0U3gwWWM1QzZnQ0Npck5teGJTdlhrVFp6cFFvOEFQRXFHN2hvRTZfYWpMZmdoekNhMXR6SmVvZFBoRWRlMmtUMF9ITHF4TWZjM241WVB5dzhOcENrcnYwN2VCbGh0bU5yanBsVXE4OVhYODNDYjljMDgyTnBfd1FFQ19OZw?oc=5",
-          "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
-          "tags": [
-            "global"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": false
-        },
-        {
-          "id": "3e477f9eaf",
-          "section_id": "01",
-          "section": "01 今日信息流",
-          "date": "2026-12-20",
-          "time_raw": "12-20",
-          "title": "PayJoy Uses Ethereum Blockchain to Verify Loan Records - CoinTrust",
-          "summary": "PayJoy Uses Ethereum Blockchain to Verify Loan Records CoinTrust",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVnE2SEtMamNPTkNWY1g2bjdtWWlwNUE5MFNKd2Y5NGp1V2Jrd3NoMXFTNWVZbnBjVmQ0WGhWa3JFZjlJaVlER2dYUnNMd3M4aVNoU3BxeWN5WkE4SzVXMkpJWVF6RE02UTBoOXdndTVMdmEtaE5lTFhPTDBlMlV1RVJ0YWx4Rng4TVlDZF9wdVNlTzhPTHpV0gGcAUFVX3lxTE1LUW1nOHlnVjFuaWM2QTBWVnZlZWN5N3cwSHpKLVJZcGJXbDRKRmtlWXFfUnpJeDBMMTc3R0w2eVNMb3d6QnRrR1pMMmJhU1NCYUtzdmY0a1paTEp3WTZoWnVnOTJVTExvYU4yNFNXdHpIMjluMkhqSVZlSnJnRnBlQzlodUVOOFhvZUhyNF9ubl9iaThZMUlES2V5Yw?oc=5",
-          "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
-          "tags": [
-            "global"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": false
-        }
-      ],
-      "report_count": 3
-    },
-    {
-      "id": "22b862dee4",
-      "section_id": "01",
-      "section": "01 今日信息流",
-      "date": "2026-12-20",
-      "time_raw": "12-20",
-      "title": "苹果近日推出了一项名为“Managed Financing”的新购机方案，这套iPhone分期购机制把还款履约和设备系统权限绑定在一起。 该服务现阶段仅在南非的合作经销商处落地，适用机型为iPhone 15及更新机型，系统门槛为iOS 27.2或更高版本。用户购机时需要接入Wi‑Fi - Webull",
-      "summary": "苹果近日推出了一项名为“Managed Financing”的新购机方案，这套iPhone分期购机制把还款履约和设备系统权限绑定在一起。 该服务现阶段仅在南非的合作经销商处落地，适用机型为iPhone 15及更新机型，系统门槛为iOS 27.2或更高版本。用户购机时需要接入Wi‑Fi Webull",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ea3VpeXU4N01oVnlWMGZSWklHdE1adXVhbHpZMllUTGpxQ2gtcDdVZ0UtSmdoaDNQaVVFdGZfRzZYdllmT1lsUGxsSWtyRzZ2Q1czY2VEblg?oc=5",
-      "source": "Google News - device / managed financing",
-      "tags": [
-        "global"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": true
+      "report_count": 17
     },
     {
       "id": "82ef9236bc",
