@@ -1,20 +1,65 @@
 {
   "date": "2026-12-20",
-  "input": 36,
-  "dropped_duplicate": 34,
+  "input": 35,
+  "dropped_duplicate": 32,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
   "downgraded_no_numbers": 1,
-  "accepted": 2,
+  "accepted": 3,
   "accepted_hit_in": {
-    "title": 2,
-    "body": 2
+    "title": 3,
+    "body": 3
   },
   "by_section": {
-    "01": 1,
+    "01": 2,
     "08": 1
   },
   "items": [
+    {
+      "id": "22b862dee4",
+      "section_id": "01",
+      "date": "2026-12-20",
+      "time_raw": "12-20",
+      "title": "苹果近日推出了一项名为“Managed Financing”的新购机方案，这套iPhone分期购机制把还款履约和设备系统权限绑定在一起。 该服务现阶段仅在南非的合作经销商处落地，适用机型为iPhone 15及更新机型，系统门槛为iOS 27.2或更高版本。用户购机时需要接入Wi‑Fi - Webull",
+      "summary": "苹果近日推出了一项名为“Managed Financing”的新购机方案，这套iPhone分期购机制把还款履约和设备系统权限绑定在一起。 该服务现阶段仅在南非的合作经销商处落地，适用机型为iPhone 15及更新机型，系统门槛为iOS 27.2或更高版本。用户购机时需要接入Wi‑Fi Webull",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ea3VpeXU4N01oVnlWMGZSWklHdE1adXVhbHpZMllUTGpxQ2gtcDdVZ0UtSmdoaDNQaVVFdGZfRzZYdllmT1lsUGxsSWtyRzZ2Q1czY2VEblg?oc=5",
+      "source": "Google News - device / managed financing",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {
+        "apple": [
+          "iPhone",
+          "iOS",
+          "苹果",
+          "iPhone",
+          "iOS",
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iPhone",
+          "iOS"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "managed financing",
+          "分期购机"
+        ],
+        "body_hits": [
+          "managed financing",
+          "分期购机"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
     {
       "id": "3e477f9eaf",
       "section_id": "01",
