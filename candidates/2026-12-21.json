@@ -1,56 +1,12 @@
 {
   "date": "2026-12-21",
-  "input": 24,
-  "dropped_duplicate": 23,
+  "input": 21,
+  "dropped_duplicate": 21,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
-  "downgraded_no_numbers": 1,
-  "accepted": 1,
-  "accepted_hit_in": {
-    "title": 1,
-    "body": 1
-  },
-  "by_section": {
-    "01": 1
-  },
-  "items": [
-    {
-      "id": "b56a0e844f",
-      "section_id": "01",
-      "date": "2026-12-21",
-      "time_raw": "12-21",
-      "title": "Apple's Managed Financing Will Let Lenders Restrict Your Phone If You Miss Payments - AOL.co.uk",
-      "summary": "Apple's Managed Financing Will Let Lenders Restrict Your Phone If You Miss Payments AOL.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMnJ6bUtOU2x4RFFXMkwwUmR3cTNBc3RBc0hQaGN0eHNXdUxSSTRZaWVqOVNyUHZEOWdTYkZhdXphMzNCNHh2R0IwRm5HTUIwZG1TdmxrMUV4U2VweGdzQkhFUjliNThGVjdNUEhDS3ctYkU2VmVBSTdlWDZZb0trTTNYX2d2UGx5c1E?oc=5",
-      "source": "Google News - device / managed financing",
-      "source_tier": null,
-      "region": "global",
-      "lang": "en",
-      "brand_hits": {
-        "apple": [
-          "Apple",
-          "Apple",
-          "Apple",
-          "Apple",
-          "Apple",
-          "Apple"
-        ]
-      },
-      "relevance_hit_in": {
-        "hit_in": [
-          "title",
-          "body"
-        ],
-        "title_hits": [
-          "managed financing"
-        ],
-        "body_hits": [
-          "managed financing"
-        ],
-        "comment_hits": []
-      },
-      "has_numbers": false,
-      "origin": "fetcher"
-    }
-  ]
+  "downgraded_no_numbers": 0,
+  "accepted": 0,
+  "accepted_hit_in": {},
+  "by_section": {},
+  "items": []
 }
