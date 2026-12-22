@@ -1,5 +1,96 @@
 {
   "date": "2026-12-22",
-  "count": 0,
-  "items": []
+  "count": 5,
+  "items": [
+    {
+      "id": "0a087496af",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-12-22",
+      "time_raw": "12-21 18:05",
+      "title": "Can the NCC disconnect your phone? What Nigerians need to know about its DMS policy - Techpoint Africa",
+      "summary": "尼日利亚通信委员会（NCC）设备管理系统（DMS）政策引发关注：Techpoint Africa 解读 NCC 是否有权远程断开用户手机连接，涉及设备合规注册、未注册设备封禁与用户权益争议。",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QVS1BZnE2Q2ZSbEM5NmRmLUVXSTdQWW9CUDUyQkJsRjM1SzlyMVp4dmhnemI3cnp5SU1sODRhMEo3MTd4NG81dlY0bXFpa1llX0VFMmpfV20zcFdMRFV1OGlSNUdYLWN2cllOMXE1aW51ZURfNnc?oc=5",
+      "source": "Techpoint Africa",
+      "tags": [
+        "africa",
+        "T2"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false
+    },
+    {
+      "id": "7ca253b78a",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-22",
+      "time_raw": "12-21 22:52",
+      "title": "Credit Drives 65 Percent of Kenya Smartphone Sales - Khusoko",
+      "summary": "肯尼亚约 65% 的智能手机销售由信贷/分期驱动，凸显消费信贷与设备融资对智能机普及的关键支撑作用。",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN0V1ZTg3OGo4Mkx5TGRxS3RmT28xazZlQWhlQ0k2OW9qekZxVVNreDBjR1doNG5Xb2Robzc0SjR2Z20yZ2JJTGsyM3o1MHk2LWczOTVYWFlDa2hzWFpQTVhPX180Y2xocE1mMWFLWkVQSXNsYkt5djNQRTRydDk1UmVwM3B5ZUlzOFE2Uw?oc=5",
+      "source": "Khusoko",
+      "tags": [
+        "africa",
+        "T3"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
+    {
+      "id": "6eeaa31336",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-22",
+      "time_raw": "12-22 02:56",
+      "title": "Indonesia Smartphone Prices Climb Up To 30% Amid Component Crunch - Retail News Asia",
+      "summary": "元件供应紧张推高印尼智能手机价格，涨幅最高达 30%，加大中低收入群体购机负担，分期与设备融资需求预计走强。",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWUxMlI1Y0ljU1o4ZHpEbW1XUGpSck56eGZTZHJzNFlsTWRnNlIyU3F0UVpueWpOUTZCb0hPQjladFNHWEdTblg1YXpUeW8xNlEzUDY1OWhMNVhVdm80endYTnZ2eXpvNzNsakJQeV9lZm9rTFFpZXdFd0JaYzh4RThLemNfODFDRVlhZDQySkNoQQ?oc=5",
+      "source": "Retail News Asia",
+      "tags": [
+        "southeast-asia",
+        "T2"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
+    {
+      "id": "914729699d",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-12-22",
+      "time_raw": "12-21 14:07",
+      "title": "Samsung Galaxy A08 and A18 Now Available on 0% Markup Installments Without a Credit Card - PhoneWorld",
+      "summary": "三星在巴基斯坦为入门机型 Galaxy A08/A18 推出 0% 加价分期方案，无需信用卡即可分期购机，降低入门智能机获取门槛。",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeUYxN3JsWTIza0h5SFFiQnFJdHlaV1ZfRjJINTc0Zk9Tb0RMNU13X2poWXpJWlFtcVJaQUVMT09XUUNIWmRRQ19tWlpwYTJINy1PQkFHTmhUM3FyVGFvbjYzb0Fhc2pCUGZzWlRlSVhHdUl2UWRYaXhHOWdOQUVSMmZzT3BMUGpJLXRZV3lvOA?oc=5",
+      "source": "PhoneWorld",
+      "tags": [
+        "south-asia",
+        "T2"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
+    {
+      "id": "862739deee",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-12-22",
+      "time_raw": "12-21 21:46",
+      "title": "Samsung devices now available with no downpayment, 24-month installments via Home Credit - NoypiGeeks",
+      "summary": "三星菲律宾联合消费金融公司 Home Credit 扩大 Galaxy 分期方案：零首付、最长 24 个月还款期，进一步降低购机门槛。",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwcWxSdC00Q2JnYjdrRUJiOUpDX3VyaW15cGQwcEZ4ZWZLT2pkVFFLaV9ld2FjbG1KUmQ1eEpaYThZQzgxYU9VV2dPM1NfUjRTbS14bnNXcVpfa2lvaHpXTGZ1eWhoeUFwNmZqV2x0ZEdpWlZPUDhRdA?oc=5",
+      "source": "NoypiGeeks",
+      "tags": [
+        "southeast-asia",
+        "T3"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    }
+  ]
 }
