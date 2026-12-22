@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-23",
+  "input": 16,
+  "dropped_duplicate": 15,
+  "dropped_exclusion": 0,
+  "dropped_irrelevant": 0,
+  "downgraded_no_numbers": 0,
+  "accepted": 1,
+  "accepted_hit_in": {
+    "title": 1,
+    "body": 1
+  },
+  "by_section": {
+    "08": 1
+  },
+  "items": [
+    {
+      "id": "5d4abeba4f",
+      "section_id": "08",
+      "date": "2026-12-23",
+      "time_raw": "12-23",
+      "title": "Samsung เปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว คุ้มครองครบ สูงสุด 24 เดือน พร้อมเปิดให้บริการแล้ววันนี้ สำหรับมือถือและแท็บเล็ตที่ร่วมรายการ - flashfly.net",
+      "summary": "Samsung เปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว คุ้มครองครบ สูงสุด 24 เดือน พร้อมเปิดให้บริการแล้ววันนี้ สำหรับมือถือและแท็บเล็ตที่ร่วมรายการ flashfly.net",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50UFRmcVE2VVJTTU00b0N5aW04Z0xLekI4YTB1ZFJGRC04cExfZ2ZaelB1Z3cxV0NRNERodDUxbEhPdDllYWNrVU5n?oc=5",
+      "source": "Google News - ผ่อนมือถือ (Thailand)",
+      "source_tier": null,
+      "region": "th",
+      "lang": "th",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "Samsung",
+          "Samsung"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "smartplan"
+        ],
+        "body_hits": [
+          "smartplan"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    }
+  ]
+}
