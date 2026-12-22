@@ -2,39 +2,39 @@
   "date": "2026-12-22",
   "ok": 58,
   "total": 67,
-  "items": 1108,
+  "items": 1171,
   "report": [
     {
       "source_id": "samsung-newsroom-global",
       "ok": true,
-      "items": 12,
-      "dropped_old": 38,
+      "items": 16,
+      "dropped_old": 34,
       "err": null,
-      "elapsed_ms": 415
+      "elapsed_ms": 404
     },
     {
       "source_id": "samsung-newsroom-in",
       "ok": true,
-      "items": 4,
-      "dropped_old": 6,
+      "items": 5,
+      "dropped_old": 5,
       "err": null,
-      "elapsed_ms": 2278
+      "elapsed_ms": 2215
     },
     {
       "source_id": "samsung-newsroom-kr",
       "ok": true,
-      "items": 14,
-      "dropped_old": 6,
+      "items": 19,
+      "dropped_old": 1,
       "err": null,
-      "elapsed_ms": 2483
+      "elapsed_ms": 2518
     },
     {
       "source_id": "samsung-newsroom-uk",
       "ok": true,
-      "items": 9,
-      "dropped_old": 1,
+      "items": 10,
+      "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 2562
+      "elapsed_ms": 2399
     },
     {
       "source_id": "samsung-newsroom-es",
@@ -42,15 +42,15 @@
       "items": 9,
       "dropped_old": 1,
       "err": null,
-      "elapsed_ms": 2402
+      "elapsed_ms": 2604
     },
     {
       "source_id": "samsung-newsroom-latin",
       "ok": true,
-      "items": 6,
-      "dropped_old": 4,
+      "items": 9,
+      "dropped_old": 1,
       "err": null,
-      "elapsed_ms": 2533
+      "elapsed_ms": 2506
     },
     {
       "source_id": "samsung-newsroom-mx",
@@ -58,7 +58,7 @@
       "items": 10,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 2483
+      "elapsed_ms": 2412
     },
     {
       "source_id": "samsung-newsroom-br",
@@ -66,15 +66,15 @@
       "items": 10,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 2532
+      "elapsed_ms": 2486
     },
     {
       "source_id": "samsung-newsroom-co",
       "ok": true,
-      "items": 5,
-      "dropped_old": 5,
+      "items": 6,
+      "dropped_old": 4,
       "err": null,
-      "elapsed_ms": 2471
+      "elapsed_ms": 3018
     },
     {
       "source_id": "samsung-newsroom-za",
@@ -82,23 +82,23 @@
       "items": 5,
       "dropped_old": 5,
       "err": null,
-      "elapsed_ms": 2570
+      "elapsed_ms": 2063
     },
     {
       "source_id": "samsung-newsroom-ph",
       "ok": true,
-      "items": 6,
-      "dropped_old": 4,
+      "items": 7,
+      "dropped_old": 3,
       "err": null,
-      "elapsed_ms": 2411
+      "elapsed_ms": 2422
     },
     {
       "source_id": "samsung-newsroom-vn",
       "ok": true,
-      "items": 7,
-      "dropped_old": 3,
+      "items": 8,
+      "dropped_old": 2,
       "err": null,
-      "elapsed_ms": 2643
+      "elapsed_ms": 3014
     },
     {
       "source_id": "samsung-newsroom-th",
@@ -106,7 +106,7 @@
       "items": 8,
       "dropped_old": 2,
       "err": null,
-      "elapsed_ms": 2653
+      "elapsed_ms": 1998
     },
     {
       "source_id": "samsung-newsroom-id",
@@ -114,7 +114,7 @@
       "items": 10,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 2216
+      "elapsed_ms": 2680
     },
     {
       "source_id": "gsmarena-news",
@@ -122,7 +122,7 @@
       "items": 20,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 900
+      "elapsed_ms": 1128
     },
     {
       "source_id": "androidauthority",
@@ -130,7 +130,7 @@
       "items": 80,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 73
+      "elapsed_ms": 98
     },
     {
       "source_id": "androidpolice",
@@ -138,7 +138,7 @@
       "items": 10,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 299
+      "elapsed_ms": 355
     },
     {
       "source_id": "9to5google",
@@ -146,7 +146,7 @@
       "items": 100,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 166
+      "elapsed_ms": 206
     },
     {
       "source_id": "xda-developers",
@@ -154,7 +154,7 @@
       "items": 10,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 310
+      "elapsed_ms": 338
     },
     {
       "source_id": "theverge-mobile",
@@ -162,7 +162,7 @@
       "items": 0,
       "dropped_old": 10,
       "err": null,
-      "elapsed_ms": 51
+      "elapsed_ms": 79
     },
     {
       "source_id": "engadget-mobile",
@@ -170,7 +170,7 @@
       "items": 20,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 107
+      "elapsed_ms": 115
     },
     {
       "source_id": "techcrunch-mobile",
@@ -178,7 +178,7 @@
       "items": 20,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 41
+      "elapsed_ms": 74
     },
     {
       "source_id": "91mobiles",
@@ -186,7 +186,7 @@
       "items": 100,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 411
+      "elapsed_ms": 387
     },
     {
       "source_id": "gadgets360",
@@ -194,7 +194,7 @@
       "items": 100,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 394
+      "elapsed_ms": 571
     },
     {
       "source_id": "mysmartprice",
@@ -202,7 +202,7 @@
       "items": 0,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 84
+      "elapsed_ms": 148
     },
     {
       "source_id": "beartai",
@@ -210,7 +210,7 @@
       "items": 0,
       "dropped_old": 20,
       "err": null,
-      "elapsed_ms": 2155
+      "elapsed_ms": 2572
     },
     {
       "source_id": "gizmochina",
@@ -218,7 +218,7 @@
       "items": 40,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 103
+      "elapsed_ms": 133
     },
     {
       "source_id": "hitech-mail-ru",
@@ -226,7 +226,7 @@
       "items": 50,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 1440
+      "elapsed_ms": 1932
     },
     {
       "source_id": "4pda",
@@ -234,7 +234,7 @@
       "items": 30,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 65
+      "elapsed_ms": 235
     },
     {
       "source_id": "ixbt-ru",
@@ -242,7 +242,7 @@
       "items": 50,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 1989
+      "elapsed_ms": 1957
     },
     {
       "source_id": "xataka-movil",
@@ -250,7 +250,7 @@
       "items": 30,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 332
+      "elapsed_ms": 1271
     },
     {
       "source_id": "andro4all",
@@ -258,7 +258,7 @@
       "items": 15,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 522
+      "elapsed_ms": 705
     },
     {
       "source_id": "gizmodo-es",
@@ -266,15 +266,15 @@
       "items": 20,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 261
+      "elapsed_ms": 274
     },
     {
       "source_id": "aitnews",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 10,
       "dropped_old": 0,
-      "err": "http: HTTP Error 415: Unsupported Media Type",
-      "elapsed_ms": null
+      "err": null,
+      "elapsed_ms": 900
     },
     {
       "source_id": "gn-device-financing",
@@ -282,7 +282,7 @@
       "items": 10,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 216
+      "elapsed_ms": 193
     },
     {
       "source_id": "gn-players",
@@ -290,15 +290,15 @@
       "items": 6,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 2509
+      "elapsed_ms": 2504
     },
     {
       "source_id": "gn-africa-installment",
       "ok": true,
-      "items": 25,
+      "items": 27,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 2686
+      "elapsed_ms": 2791
     },
     {
       "source_id": "gn-india-emi",
@@ -306,23 +306,23 @@
       "items": 2,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 2349
+      "elapsed_ms": 2258
     },
     {
       "source_id": "gn-latam-phone-financing",
       "ok": true,
-      "items": 60,
+      "items": 56,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 2637
+      "elapsed_ms": 2656
     },
     {
       "source_id": "gn-thai-installment",
       "ok": true,
-      "items": 14,
+      "items": 17,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 5853
+      "elapsed_ms": 2421
     },
     {
       "source_id": "gn-zh-phone-installment",
@@ -330,7 +330,7 @@
       "items": 2,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 2451
+      "elapsed_ms": 2385
     },
     {
       "source_id": "gn-ru-installment",
@@ -338,31 +338,31 @@
       "items": 1,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 2549
+      "elapsed_ms": 2537
     },
     {
       "source_id": "gn-samsung-financing",
       "ok": true,
-      "items": 25,
+      "items": 24,
       "dropped_old": 12,
       "err": null,
-      "elapsed_ms": 2567
+      "elapsed_ms": 2605
     },
     {
       "source_id": "gn-samsung-kr",
       "ok": true,
-      "items": 13,
+      "items": 16,
       "dropped_old": 4,
       "err": null,
-      "elapsed_ms": 2455
+      "elapsed_ms": 2392
     },
     {
       "source_id": "gn-samsung-in",
       "ok": true,
-      "items": 22,
+      "items": 19,
       "dropped_old": 8,
       "err": null,
-      "elapsed_ms": 2550
+      "elapsed_ms": 2572
     },
     {
       "source_id": "gn-samsung-latam",
@@ -370,7 +370,7 @@
       "items": 8,
       "dropped_old": 2,
       "err": null,
-      "elapsed_ms": 2471
+      "elapsed_ms": 2486
     },
     {
       "source_id": "businessday-ng",
@@ -378,7 +378,7 @@
       "items": 5,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 465
+      "elapsed_ms": 540
     },
     {
       "source_id": "vanguard-ng",
@@ -386,7 +386,7 @@
       "items": 20,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 62
+      "elapsed_ms": 99
     },
     {
       "source_id": "tribune-ng",
@@ -394,7 +394,7 @@
       "items": 20,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 56
+      "elapsed_ms": 104
     },
     {
       "source_id": "inc42",
@@ -402,7 +402,7 @@
       "items": 24,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 78
+      "elapsed_ms": 107
     },
     {
       "source_id": "latamlist",
@@ -410,15 +410,15 @@
       "items": 10,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 248
+      "elapsed_ms": 335
     },
     {
       "source_id": "techish-kenya",
-      "ok": false,
-      "items": 0,
+      "ok": true,
+      "items": 40,
       "dropped_old": 0,
-      "err": "http: <urlopen error [Errno 101] Network is unreachable>",
-      "elapsed_ms": null
+      "err": null,
+      "elapsed_ms": 2425
     },
     {
       "source_id": "trustonic-blog",
@@ -426,7 +426,7 @@
       "items": 0,
       "dropped_old": 15,
       "err": null,
-      "elapsed_ms": 1517
+      "elapsed_ms": 1427
     },
     {
       "source_id": "fintechtimes",
@@ -434,7 +434,7 @@
       "items": 10,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 897
+      "elapsed_ms": 1422
     },
     {
       "source_id": "pymnts",
@@ -442,7 +442,7 @@
       "items": 10,
       "dropped_old": 0,
       "err": null,
-      "elapsed_ms": 72
+      "elapsed_ms": 188
     },
     {
       "source_id": "techcrunch-fintech",
@@ -450,7 +450,7 @@
       "items": 1,
       "dropped_old": 19,
       "err": null,
-      "elapsed_ms": 42
+      "elapsed_ms": 31
     },
     {
       "source_id": "reddit-android",
@@ -505,16 +505,16 @@
       "ok": false,
       "items": 0,
       "dropped_old": 0,
-      "err": "http: HTTP Error 429: Too Many Requests",
+      "err": "http: HTTP Error 404: Not Found",
       "elapsed_ms": null
     },
     {
       "source_id": "mkbhd-channel",
-      "ok": true,
-      "items": 4,
-      "dropped_old": 11,
-      "err": null,
-      "elapsed_ms": 38
+      "ok": false,
+      "items": 0,
+      "dropped_old": 0,
+      "err": "http: HTTP Error 503: Service Unavailable",
+      "elapsed_ms": null
     },
     {
       "source_id": "mrwhosetheboss",
@@ -522,23 +522,23 @@
       "items": 3,
       "dropped_old": 12,
       "err": null,
-      "elapsed_ms": 2505
+      "elapsed_ms": 2370
     },
     {
       "source_id": "geekyranjit",
       "ok": true,
-      "items": 2,
-      "dropped_old": 13,
+      "items": 3,
+      "dropped_old": 12,
       "err": null,
-      "elapsed_ms": 2683
+      "elapsed_ms": 13934
     },
     {
       "source_id": "technical-guruji",
-      "ok": true,
-      "items": 1,
-      "dropped_old": 14,
-      "err": null,
-      "elapsed_ms": 2310
+      "ok": false,
+      "items": 0,
+      "dropped_old": 0,
+      "err": "http: HTTP Error 503: Service Unavailable",
+      "elapsed_ms": null
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:08:15+00:00",
+  "generated_at": "2026-12-22T07:26:46+00:00",
   "count": 813,
   "items": [
     {
@@ -15270,18 +15270,17 @@
       "report_count": 5
     },
     {
-      "id": "914729699d",
+      "id": "828d76de28",
       "section_id": "08",
       "section": "08 三星专档",
       "date": "2026-12-22",
-      "time_raw": "12-21 14:07",
-      "title": "Samsung Galaxy A08 and A18 Now Available on 0% Markup Installments Without a Credit Card - PhoneWorld",
-      "summary": "三星在巴基斯坦为入门机型 Galaxy A08/A18 推出 0% 加价分期方案，无需信用卡即可分期购机，降低入门智能机获取门槛。",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeUYxN3JsWTIza0h5SFFiQnFJdHlaV1ZfRjJINTc0Zk9Tb0RMNU13X2poWXpJWlFtcVJaQUVMT09XUUNIWmRRQ19tWlpwYTJINy1PQkFHTmhUM3FyVGFvbjYzb0Fhc2pCUGZzWlRlSVhHdUl2UWRYaXhHOWdOQUVSMmZzT3BMUGpJLXRZV3lvOA?oc=5",
-      "source": "PhoneWorld",
+      "time_raw": "12-22",
+      "title": "Samsung เปิดตัว SmartPlan ผ่อนมือถือและแท็บเล็ต Galaxy รวม Samsung Care+ นานสูงสุด 24 เดือน ใช้บัตรอะไรได้บ้าง? - DroidSans",
+      "summary": "Samsung เปิดตัว SmartPlan ผ่อนมือถือและแท็บเล็ต Galaxy รวม Samsung Care+ นานสูงสุด 24 เดือน ใช้บัตรอะไรได้บ้าง? DroidSans",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JZk9qOERnTjh6djBOUXF4T2h0LUwzQnp3cnI1X2tnQXBsckRFZ1RqMVNXbzlfSXVNd1JvRGMwQzVkamFrYVNVS3E3SWxzM1VUbkwtUi1JZU5vbVRCdUpxTkR3TmZjS1JxcHc?oc=5",
+      "source": "Google News - ผ่อนมือถือ (Thailand)",
       "tags": [
-        "south-asia",
-        "T2"
+        "th"
       ],
       "is_core": false,
       "origin": "fetcher",
@@ -15292,7 +15291,7 @@
       "section_id": "08",
       "section": "08 三星专档",
       "date": "2026-12-22",
-      "time_raw": "12-21 21:46",
+      "time_raw": "12-22",
       "title": "Samsung devices now available with no downpayment, 24-month installments via Home Credit - NoypiGeeks",
       "summary": "三星菲律宾联合消费金融公司 Home Credit 扩大 Galaxy 分期方案：零首付、最长 24 个月还款期，进一步降低购机门槛。",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwcWxSdC00Q2JnYjdrRUJiOUpDX3VyaW15cGQwcEZ4ZWZLT2pkVFFLaV9ld2FjbG1KUmQ1eEpaYThZQzgxYU9VV2dPM1NfUjRTbS14bnNXcVpfa2lvaHpXTGZ1eWhoeUFwNmZqV2x0ZEdpWlZPUDhRdA?oc=5",
@@ -15303,7 +15302,29 @@
       ],
       "is_core": false,
       "origin": "fetcher",
-      "has_numbers": true
+      "has_numbers": true,
+      "first_seen": "2026-12-22",
+      "also_reported": [
+        {
+          "id": "914729699d",
+          "section_id": "08",
+          "section": "08 三星专档",
+          "date": "2026-12-22",
+          "time_raw": "12-21 14:07",
+          "title": "Samsung Galaxy A08 and A18 Now Available on 0% Markup Installments Without a Credit Card - PhoneWorld",
+          "summary": "三星在巴基斯坦为入门机型 Galaxy A08/A18 推出 0% 加价分期方案，无需信用卡即可分期购机，降低入门智能机获取门槛。",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeUYxN3JsWTIza0h5SFFiQnFJdHlaV1ZfRjJINTc0Zk9Tb0RMNU13X2poWXpJWlFtcVJaQUVMT09XUUNIWmRRQ19tWlpwYTJINy1PQkFHTmhUM3FyVGFvbjYzb0Fhc2pCUGZzWlRlSVhHdUl2UWRYaXhHOWdOQUVSMmZzT3BMUGpJLXRZV3lvOA?oc=5",
+          "source": "PhoneWorld",
+          "tags": [
+            "south-asia",
+            "T2"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": true
+        }
+      ],
+      "report_count": 2
     },
     {
       "id": "968f8ed560",
