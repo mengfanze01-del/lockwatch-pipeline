@@ -1,7 +1,61 @@
 {
   "date": "2026-12-23",
-  "count": 1,
+  "count": 4,
   "items": [
+    {
+      "id": "e714bbbd89",
+      "section_id": "02",
+      "section": "02 今日泰国锁机",
+      "date": "2026-12-23",
+      "time_raw": "12-22 11:51",
+      "title": "Samsung เปิดตัว SmartPlan ผ่อนมือถือและแท็บเล็ต Galaxy รวม Samsung Care+ นานสูงสุด 24 เดือน ใช้บัตรอะไรได้บ้าง - DroidSans",
+      "summary": "泰媒 DroidSans 解读 Samsung SmartPlan：Galaxy 手机/平板分期最长 24 个月并捆绑 Samsung Care+ 售后保障，梳理可用银行卡渠道；泰国分期购机场景再添三星官方金融方案。",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JZk9qOERnTjh6djBOUXF4T2h0LUwzQnp3cnI1X2tnQXBsckRFZ1RqMVNXbzlfSXVNd1JvRGMwQzVkamFrYVNVS3E3SWxzM1VUbkwtUi1JZU5vbVRCdUpxTkR3TmZjS1JxcHc?oc=5",
+      "source": "DroidSans (TH)",
+      "tags": [
+        "泰国",
+        "2"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
+    {
+      "id": "7206200fec",
+      "section_id": "02",
+      "section": "02 今日泰国锁机",
+      "date": "2026-12-23",
+      "time_raw": "12-22 21:50",
+      "title": "คลังคุมเข้ม Buy Now Pay Later สกัดหนี้ยุคดิจิทัล บังคับขอใบอนุญาตเริ่ม 1 ม.ค. 2570 - Businesstoday",
+      "summary": "泰国财政部收紧 BNPL（先买后付）监管：为遏制数字时代家庭过度负债，自 2027 年 1 月 1 日起 BNPL 业务须先取得牌照方可经营。泰国手机分期/设备融资渠道合规成本将上升，与此前开泰银行泰国家庭债务调查形成呼应。",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aVVRydGdGbzUwMHJJZ3ZYMmVCQjFIc2lzd01qZE1lTG11elEtLURFOWNiN29qRzFLSnFKOEVBOTVXM3ExVXBtc1lXTDNXN0VFTFlxSU1sbFVtLUM0UFBRVTRfd0J3Z3c?oc=5",
+      "source": "Businesstoday (TH)",
+      "tags": [
+        "泰国",
+        "2"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
+    {
+      "id": "a90869b5de",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-23",
+      "time_raw": "12-23 01:42",
+      "title": "Get Samsung Galaxy A17 for Just Rs. 4,755 per Month Installments from Meezan Bank - Bloom Pakistan",
+      "summary": "巴基斯坦 Meezan Bank 推手机 EMI 分期导购：Samsung Galaxy A17 约 Rs.4,755/月、Infinix Smart 20 约 Rs.1,962/月分期购机（同源系列报道），银行 EMI 渠道向低端机型下沉，南亚手机分期渠道竞争持续。",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbzRvTlF3ODQ3bDhDalVVQmNsMjdLbzVfcHBGdkNmQlFnc0ZUNDZHR2R1aXlIa3lkWjdsU1dabW5zUFVCOXM0WjQ0UUpLUklhT1RKeDhJRy1vbHU4ZGFRUm9nZGxNRGwyblc0WjlhcmctaFBTQWpnNEEzQjRKLWRfeGhudHhfdw?oc=5",
+      "source": "Bloom Pakistan",
+      "tags": [
+        "南亚",
+        "3"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
     {
       "id": "5d4abeba4f",
       "section_id": "08",
