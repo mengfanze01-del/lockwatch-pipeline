@@ -1,19 +1,79 @@
 {
   "date": "2026-12-23",
-  "input": 16,
-  "dropped_duplicate": 15,
+  "input": 19,
+  "dropped_duplicate": 16,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
-  "downgraded_no_numbers": 0,
-  "accepted": 1,
+  "downgraded_no_numbers": 1,
+  "accepted": 3,
   "accepted_hit_in": {
-    "title": 1,
-    "body": 1
+    "title": 3,
+    "body": 3
   },
   "by_section": {
+    "01": 1,
+    "05": 1,
     "08": 1
   },
   "items": [
+    {
+      "id": "0da7fd4aa5",
+      "section_id": "01",
+      "date": "2026-12-23",
+      "time_raw": "12-23",
+      "title": "PayJoy - 2026 Funding Rounds & List of Investors - Tracxn",
+      "summary": "PayJoy - 2026 Funding Rounds & List of Investors Tracxn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS1hVWDRWaHpMelVsTkt3dDVpOFpTcTN4Mm5YSWp4QlVYSEY1S3BENldxM25QYmtSNnR4SHVnQXBxRUNXMkhHUDRMc1lCVGtseFlIQmxOVHNUV25XUWNubnlsSjNGOGlfUkZYOHJNd0VXYU05U2xrQ1h1aTBxVGVZd2U2YVZvN0s4RGdkV0ZLck5rSzJ3NGt3S3NIR1RKR21SeVIxZ3p3LVY?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "payjoy"
+        ],
+        "body_hits": [
+          "payjoy"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "68590b3318",
+      "section_id": "05",
+      "date": "2026-12-23",
+      "time_raw": "12-23",
+      "title": "Рассрочка в Казахстане: продавцов хотят ограничить в завышении цен - datification.org",
+      "summary": "Рассрочка в Казахстане: продавцов хотят ограничить в завышении цен datification.org",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElJb1hnaUV5ZElmRkR6d28wYkpwOFZLOEJWSUZlMWRUTmpMMzZRcTlUSEliY25ZY0dTbUZjY3FOV2VybEZJV1BlT0ZfTXdjSkRGMXY1R0NETnZzbVkwYy03X3J2NEVmZVVkUnM1ZGZjWERDUk5YdzNfd0ZZZ29oRUw0eWQwaElxdnhsN2lXOW9ObGRxenEtcWtUcFpEQ0xQZFdrUnlYWlR6NktvNFY0?oc=5",
+      "source": "Google News - рассрочка смартфон",
+      "source_tier": null,
+      "region": "ru",
+      "lang": "ru",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "рассрочка"
+        ],
+        "body_hits": [
+          "рассрочка"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
     {
       "id": "5d4abeba4f",
       "section_id": "08",

@@ -1,20 +1,19 @@
 {
   "date": "2026-12-23",
-  "count": 4,
+  "count": 5,
   "items": [
     {
-      "id": "e714bbbd89",
-      "section_id": "02",
-      "section": "02 今日泰国锁机",
+      "id": "0da7fd4aa5",
+      "section_id": "01",
+      "section": "01 今日信息流",
       "date": "2026-12-23",
-      "time_raw": "12-22 11:51",
-      "title": "Samsung เปิดตัว SmartPlan ผ่อนมือถือและแท็บเล็ต Galaxy รวม Samsung Care+ นานสูงสุด 24 เดือน ใช้บัตรอะไรได้บ้าง - DroidSans",
-      "summary": "泰媒 DroidSans 解读 Samsung SmartPlan：Galaxy 手机/平板分期最长 24 个月并捆绑 Samsung Care+ 售后保障，梳理可用银行卡渠道；泰国分期购机场景再添三星官方金融方案。",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JZk9qOERnTjh6djBOUXF4T2h0LUwzQnp3cnI1X2tnQXBsckRFZ1RqMVNXbzlfSXVNd1JvRGMwQzVkamFrYVNVS3E3SWxzM1VUbkwtUi1JZU5vbVRCdUpxTkR3TmZjS1JxcHc?oc=5",
-      "source": "DroidSans (TH)",
+      "time_raw": "12-23",
+      "title": "PayJoy - 2026 Funding Rounds & List of Investors - Tracxn",
+      "summary": "PayJoy - 2026 Funding Rounds & List of Investors Tracxn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS1hVWDRWaHpMelVsTkt3dDVpOFpTcTN4Mm5YSWp4QlVYSEY1S3BENldxM25QYmtSNnR4SHVnQXBxRUNXMkhHUDRMc1lCVGtseFlIQmxOVHNUV25XUWNubnlsSjNGOGlfUkZYOHJNd0VXYU05U2xrQ1h1aTBxVGVZd2U2YVZvN0s4RGdkV0ZLck5rSzJ3NGt3S3NIR1RKR21SeVIxZ3p3LVY?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
       "tags": [
-        "泰国",
-        "2"
+        "global"
       ],
       "is_core": false,
       "origin": "fetcher",
@@ -37,6 +36,23 @@
       "is_core": false,
       "origin": "fetcher",
       "has_numbers": true
+    },
+    {
+      "id": "68590b3318",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-23",
+      "time_raw": "12-23",
+      "title": "Рассрочка в Казахстане: продавцов хотят ограничить в завышении цен - datification.org",
+      "summary": "Рассрочка в Казахстане: продавцов хотят ограничить в завышении цен datification.org",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORElJb1hnaUV5ZElmRkR6d28wYkpwOFZLOEJWSUZlMWRUTmpMMzZRcTlUSEliY25ZY0dTbUZjY3FOV2VybEZJV1BlT0ZfTXdjSkRGMXY1R0NETnZzbVkwYy03X3J2NEVmZVVkUnM1ZGZjWERDUk5YdzNfd0ZZZ29oRUw0eWQwaElxdnhsN2lXOW9ObGRxenEtcWtUcFpEQ0xQZFdrUnlYWlR6NktvNFY0?oc=5",
+      "source": "Google News - рассрочка смартфон",
+      "tags": [
+        "ru"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false
     },
     {
       "id": "a90869b5de",
@@ -90,9 +106,27 @@
           "is_core": false,
           "origin": "fetcher",
           "has_numbers": true
+        },
+        {
+          "id": "e714bbbd89",
+          "section_id": "02",
+          "section": "02 今日泰国锁机",
+          "date": "2026-12-23",
+          "time_raw": "12-22 11:51",
+          "title": "Samsung เปิดตัว SmartPlan ผ่อนมือถือและแท็บเล็ต Galaxy รวม Samsung Care+ นานสูงสุด 24 เดือน ใช้บัตรอะไรได้บ้าง - DroidSans",
+          "summary": "泰媒 DroidSans 解读 Samsung SmartPlan：Galaxy 手机/平板分期最长 24 个月并捆绑 Samsung Care+ 售后保障，梳理可用银行卡渠道；泰国分期购机场景再添三星官方金融方案。",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JZk9qOERnTjh6djBOUXF4T2h0LUwzQnp3cnI1X2tnQXBsckRFZ1RqMVNXbzlfSXVNd1JvRGMwQzVkamFrYVNVS3E3SWxzM1VUbkwtUi1JZU5vbVRCdUpxTkR3TmZjS1JxcHc?oc=5",
+          "source": "DroidSans (TH)",
+          "tags": [
+            "泰国",
+            "2"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": true
         }
       ],
-      "report_count": 2
+      "report_count": 3
     }
   ]
 }
