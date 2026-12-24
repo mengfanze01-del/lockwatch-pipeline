@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "count": 3,
+  "count": 2,
   "items": [
     {
       "id": "7f80b01335",
@@ -35,23 +35,6 @@
       "is_core": false,
       "origin": "fetcher",
       "has_numbers": true
-    },
-    {
-      "id": "8cffd417a6",
-      "section_id": "08",
-      "section": "08 三星专档",
-      "date": "2026-12-18",
-      "time_raw": "12-18",
-      "title": "Samsung officially launches SmartPlan: Combining shopping and long-term protection services in a single solution. - Vietnam.vn",
-      "summary": "Samsung officially launches SmartPlan: Combining shopping and long-term protection services in a single solution. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblFfX0M0el9XUTkzTlI0Z2VsdmF4ZWYwYXpFZU1NZi1rQkNXSnRBdmJ3LUoxaXQ0bjlDc2ZSNlBfamlSVnhBblB3eWVBcTRybTJlemU1czlfQXF1S3gyTXBNV0l2UkJQRGFPNGhhRlV1ekdfQ21oQUN1NFJ0M0FPTzZab010anNsdEQ4Z3BiX3lISllpU0NFX3MwZWZGd1d1c3BId1dUak94OHJBdzlVNF9VbG52TkNSQjkxV0lKWGV3RHRHZHdkbG0zVkc?oc=5",
-      "source": "Google News - Samsung SmartPlan / Finance+ / financing",
-      "tags": [
-        "global"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": false
     }
   ]
 }

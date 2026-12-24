@@ -1,12 +1,84 @@
 {
   "date": "2026-12-24",
-  "input": 16,
-  "dropped_duplicate": 16,
+  "input": 15,
+  "dropped_duplicate": 13,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
-  "downgraded_no_numbers": 0,
-  "accepted": 0,
-  "accepted_hit_in": {},
-  "by_section": {},
-  "items": []
+  "downgraded_no_numbers": 1,
+  "accepted": 2,
+  "accepted_hit_in": {
+    "title": 2,
+    "body": 2
+  },
+  "by_section": {
+    "08": 1,
+    "02": 1
+  },
+  "items": [
+    {
+      "id": "0344efa6a9",
+      "section_id": "08",
+      "date": "2026-12-24",
+      "time_raw": "12-24",
+      "title": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว - samsung.com",
+      "summary": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNc2owZ2pFRUx0VFFhZl9sbUR3MkVlOGtfM3JwcDQ5dklkaUdLVEFBcFdzN0hGM0ZNNkdreU0xcVJ1eXJobUgwM0R4d1lTQ2RUTHYxOU1QZkF1dUJYQU1OYk1hQ0RRdXRXSktLazk0QkFJNjViS3RHbGZJRlJnT0hOTXJOVU1NR1NzVWVIU0JpTEFTc0RzNVQzOWtwN3hlLU5GbW5kbXp0bjd5YWQxX0liMGxnTDlJVDRFWHY0U21vSGlkLVlQR0lvRlZpSkpvT3k2bHM3YkR5eHBLRUF3anpWLVBMb0Z4cHk5dGZ0eU1vWk9maWRhNzhJbTdSZEIxb2hHUVNaSFVSbXhfTjBYMG5BaXk3N0MyTEN6NkJSVnBrZl9OUjAtUkxHTHhKTkxXQWxGcmVlRg?oc=5",
+      "source": "Google News - ผ่อนมือถือ (Thailand)",
+      "source_tier": null,
+      "region": "th",
+      "lang": "th",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "ซัมซุง",
+          "Samsung",
+          "Samsung"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "smartplan"
+        ],
+        "body_hits": [
+          "smartplan"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "010472644c",
+      "section_id": "02",
+      "date": "2026-12-24",
+      "time_raw": "12-24",
+      "title": "สินเชื่อโซลาร์เซลล์ภาคประชาชนจาก 4 แบงก์รัฐ เช็กดอกเบี้ย ระยะเวลาผ่อนชำระ และเงื่อนไขที่นี่! - THE BETTER",
+      "summary": "สินเชื่อโซลาร์เซลล์ภาคประชาชนจาก 4 แบงก์รัฐ เช็กดอกเบี้ย ระยะเวลาผ่อนชำระ และเงื่อนไขที่นี่! THE BETTER",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fdjRORG95Wm9BVGxKdlBBQ2dlSVh5c3BYcjF5TTVQVThxMWhLaHdBeWRaZERmREJTdXkwTFFSNzV0RGprTGI2VmJnN05lcHhBN0h0NnhB?oc=5",
+      "source": "Google News - ผ่อนมือถือ (Thailand)",
+      "source_tier": null,
+      "region": "th",
+      "lang": "th",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "ผ่อนชำระ"
+        ],
+        "body_hits": [
+          "ผ่อนชำระ"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    }
+  ]
 }

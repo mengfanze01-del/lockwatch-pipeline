@@ -1,5 +1,61 @@
 {
   "date": "2026-12-24",
-  "count": 0,
-  "items": []
+  "count": 2,
+  "items": [
+    {
+      "id": "010472644c",
+      "section_id": "02",
+      "section": "02 今日泰国锁机",
+      "date": "2026-12-24",
+      "time_raw": "12-24",
+      "title": "สินเชื่อโซลาร์เซลล์ภาคประชาชนจาก 4 แบงก์รัฐ เช็กดอกเบี้ย ระยะเวลาผ่อนชำระ และเงื่อนไขที่นี่! - THE BETTER",
+      "summary": "สินเชื่อโซลาร์เซลล์ภาคประชาชนจาก 4 แบงก์รัฐ เช็กดอกเบี้ย ระยะเวลาผ่อนชำระ และเงื่อนไขที่นี่! THE BETTER",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fdjRORG95Wm9BVGxKdlBBQ2dlSVh5c3BYcjF5TTVQVThxMWhLaHdBeWRaZERmREJTdXkwTFFSNzV0RGprTGI2VmJnN05lcHhBN0h0NnhB?oc=5",
+      "source": "Google News - ผ่อนมือถือ (Thailand)",
+      "tags": [
+        "th"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
+    {
+      "id": "8cffd417a6",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-12-24",
+      "time_raw": "12-24",
+      "title": "Samsung officially launches SmartPlan: Combining shopping and long-term protection services in a single solution. - Vietnam.vn",
+      "summary": "Samsung officially launches SmartPlan: Combining shopping and long-term protection services in a single solution. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblFfX0M0el9XUTkzTlI0Z2VsdmF4ZWYwYXpFZU1NZi1rQkNXSnRBdmJ3LUoxaXQ0bjlDc2ZSNlBfamlSVnhBblB3eWVBcTRybTJlemU1czlfQXF1S3gyTXBNV0l2UkJQRGFPNGhhRlV1ekdfQ21oQUN1NFJ0M0FPTzZab010anNsdEQ4Z3BiX3lISllpU0NFX3MwZWZGd1d1c3BId1dUak94OHJBdzlVNF9VbG52TkNSQjkxV0lKWGV3RHRHZHdkbG0zVkc?oc=5",
+      "source": "Google News - Samsung SmartPlan / Finance+ / financing",
+      "tags": [
+        "global"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false,
+      "first_seen": "2026-12-18",
+      "also_reported": [
+        {
+          "id": "0344efa6a9",
+          "section_id": "08",
+          "section": "08 三星专档",
+          "date": "2026-12-24",
+          "time_raw": "12-24",
+          "title": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว - samsung.com",
+          "summary": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว samsung.com",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNc2owZ2pFRUx0VFFhZl9sbUR3MkVlOGtfM3JwcDQ5dklkaUdLVEFBcFdzN0hGM0ZNNkdreU0xcVJ1eXJobUgwM0R4d1lTQ2RUTHYxOU1QZkF1dUJYQU1OYk1hQ0RRdXRXSktLazk0QkFJNjViS3RHbGZJRlJnT0hOTXJOVU1NR1NzVWVIU0JpTEFTc0RzNVQzOWtwN3hlLU5GbW5kbXp0bjd5YWQxX0liMGxnTDlJVDRFWHY0U21vSGlkLVlQR0lvRlZpSkpvT3k2bHM3YkR5eHBLRUF3anpWLVBMb0Z4cHk5dGZ0eU1vWk9maWRhNzhJbTdSZEIxb2hHUVNaSFVSbXhfTjBYMG5BaXk3N0MyTEN6NkJSVnBrZl9OUjAtUkxHTHhKTkxXQWxGcmVlRg?oc=5",
+          "source": "Google News - ผ่อนมือถือ (Thailand)",
+          "tags": [
+            "th"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        }
+      ],
+      "report_count": 2
+    }
+  ]
 }
