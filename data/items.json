@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:13:00+00:00",
+  "generated_at": "2026-12-24T19:29:47+00:00",
   "count": 818,
   "items": [
     {
@@ -15383,8 +15383,8 @@
       "id": "5d4abeba4f",
       "section_id": "08",
       "section": "08 三星专档",
-      "date": "2026-12-23",
-      "time_raw": "12-23",
+      "date": "2026-12-24",
+      "time_raw": "12-24",
       "title": "Samsung เปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว คุ้มครองครบ สูงสุด 24 เดือน พร้อมเปิดให้บริการแล้ววันนี้ สำหรับมือถือและแท็บเล็ตที่ร่วมรายการ - flashfly.net",
       "summary": "Samsung เปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว คุ้มครองครบ สูงสุด 24 เดือน พร้อมเปิดให้บริการแล้ววันนี้ สำหรับมือถือและแท็บเล็ตที่ร่วมรายการ flashfly.net",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50UFRmcVE2VVJTTU00b0N5aW04Z0xLekI4YTB1ZFJGRC04cExfZ2ZaelB1Z3cxV0NRNERodDUxbEhPdDllYWNrVU5n?oc=5",
@@ -15415,6 +15415,23 @@
           "has_numbers": true
         },
         {
+          "id": "0344efa6a9",
+          "section_id": "08",
+          "section": "08 三星专档",
+          "date": "2026-12-24",
+          "time_raw": "12-24",
+          "title": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว - samsung.com",
+          "summary": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว samsung.com",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNc2owZ2pFRUx0VFFhZl9sbUR3MkVlOGtfM3JwcDQ5dklkaUdLVEFBcFdzN0hGM0ZNNkdreU0xcVJ1eXJobUgwM0R4d1lTQ2RUTHYxOU1QZkF1dUJYQU1OYk1hQ0RRdXRXSktLazk0QkFJNjViS3RHbGZJRlJnT0hOTXJOVU1NR1NzVWVIU0JpTEFTc0RzNVQzOWtwN3hlLU5GbW5kbXp0bjd5YWQxX0liMGxnTDlJVDRFWHY0U21vSGlkLVlQR0lvRlZpSkpvT3k2bHM3YkR5eHBLRUF3anpWLVBMb0Z4cHk5dGZ0eU1vWk9maWRhNzhJbTdSZEIxb2hHUVNaSFVSbXhfTjBYMG5BaXk3N0MyTEN6NkJSVnBrZl9OUjAtUkxHTHhKTkxXQWxGcmVlRg?oc=5",
+          "source": "Google News - ผ่อนมือถือ (Thailand)",
+          "tags": [
+            "th"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": false
+        },
+        {
           "id": "e714bbbd89",
           "section_id": "02",
           "section": "02 今日泰国锁机",
@@ -15433,7 +15450,7 @@
           "has_numbers": true
         }
       ],
-      "report_count": 3
+      "report_count": 4
     },
     {
       "id": "8cffd417a6",
@@ -15450,28 +15467,7 @@
       ],
       "is_core": false,
       "origin": "fetcher",
-      "has_numbers": false,
-      "first_seen": "2026-12-18",
-      "also_reported": [
-        {
-          "id": "0344efa6a9",
-          "section_id": "08",
-          "section": "08 三星专档",
-          "date": "2026-12-24",
-          "time_raw": "12-24",
-          "title": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว - samsung.com",
-          "summary": "ซัมซุงเปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว samsung.com",
-          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNc2owZ2pFRUx0VFFhZl9sbUR3MkVlOGtfM3JwcDQ5dklkaUdLVEFBcFdzN0hGM0ZNNkdreU0xcVJ1eXJobUgwM0R4d1lTQ2RUTHYxOU1QZkF1dUJYQU1OYk1hQ0RRdXRXSktLazk0QkFJNjViS3RHbGZJRlJnT0hOTXJOVU1NR1NzVWVIU0JpTEFTc0RzNVQzOWtwN3hlLU5GbW5kbXp0bjd5YWQxX0liMGxnTDlJVDRFWHY0U21vSGlkLVlQR0lvRlZpSkpvT3k2bHM3YkR5eHBLRUF3anpWLVBMb0Z4cHk5dGZ0eU1vWk9maWRhNzhJbTdSZEIxb2hHUVNaSFVSbXhfTjBYMG5BaXk3N0MyTEN6NkJSVnBrZl9OUjAtUkxHTHhKTkxXQWxGcmVlRg?oc=5",
-          "source": "Google News - ผ่อนมือถือ (Thailand)",
-          "tags": [
-            "th"
-          ],
-          "is_core": false,
-          "origin": "fetcher",
-          "has_numbers": false
-        }
-      ],
-      "report_count": 2
+      "has_numbers": false
     },
     {
       "id": "968f8ed560",

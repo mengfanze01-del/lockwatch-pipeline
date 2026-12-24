@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "count": 2,
+  "count": 3,
   "items": [
     {
       "id": "010472644c",
@@ -20,23 +20,40 @@
       "has_numbers": true
     },
     {
-      "id": "8cffd417a6",
+      "id": "5d4abeba4f",
       "section_id": "08",
       "section": "08 三星专档",
       "date": "2026-12-24",
       "time_raw": "12-24",
-      "title": "Samsung officially launches SmartPlan: Combining shopping and long-term protection services in a single solution. - Vietnam.vn",
-      "summary": "Samsung officially launches SmartPlan: Combining shopping and long-term protection services in a single solution. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblFfX0M0el9XUTkzTlI0Z2VsdmF4ZWYwYXpFZU1NZi1rQkNXSnRBdmJ3LUoxaXQ0bjlDc2ZSNlBfamlSVnhBblB3eWVBcTRybTJlemU1czlfQXF1S3gyTXBNV0l2UkJQRGFPNGhhRlV1ekdfQ21oQUN1NFJ0M0FPTzZab010anNsdEQ4Z3BiX3lISllpU0NFX3MwZWZGd1d1c3BId1dUak94OHJBdzlVNF9VbG52TkNSQjkxV0lKWGV3RHRHZHdkbG0zVkc?oc=5",
-      "source": "Google News - Samsung SmartPlan / Finance+ / financing",
+      "title": "Samsung เปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว คุ้มครองครบ สูงสุด 24 เดือน พร้อมเปิดให้บริการแล้ววันนี้ สำหรับมือถือและแท็บเล็ตที่ร่วมรายการ - flashfly.net",
+      "summary": "Samsung เปิดตัว “SmartPlan” ทางเลือกใหม่ที่มัดรวมการซื้อสินค้าและบริการดูแลหลังการขายไว้ในแพ็กเกจเดียว คุ้มครองครบ สูงสุด 24 เดือน พร้อมเปิดให้บริการแล้ววันนี้ สำหรับมือถือและแท็บเล็ตที่ร่วมรายการ flashfly.net",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50UFRmcVE2VVJTTU00b0N5aW04Z0xLekI4YTB1ZFJGRC04cExfZ2ZaelB1Z3cxV0NRNERodDUxbEhPdDllYWNrVU5n?oc=5",
+      "source": "Google News - ผ่อนมือถือ (Thailand)",
       "tags": [
-        "global"
+        "th"
       ],
       "is_core": false,
       "origin": "fetcher",
-      "has_numbers": false,
-      "first_seen": "2026-12-18",
+      "has_numbers": true,
+      "first_seen": "2026-12-22",
       "also_reported": [
+        {
+          "id": "828d76de28",
+          "section_id": "08",
+          "section": "08 三星专档",
+          "date": "2026-12-22",
+          "time_raw": "12-22",
+          "title": "Samsung เปิดตัว SmartPlan ผ่อนมือถือและแท็บเล็ต Galaxy รวม Samsung Care+ นานสูงสุด 24 เดือน ใช้บัตรอะไรได้บ้าง? - DroidSans",
+          "summary": "Samsung เปิดตัว SmartPlan ผ่อนมือถือและแท็บเล็ต Galaxy รวม Samsung Care+ นานสูงสุด 24 เดือน ใช้บัตรอะไรได้บ้าง? DroidSans",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JZk9qOERnTjh6djBOUXF4T2h0LUwzQnp3cnI1X2tnQXBsckRFZ1RqMVNXbzlfSXVNd1JvRGMwQzVkamFrYVNVS3E3SWxzM1VUbkwtUi1JZU5vbVRCdUpxTkR3TmZjS1JxcHc?oc=5",
+          "source": "Google News - ผ่อนมือถือ (Thailand)",
+          "tags": [
+            "th"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": true
+        },
         {
           "id": "0344efa6a9",
           "section_id": "08",
@@ -53,9 +70,44 @@
           "is_core": false,
           "origin": "fetcher",
           "has_numbers": false
+        },
+        {
+          "id": "e714bbbd89",
+          "section_id": "02",
+          "section": "02 今日泰国锁机",
+          "date": "2026-12-23",
+          "time_raw": "12-22 11:51",
+          "title": "Samsung เปิดตัว SmartPlan ผ่อนมือถือและแท็บเล็ต Galaxy รวม Samsung Care+ นานสูงสุด 24 เดือน ใช้บัตรอะไรได้บ้าง - DroidSans",
+          "summary": "泰媒 DroidSans 解读 Samsung SmartPlan：Galaxy 手机/平板分期最长 24 个月并捆绑 Samsung Care+ 售后保障，梳理可用银行卡渠道；泰国分期购机场景再添三星官方金融方案。",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JZk9qOERnTjh6djBOUXF4T2h0LUwzQnp3cnI1X2tnQXBsckRFZ1RqMVNXbzlfSXVNd1JvRGMwQzVkamFrYVNVS3E3SWxzM1VUbkwtUi1JZU5vbVRCdUpxTkR3TmZjS1JxcHc?oc=5",
+          "source": "DroidSans (TH)",
+          "tags": [
+            "泰国",
+            "2"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": true
         }
       ],
-      "report_count": 2
+      "report_count": 4
+    },
+    {
+      "id": "8cffd417a6",
+      "section_id": "08",
+      "section": "08 三星专档",
+      "date": "2026-12-24",
+      "time_raw": "12-24",
+      "title": "Samsung officially launches SmartPlan: Combining shopping and long-term protection services in a single solution. - Vietnam.vn",
+      "summary": "Samsung officially launches SmartPlan: Combining shopping and long-term protection services in a single solution. Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblFfX0M0el9XUTkzTlI0Z2VsdmF4ZWYwYXpFZU1NZi1rQkNXSnRBdmJ3LUoxaXQ0bjlDc2ZSNlBfamlSVnhBblB3eWVBcTRybTJlemU1czlfQXF1S3gyTXBNV0l2UkJQRGFPNGhhRlV1ekdfQ21oQUN1NFJ0M0FPTzZab010anNsdEQ4Z3BiX3lISllpU0NFX3MwZWZGd1d1c3BId1dUak94OHJBdzlVNF9VbG52TkNSQjkxV0lKWGV3RHRHZHdkbG0zVkc?oc=5",
+      "source": "Google News - Samsung SmartPlan / Finance+ / financing",
+      "tags": [
+        "global"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false
     }
   ]
 }
