@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T07:35:08+00:00",
-  "count": 818,
+  "generated_at": "2026-12-25T19:17:20+00:00",
+  "count": 819,
   "items": [
     {
       "id": "d538d54538",
@@ -9602,6 +9602,23 @@
       "tags": [
         "africa",
         "T2"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false
+    },
+    {
+      "id": "1f1b230be4",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-12-26",
+      "time_raw": "12-26",
+      "title": "Standard Bank, M-KOPA Deepen Financing Partnership - Nigeria Communications Week",
+      "summary": "Standard Bank, M-KOPA Deepen Financing Partnership Nigeria Communications Week",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUXliZE9pdENJWUpTX2dHempRcHJqYVd2aUZHbFlDVWh0QXc4bkpkQU01dW1mWXlfczdwdzgxOHJJSUhYd1c5Q0lIZldpQ2hXTkRmWXhTVDl1SElXZGxhdnRHOXk5bG40OUlubFRwNUJGRzRGYmIzdnREaUt2RVdpZjY0TzhxWnU2QnZnclo4UHZjR3BFbWdpanpSY0RMM0FSWnU0?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "tags": [
+        "global"
       ],
       "is_core": false,
       "origin": "fetcher",
