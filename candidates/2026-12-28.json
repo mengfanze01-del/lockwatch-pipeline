@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-28",
+  "input": 10,
+  "dropped_duplicate": 9,
+  "dropped_exclusion": 0,
+  "dropped_irrelevant": 0,
+  "downgraded_no_numbers": 0,
+  "accepted": 1,
+  "accepted_hit_in": {
+    "title": 1,
+    "body": 1
+  },
+  "by_section": {
+    "05": 1
+  },
+  "items": [
+    {
+      "id": "76d7998801",
+      "section_id": "05",
+      "date": "2026-12-28",
+      "time_raw": "12-28",
+      "title": "Builders: Kenya’s M-KOPA profit follows a restated loss for 2024 - DNE Africa",
+      "summary": "Builders: Kenya’s M-KOPA profit follows a restated loss for 2024 DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qV3RWUTRBWUM1OHBrTDRteUFpMldsajVVc2pwWlpaMHNheXg1WXBFbFItM2c1bDdNemhhWjkxOFpScUVDNU15bDRSU2xtVmRaV1JFd3FMMXhoM3EwN2FvY2NWLUlkMEla?oc=5",
+      "source": "Google News - Africa phone installment",
+      "source_tier": null,
+      "region": "mea",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "m-kopa"
+        ],
+        "body_hits": [
+          "m-kopa"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    }
+  ]
+}

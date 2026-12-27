@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T07:00:43+00:00",
-  "count": 819,
+  "generated_at": "2026-12-27T18:26:24+00:00",
+  "count": 820,
   "items": [
     {
       "id": "d538d54538",
@@ -12309,6 +12309,23 @@
       "tags": [
         "南亚",
         "3"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
+    {
+      "id": "76d7998801",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-28",
+      "time_raw": "12-28",
+      "title": "Builders: Kenya’s M-KOPA profit follows a restated loss for 2024 - DNE Africa",
+      "summary": "Builders: Kenya’s M-KOPA profit follows a restated loss for 2024 DNE Africa",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qV3RWUTRBWUM1OHBrTDRteUFpMldsajVVc2pwWlpaMHNheXg1WXBFbFItM2c1bDdNemhhWjkxOFpScUVDNU15bDRSU2xtVmRaV1JFd3FMMXhoM3EwN2FvY2NWLUlkMEla?oc=5",
+      "source": "Google News - Africa phone installment",
+      "tags": [
+        "mea"
       ],
       "is_core": false,
       "origin": "fetcher",
