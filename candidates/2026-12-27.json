@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
-  "input": 10,
-  "dropped_duplicate": 10,
+  "input": 9,
+  "dropped_duplicate": 9,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
   "downgraded_no_numbers": 0,
