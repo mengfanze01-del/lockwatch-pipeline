@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T07:56:41+00:00",
-  "count": 822,
+  "generated_at": "2026-12-28T23:16:45+00:00",
+  "count": 824,
   "items": [
     {
       "id": "d538d54538",
@@ -5836,24 +5836,6 @@
       "has_numbers": true
     },
     {
-      "id": "7206200fec",
-      "section_id": "02",
-      "section": "02 今日泰国锁机",
-      "date": "2026-12-23",
-      "time_raw": "12-22 21:50",
-      "title": "คลังคุมเข้ม Buy Now Pay Later สกัดหนี้ยุคดิจิทัล บังคับขอใบอนุญาตเริ่ม 1 ม.ค. 2570 - Businesstoday",
-      "summary": "泰国财政部收紧 BNPL（先买后付）监管：为遏制数字时代家庭过度负债，自 2027 年 1 月 1 日起 BNPL 业务须先取得牌照方可经营。泰国手机分期/设备融资渠道合规成本将上升，与此前开泰银行泰国家庭债务调查形成呼应。",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aVVRydGdGbzUwMHJJZ3ZYMmVCQjFIc2lzd01qZE1lTG11elEtLURFOWNiN29qRzFLSnFKOEVBOTVXM3ExVXBtc1lXTDNXN0VFTFlxSU1sbFVtLUM0UFBRVTRfd0J3Z3c?oc=5",
-      "source": "Businesstoday (TH)",
-      "tags": [
-        "泰国",
-        "2"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": true
-    },
-    {
       "id": "010472644c",
       "section_id": "02",
       "section": "02 今日泰国锁机",
@@ -9659,6 +9641,23 @@
       "has_numbers": false
     },
     {
+      "id": "48845c79d6",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-12-29",
+      "time_raw": "12-29",
+      "title": "Onfon Mobile gets a lending licence as Kenya registers 37 small lenders",
+      "summary": "The phone financing company joins M-KOPA, Watu and Mogo on the Central Bank of Kenya's list of licensed lenders.",
+      "url": "https://tech-ish.com/2026/12/28/onfon-mobile-lending-licence-cbk/",
+      "source": "Tech-ish (Kenya)",
+      "tags": [
+        "mea"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
+    {
       "id": "183987fdb8",
       "section_id": "05",
       "section": "05 区域市场",
@@ -12357,6 +12356,79 @@
       "title": "Builders: Kenya’s M-KOPA profit follows a restated loss for 2024 - DNE Africa",
       "summary": "Builders: Kenya’s M-KOPA profit follows a restated loss for 2024 DNE Africa",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qV3RWUTRBWUM1OHBrTDRteUFpMldsajVVc2pwWlpaMHNheXg1WXBFbFItM2c1bDdNemhhWjkxOFpScUVDNU15bDRSU2xtVmRaV1JFd3FMMXhoM3EwN2FvY2NWLUlkMEla?oc=5",
+      "source": "Google News - Africa phone installment",
+      "tags": [
+        "mea"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
+    {
+      "id": "84284613ad",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-29",
+      "time_raw": "12-29",
+      "title": "KRA wants KES 4.2 billion more from M-KOPA. Could phone buyers pay for it?",
+      "summary": "It's a proposed VAT bill for 2021 to 2025, mostly on the finance part of M-KOPA's payment plans, and the company is contesting it",
+      "url": "https://tech-ish.com/2026/12/28/m-kopa-tax-dispute-kra-vat-phone-buyers/",
+      "source": "Tech-ish (Kenya)",
+      "tags": [
+        "mea"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true,
+      "first_seen": "2026-12-23",
+      "also_reported": [
+        {
+          "id": "7206200fec",
+          "section_id": "02",
+          "section": "02 今日泰国锁机",
+          "date": "2026-12-23",
+          "time_raw": "12-22 21:50",
+          "title": "คลังคุมเข้ม Buy Now Pay Later สกัดหนี้ยุคดิจิทัล บังคับขอใบอนุญาตเริ่ม 1 ม.ค. 2570 - Businesstoday",
+          "summary": "泰国财政部收紧 BNPL（先买后付）监管：为遏制数字时代家庭过度负债，自 2027 年 1 月 1 日起 BNPL 业务须先取得牌照方可经营。泰国手机分期/设备融资渠道合规成本将上升，与此前开泰银行泰国家庭债务调查形成呼应。",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aVVRydGdGbzUwMHJJZ3ZYMmVCQjFIc2lzd01qZE1lTG11elEtLURFOWNiN29qRzFLSnFKOEVBOTVXM3ExVXBtc1lXTDNXN0VFTFlxSU1sbFVtLUM0UFBRVTRfd0J3Z3c?oc=5",
+          "source": "Businesstoday (TH)",
+          "tags": [
+            "泰国",
+            "2"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": true
+        },
+        {
+          "id": "f4041a51c2",
+          "section_id": "05",
+          "section": "05 区域市场",
+          "date": "2026-12-29",
+          "time_raw": "12-29",
+          "title": "M-KOPA tax dispute: why KRA wants KES 4.2 billion more in VAT - Techish Kenya",
+          "summary": "M-KOPA tax dispute: why KRA wants KES 4.2 billion more in VAT Techish Kenya",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkQ1k5SXl1cG5DU0pkLUd1ZjhsVG1UVk1uYXZVLTZTV1Q3d2tQV2hpYVNqMm91QThQYnJ3dmQ4OHplenBKNEZaTUQ0S0NoYlIwQ0loWTliV2hJYkxiVHJHSlZyc3NmeE9BbVRZemF4VmgxVkstU1pQcE1yeUU?oc=5",
+          "source": "Google News - Africa phone installment",
+          "tags": [
+            "mea"
+          ],
+          "is_core": false,
+          "origin": "fetcher",
+          "has_numbers": true
+        }
+      ],
+      "report_count": 3
+    },
+    {
+      "id": "9bc6399e55",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-29",
+      "time_raw": "12-29",
+      "title": "Kenya narrows VAT break on phones sold in instalments as M-KOPA fights $32.1m claim - Innovation Village",
+      "summary": "Kenya narrows VAT break on phones sold in instalments as M-KOPA fights $32.1m claim Innovation Village",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQndLUWNfcE56eGlWU0wwUl9XWGpuSDd4N3ZySW85MnlNZTZLZ2tjUGhOTjFBWjI3M1h6a0Q4WWZrcVhLc012Vnl2NXFiTkZCYWFqNEtMald2WlFUV2huUURrZHRNY0lfZDdhNFpEWU14bXJ3Z3lBMzBxdHU5STBEVHpQeGM2bDJLZml3cTd0VV9CRDJpSTNURWxsakJJRkZsSXp6cnlZQlJxTkhOR0E1OExZQ18?oc=5",
       "source": "Google News - Africa phone installment",
       "tags": [
         "mea"

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "count": 4,
+  "count": 3,
   "items": [
     {
       "id": "0da7fd4aa5",
@@ -14,24 +14,6 @@
       "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
       "tags": [
         "global"
-      ],
-      "is_core": false,
-      "origin": "fetcher",
-      "has_numbers": true
-    },
-    {
-      "id": "7206200fec",
-      "section_id": "02",
-      "section": "02 今日泰国锁机",
-      "date": "2026-12-23",
-      "time_raw": "12-22 21:50",
-      "title": "คลังคุมเข้ม Buy Now Pay Later สกัดหนี้ยุคดิจิทัล บังคับขอใบอนุญาตเริ่ม 1 ม.ค. 2570 - Businesstoday",
-      "summary": "泰国财政部收紧 BNPL（先买后付）监管：为遏制数字时代家庭过度负债，自 2027 年 1 月 1 日起 BNPL 业务须先取得牌照方可经营。泰国手机分期/设备融资渠道合规成本将上升，与此前开泰银行泰国家庭债务调查形成呼应。",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aVVRydGdGbzUwMHJJZ3ZYMmVCQjFIc2lzd01qZE1lTG11elEtLURFOWNiN29qRzFLSnFKOEVBOTVXM3ExVXBtc1lXTDNXN0VFTFlxSU1sbFVtLUM0UFBRVTRfd0J3Z3c?oc=5",
-      "source": "Businesstoday (TH)",
-      "tags": [
-        "泰国",
-        "2"
       ],
       "is_core": false,
       "origin": "fetcher",

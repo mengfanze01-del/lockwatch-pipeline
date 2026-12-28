@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-29",
+  "input": 11,
+  "dropped_duplicate": 7,
+  "dropped_exclusion": 0,
+  "dropped_irrelevant": 0,
+  "downgraded_no_numbers": 0,
+  "accepted": 4,
+  "accepted_hit_in": {
+    "title": 3,
+    "body": 4
+  },
+  "by_section": {
+    "05": 3,
+    "04": 1
+  },
+  "items": [
+    {
+      "id": "9bc6399e55",
+      "section_id": "05",
+      "date": "2026-12-29",
+      "time_raw": "12-29",
+      "title": "Kenya narrows VAT break on phones sold in instalments as M-KOPA fights $32.1m claim - Innovation Village",
+      "summary": "Kenya narrows VAT break on phones sold in instalments as M-KOPA fights $32.1m claim Innovation Village",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQndLUWNfcE56eGlWU0wwUl9XWGpuSDd4N3ZySW85MnlNZTZLZ2tjUGhOTjFBWjI3M1h6a0Q4WWZrcVhLc012Vnl2NXFiTkZCYWFqNEtMald2WlFUV2huUURrZHRNY0lfZDdhNFpEWU14bXJ3Z3lBMzBxdHU5STBEVHpQeGM2bDJLZml3cTd0VV9CRDJpSTNURWxsakJJRkZsSXp6cnlZQlJxTkhOR0E1OExZQ18?oc=5",
+      "source": "Google News - Africa phone installment",
+      "source_tier": null,
+      "region": "mea",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "m-kopa"
+        ],
+        "body_hits": [
+          "m-kopa"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "f4041a51c2",
+      "section_id": "05",
+      "date": "2026-12-29",
+      "time_raw": "12-29",
+      "title": "M-KOPA tax dispute: why KRA wants KES 4.2 billion more in VAT - Techish Kenya",
+      "summary": "M-KOPA tax dispute: why KRA wants KES 4.2 billion more in VAT Techish Kenya",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkQ1k5SXl1cG5DU0pkLUd1ZjhsVG1UVk1uYXZVLTZTV1Q3d2tQV2hpYVNqMm91QThQYnJ3dmQ4OHplenBKNEZaTUQ0S0NoYlIwQ0loWTliV2hJYkxiVHJHSlZyc3NmeE9BbVRZemF4VmgxVkstU1pQcE1yeUU?oc=5",
+      "source": "Google News - Africa phone installment",
+      "source_tier": null,
+      "region": "mea",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "m-kopa"
+        ],
+        "body_hits": [
+          "m-kopa"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "84284613ad",
+      "section_id": "05",
+      "date": "2026-12-29",
+      "time_raw": "12-29",
+      "title": "KRA wants KES 4.2 billion more from M-KOPA. Could phone buyers pay for it?",
+      "summary": "It's a proposed VAT bill for 2021 to 2025, mostly on the finance part of M-KOPA's payment plans, and the company is contesting it",
+      "url": "https://tech-ish.com/2026/12/28/m-kopa-tax-dispute-kra-vat-phone-buyers/",
+      "source": "Tech-ish (Kenya)",
+      "source_tier": null,
+      "region": "mea",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "m-kopa"
+        ],
+        "body_hits": [
+          "m-kopa"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "48845c79d6",
+      "section_id": "04",
+      "date": "2026-12-29",
+      "time_raw": "12-29",
+      "title": "Onfon Mobile gets a lending licence as Kenya registers 37 small lenders",
+      "summary": "The phone financing company joins M-KOPA, Watu and Mogo on the Central Bank of Kenya's list of licensed lenders.",
+      "url": "https://tech-ish.com/2026/12/28/onfon-mobile-lending-licence-cbk/",
+      "source": "Tech-ish (Kenya)",
+      "source_tier": null,
+      "region": "mea",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "body"
+        ],
+        "title_hits": [],
+        "body_hits": [
+          "phone financing",
+          "m-kopa",
+          "mogo"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    }
+  ]
+}
