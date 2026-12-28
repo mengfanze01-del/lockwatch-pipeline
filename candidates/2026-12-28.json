@@ -1,17 +1,18 @@
 {
   "date": "2026-12-28",
   "input": 10,
-  "dropped_duplicate": 9,
+  "dropped_duplicate": 7,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
-  "downgraded_no_numbers": 0,
-  "accepted": 1,
+  "downgraded_no_numbers": 1,
+  "accepted": 3,
   "accepted_hit_in": {
-    "title": 1,
-    "body": 1
+    "title": 3,
+    "body": 3
   },
   "by_section": {
-    "05": 1
+    "05": 1,
+    "01": 2
   },
   "items": [
     {
@@ -25,6 +26,64 @@
       "source": "Google News - Africa phone installment",
       "source_tier": null,
       "region": "mea",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "m-kopa"
+        ],
+        "body_hits": [
+          "m-kopa"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "617a5086d1",
+      "section_id": "01",
+      "date": "2026-12-28",
+      "time_raw": "12-28",
+      "title": "PayJoy Introduces Blockchain-Based Publication of Loan Records to Strengthen Transparency - Financial IT",
+      "summary": "PayJoy Introduces Blockchain-Based Publication of Loan Records to Strengthen Transparency Financial IT",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZGFDaUNUM2QyYTJDdWdGZ0laUHZLbnZCcWMzRjd5ellVYm44SjcyNXVMRzhCR1A3YnhpTG5NY3Exb1NWNHpOQTdvN2pTZXlXT2pDcTZNRy0xZ0Zhb3RJNzZseU5nZW9zZmc4M0xUVkVVcHAzblh5d01acEJldlI4YU1JbFg3ellvQzRibkNrU2ZETjJ5VWVmeS1Cb2t6UEV3TnlnajhFamRXTGZCSWNHVlpnam54ZFR1alJGYjJ5Nk8?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "payjoy"
+        ],
+        "body_hits": [
+          "payjoy"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "e3a66a7aa5",
+      "section_id": "01",
+      "date": "2026-12-28",
+      "time_raw": "12-28",
+      "title": "Kenya Revenue Authority seeks $32.1m in extra VAT from M-KOPA on contested finance income - Techpoint Africa",
+      "summary": "Kenya Revenue Authority seeks $32.1m in extra VAT from M-KOPA on contested finance income Techpoint Africa",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PMDNaSldJOEgtWnR4c3E3TW81TTUzX2FZeXpDOUFOa0ZJVklPaVp6aXJmNzhHX2hnS1BVd1A2VlQ2eEhMb3M4Sno1aEpDeTBmV3pKc3Rlb2Yxa0VlalJ5VUFB?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "source_tier": null,
+      "region": "global",
       "lang": "en",
       "brand_hits": {},
       "relevance_hit_in": {

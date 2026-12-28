@@ -1,7 +1,41 @@
 {
   "date": "2026-12-28",
-  "count": 1,
+  "count": 3,
   "items": [
+    {
+      "id": "617a5086d1",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-12-28",
+      "time_raw": "12-28",
+      "title": "PayJoy Introduces Blockchain-Based Publication of Loan Records to Strengthen Transparency - Financial IT",
+      "summary": "PayJoy Introduces Blockchain-Based Publication of Loan Records to Strengthen Transparency Financial IT",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZGFDaUNUM2QyYTJDdWdGZ0laUHZLbnZCcWMzRjd5ellVYm44SjcyNXVMRzhCR1A3YnhpTG5NY3Exb1NWNHpOQTdvN2pTZXlXT2pDcTZNRy0xZ0Zhb3RJNzZseU5nZW9zZmc4M0xUVkVVcHAzblh5d01acEJldlI4YU1JbFg3ellvQzRibkNrU2ZETjJ5VWVmeS1Cb2t6UEV3TnlnajhFamRXTGZCSWNHVlpnam54ZFR1alJGYjJ5Nk8?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "tags": [
+        "global"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false
+    },
+    {
+      "id": "e3a66a7aa5",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-12-28",
+      "time_raw": "12-28",
+      "title": "Kenya Revenue Authority seeks $32.1m in extra VAT from M-KOPA on contested finance income - Techpoint Africa",
+      "summary": "Kenya Revenue Authority seeks $32.1m in extra VAT from M-KOPA on contested finance income Techpoint Africa",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PMDNaSldJOEgtWnR4c3E3TW81TTUzX2FZeXpDOUFOa0ZJVklPaVp6aXJmNzhHX2hnS1BVd1A2VlQ2eEhMb3M4Sno1aEpDeTBmV3pKc3Rlb2Yxa0VlalJ5VUFB?oc=5",
+      "source": "Google News - PayJoy / M-KOPA / Watu / Trustonic",
+      "tags": [
+        "global"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": true
+    },
     {
       "id": "76d7998801",
       "section_id": "05",
