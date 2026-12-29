@@ -1,17 +1,18 @@
 {
   "date": "2026-12-29",
   "input": 11,
-  "dropped_duplicate": 7,
+  "dropped_duplicate": 6,
   "dropped_exclusion": 0,
   "dropped_irrelevant": 0,
   "downgraded_no_numbers": 0,
-  "accepted": 4,
+  "accepted": 5,
   "accepted_hit_in": {
-    "title": 3,
-    "body": 4
+    "title": 4,
+    "body": 5
   },
   "by_section": {
     "05": 3,
+    "08": 1,
     "04": 1
   },
   "items": [
@@ -67,6 +68,42 @@
         ],
         "body_hits": [
           "m-kopa"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": true,
+      "origin": "fetcher"
+    },
+    {
+      "id": "2bf6eb6eca",
+      "section_id": "08",
+      "date": "2026-12-29",
+      "time_raw": "12-29",
+      "title": "ซัมซุงเปิดตัว Samsung SmartPlan ผ่อนมือถือ-แท็บเล็ตสูงสุด 24 เดือน พร้อมบริการดูแลครบวงจรในแพ็กเกจเดียว - Whatphone",
+      "summary": "ซัมซุงเปิดตัว Samsung SmartPlan ผ่อนมือถือ-แท็บเล็ตสูงสุด 24 เดือน พร้อมบริการดูแลครบวงจรในแพ็กเกจเดียว Whatphone",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZFA5c29oNzZ0WjJFajVFRTVxaW1PRUVRaU15YkJqcUhzemxrTTIwc1VZRWlpalNWdzhVdC1IOFJmUG9zcGg2RTc5X2c3alkxTnVmMGd1VlVVZ21CMlJlWXZxNHRpbmRSLWp1aUdJWkVCbDVCbk1uTVBUME9tbk9OSllNeExSZw?oc=5",
+      "source": "Google News - ผ่อนมือถือ (Thailand)",
+      "source_tier": null,
+      "region": "th",
+      "lang": "th",
+      "brand_hits": {
+        "samsung": [
+          "Samsung",
+          "ซัมซุง",
+          "Samsung",
+          "Samsung"
+        ]
+      },
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "smartplan"
+        ],
+        "body_hits": [
+          "smartplan"
         ],
         "comment_hits": []
       },
