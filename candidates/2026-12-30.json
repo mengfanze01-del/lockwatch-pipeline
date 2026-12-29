@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-30",
+  "input": 12,
+  "dropped_duplicate": 10,
+  "dropped_exclusion": 0,
+  "dropped_irrelevant": 0,
+  "downgraded_no_numbers": 2,
+  "accepted": 2,
+  "accepted_hit_in": {
+    "title": 2,
+    "body": 2
+  },
+  "by_section": {
+    "05": 1,
+    "01": 1
+  },
+  "items": [
+    {
+      "id": "053b76e152",
+      "section_id": "05",
+      "date": "2026-12-30",
+      "time_raw": "12-30",
+      "title": "Kenyan phone lender M-KOPA can switch off a fully paid phone; its terms show - Innovation Village",
+      "summary": "Kenyan phone lender M-KOPA can switch off a fully paid phone; its terms show Innovation Village",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmdnWHBtdWl1TU9Pb2JyYVlqa2dlTXFFdmhlbHFQem5DcGNoQjF5Y0xCLTZrb0thaUlWOVhYMzlGeUtmMmxKYzZCWDFNUk9DcmdXRUc2VEtSanZ5MnhCSTF3TExTWnRibjhWZUY1OWRiSEdnUlZoOVdvaGRRMlVCVnNma09iZ09sOVdoRUsxNTB3YkV2WldzVzRhNlZRSWFKQTFvcnBGaWFqTFk?oc=5",
+      "source": "Google News - Africa phone installment",
+      "source_tier": null,
+      "region": "mea",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "m-kopa"
+        ],
+        "body_hits": [
+          "m-kopa"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    },
+    {
+      "id": "43123de132",
+      "section_id": "01",
+      "date": "2026-12-30",
+      "time_raw": "12-30",
+      "title": "Business: Device financing widens smartphone access across Ugandan regions - NewVision.co.ug",
+      "summary": "Business: Device financing widens smartphone access across Ugandan regions NewVision.co.ug",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVlZlTlFxTzBtMnprdEIxbm5fcTFTUmI0TkxHRFlONnB4YlczNElLUDNZLTBBRktlaHUtb0M5a1J6UmxubTZkRnNxLTJLOElaN19Sa3FfbmgwZkRPNm0xVDZEcWVSeGpiM2Z1dGItUGc0ZjRlYk54VXVhTUhpUTc5Tl9yLXloaFBQck8zYTBKb3VWT3h4SU5RYlZMT29EVkRrZHY0eTUxVkdWV1V2?oc=5",
+      "source": "Google News - device / managed financing",
+      "source_tier": null,
+      "region": "global",
+      "lang": "en",
+      "brand_hits": {},
+      "relevance_hit_in": {
+        "hit_in": [
+          "title",
+          "body"
+        ],
+        "title_hits": [
+          "device financing"
+        ],
+        "body_hits": [
+          "device financing"
+        ],
+        "comment_hits": []
+      },
+      "has_numbers": false,
+      "origin": "fetcher"
+    }
+  ]
+}

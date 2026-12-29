@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T08:00:10+00:00",
-  "count": 824,
+  "generated_at": "2026-12-29T20:45:18+00:00",
+  "count": 826,
   "items": [
     {
       "id": "d538d54538",
@@ -5336,6 +5336,23 @@
       "is_core": false,
       "origin": "fetcher",
       "has_numbers": true
+    },
+    {
+      "id": "43123de132",
+      "section_id": "01",
+      "section": "01 今日信息流",
+      "date": "2026-12-30",
+      "time_raw": "12-30",
+      "title": "Business: Device financing widens smartphone access across Ugandan regions - NewVision.co.ug",
+      "summary": "Business: Device financing widens smartphone access across Ugandan regions NewVision.co.ug",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVlZlTlFxTzBtMnprdEIxbm5fcTFTUmI0TkxHRFlONnB4YlczNElLUDNZLTBBRktlaHUtb0M5a1J6UmxubTZkRnNxLTJLOElaN19Sa3FfbmgwZkRPNm0xVDZEcWVSeGpiM2Z1dGItUGc0ZjRlYk54VXVhTUhpUTc5Tl9yLXloaFBQck8zYTBKb3VWT3h4SU5RYlZMT29EVkRrZHY0eTUxVkdWV1V2?oc=5",
+      "source": "Google News - device / managed financing",
+      "tags": [
+        "global"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false
     },
     {
       "id": "82ef9236bc",
@@ -12436,6 +12453,23 @@
       "is_core": false,
       "origin": "fetcher",
       "has_numbers": true
+    },
+    {
+      "id": "053b76e152",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-30",
+      "time_raw": "12-30",
+      "title": "Kenyan phone lender M-KOPA can switch off a fully paid phone; its terms show - Innovation Village",
+      "summary": "Kenyan phone lender M-KOPA can switch off a fully paid phone; its terms show Innovation Village",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmdnWHBtdWl1TU9Pb2JyYVlqa2dlTXFFdmhlbHFQem5DcGNoQjF5Y0xCLTZrb0thaUlWOVhYMzlGeUtmMmxKYzZCWDFNUk9DcmdXRUc2VEtSanZ5MnhCSTF3TExTWnRibjhWZUY1OWRiSEdnUlZoOVdvaGRRMlVCVnNma09iZ09sOVdoRUsxNTB3YkV2WldzVzRhNlZRSWFKQTFvcnBGaWFqTFk?oc=5",
+      "source": "Google News - Africa phone installment",
+      "tags": [
+        "mea"
+      ],
+      "is_core": false,
+      "origin": "fetcher",
+      "has_numbers": false
     },
     {
       "id": "869647cf12",
