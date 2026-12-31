@@ -1,5 +1,63 @@
 {
   "date": "2026-12-31",
-  "count": 0,
-  "items": []
+  "count": 3,
+  "items": [
+    {
+      "id": "fe967cde74",
+      "section_id": "02",
+      "section": "02 今日泰国锁机",
+      "date": "2026-12-31",
+      "time_raw": "12-31",
+      "title": "泰国央行 67/2569 号公告：BNPL 纳入受监管个人信贷，2027-01-01 生效",
+      "summary": "泰国央行 12-25 颁布第 67/2569 号公告（BOT 12-28 新闻稿确认，12-29 律所解读密集发布），将数字平台 BNPL 业务纳入“受监管个人贷款”框架，2027-01-01 生效：单一客户额度上限 5 万泰铢（较 10 月听证稿 2 万泰铢上调）、综合费用年化 20% 封顶、还款期上限 6 个月、申请人须年满 20 岁，且须履行还款提醒义务；既有运营商须在生效后 60 天内提交牌照申请。泰国 Lock Phone 手机分期（Jaymart、SGC 等）与平台 BNPL（Shopee SPayLater、Atome、K PAY NEXT）均受影响。",
+      "url": "https://www.bot.or.th/th/news-and-media/news/news-20261228.html",
+      "source": "Bank of Thailand",
+      "tags": [
+        "BNPL",
+        "泰国",
+        "BOT"
+      ],
+      "is_core": false,
+      "origin": "llm",
+      "has_numbers": true
+    },
+    {
+      "id": "57557475ca",
+      "section_id": "04",
+      "section": "04 监管与合规",
+      "date": "2026-12-31",
+      "time_raw": "12-31",
+      "title": "RBI 锁机新规 1 月 1 日生效：EMI 逾期 30 天限功能、60 天可全锁，来电短信与 SOS 保留",
+      "summary": "印度储备银行贷款催收规范（2026-08-06 发布）将于 2027-01-01 正式生效：放贷方仅可对本笔贷款所融资的设备施加限制，贷款逾期满 30 天且已书面通知后方可限制网络等功能，满 60 天才允许完全锁机；来电、短信、紧急 SOS 必须全程保留，且不得影响借款人工作用途。BusinessLine 12-30 临近生效再解读，印度手机分期锁机正式进入“分阶段、有边界”的合规时代。",
+      "url": "https://www.thehindubusinessline.com/info-tech/new-rbi-rules-to-allow-smartphones-to-be-locked-in-case-of-missed-emis/article71871888.ece",
+      "source": "The Hindu BusinessLine",
+      "tags": [
+        "RBI",
+        "印度",
+        "设备锁"
+      ],
+      "is_core": false,
+      "origin": "llm",
+      "has_numbers": true
+    },
+    {
+      "id": "15970ca66a",
+      "section_id": "05",
+      "section": "05 区域市场",
+      "date": "2026-12-31",
+      "time_raw": "12-31",
+      "title": "2027 年手机国补退出：手机等品类不再纳入国家购新补贴，首波新机潮聚焦定价",
+      "summary": "据 12-30 新闻联播报道，2027 年冰箱、电视、手机等品类不再纳入国家补贴范围，补贴政策转向安全、适老化与智能化等刚性需求。手机国补退出后首波新机潮将至（华为、荣耀、vivo、iQOO、REDMI 等集体上新，主打超万级大电池），市场关注定价。购新补贴退坡或推动厂商与渠道以分期免息承接换机需求，关注国内手机分期渗透率变化。",
+      "url": "https://www.163.com/dy/article/LFDFRAR70511CPVM.html",
+      "source": "快科技（网易转载）",
+      "tags": [
+        "中国",
+        "国补",
+        "市场"
+      ],
+      "is_core": false,
+      "origin": "llm",
+      "has_numbers": true
+    }
+  ]
 }
